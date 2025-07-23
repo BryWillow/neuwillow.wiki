@@ -1,5 +1,8 @@
 ## [Diencephalon](https://en.wikipedia.org/wiki/Diencephalon)  / A key part of the [Limbic System.](https://en.wikipedia.org/wiki/Limbic_system)
-The Diencephalon is a   cluster of gray matter deep within the Cerebrum. Its major components are:
+
+This code is located in the NeuWillow.LimbicSystem assembly, and is structured in the same way it is described below.
+
+The Diencephalon is a cluster of gray matter deep within the Cerebrum. Its major components are:
 - [Thalamus](https://en.wikipedia.org/wiki/Thalamus)
 - [Epithalamus](https://en.wikipedia.org/wiki/Epithalamus)
     - [Pineal Gland](https://en.wikipedia.org/wiki/Pineal_gland)
