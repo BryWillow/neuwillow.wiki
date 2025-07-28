@@ -1,4 +1,4 @@
-##Basic Anatomy
+## Basic Anatomy
 <details>
     <summary>Dendritic Spines</summary>
     Dendrites have spines.
