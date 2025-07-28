@@ -2,7 +2,7 @@
 ***
 <details>
     <summary>Dendrites</summary>
-    A single neuron can have between a few to several thousand dendrites. 
+         A single neuron can have between a few to several thousand dendrites. 
     <summary>Dendritic Spines</summary>
     A neuron can have between 1-1000+ Dendrites have spines.
 </details>
