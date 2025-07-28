@@ -1,8 +1,9 @@
 ## Basic Anatomy 
 _Assembly_: _NeuWillow.Neurons_ 
+_Namespace_: _NeuWillow.Neurons.Dendrites_
 ***
 
-_Namespace_: _NeuWillow.Neurons.Dendrites_
+
 <details>
     <summary>Dendrites</summary>
     A single neuron can have between a few to several thousand dendrites. 
