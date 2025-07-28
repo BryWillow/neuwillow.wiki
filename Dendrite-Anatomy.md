@@ -1,4 +1,5 @@
-### [Codebase Location]:(https://github.com/BryWillow/neuwillow/tree/main/NeuWillow.Neurons/Dendrites)
+### Basic Anatomy
+[Codebase Location]:(https://github.com/BryWillow/neuwillow/tree/main/NeuWillow.Neurons/Dendrites)
 _Assembly_: _NeuWillow.Neurons_   
 _Namespace_: _NeuWillow.Neurons.Dendrites_
 ***
