@@ -3,19 +3,21 @@
 <details>
     <summary>Dendrites</summary>
     &nbsp;&nbsp;&nbsp;&nbsp;A single neuron can have between a few to several thousand dendrites. 
-    <summary>Dendritic Spines</summary>
-    A neuron can have between 1-1000+ Dendrites have spines.
 </details>
+
 <details>
     <summary>Dendrite Spines</summary>
-    Dendrites hae spines.
+    &nbsp;&nbsp;&nbsp;&nbsp;Depending on the type of spine, a single dendrite can have hundreds to tens of thousands of spines. The number of dendrite spines we have is dynamic. We are frequently growing new ones, while some die off. There is much research being done in this area, as this process is closely related to neuroplasticity.
 </details>
+
 <details>
     <summary>Dendrite Spine Heads</summary>
-    Dendrites have spine heads.
+    &nbsp;&nbsp;&nbsp;&nbsp;Dendrites have spine heads are constantly growing and shrinking in size. Possibly due to the neurotransmitters that bind to their receptors. They largely have excitatory receptors. Their measurements are in terms of microns. Again, there is much research being done in this area, as this process is closely related to neuroplasticity.
 </details>
+
 <details>
     <summary>Dendrite Spine Necks</summary>
-    Dendrites have spine necks.
+    &nbsp;&nbsp;&nbsp;&nbsp;Dendrites spine necks are connected to spine heads and have a narrowing, largely to prevent all of the excitability from making it to the dendrite itself.
 </details>
+
 <img width="554" height="539" alt="Screenshot 2025-07-28 at 3 34 11 PM" src="https://github.com/user-attachments/assets/b74b2037-292c-4540-b28b-384a688028ef" />
