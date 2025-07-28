@@ -1,4 +1,3 @@
-## Objectives
   - Model regions of the brain impacted by the above neurological disorders and mental illnesses.
   - Create or use existing quantitative scales for measuring severity.
   - Gather relevant open-source data from EEG, MRI, fMRI, and other relevant tests
