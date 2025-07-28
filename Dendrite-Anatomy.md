@@ -7,6 +7,10 @@
     A neuron can have between 1-1000+ Dendrites have spines.
 </details>
 <details>
+    <summary>Dendrite Spines</summary>
+    Dendrites hae spines.
+</details>
+<details>
     <summary>Dendrite Spine Heads</summary>
     Dendrites have spine heads.
 </details>
