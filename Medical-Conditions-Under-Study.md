@@ -1,5 +1,3 @@
-NeuWillow will be studying the following medical conditions:
-
 ## Primary Areas of Study
 - The <u>_**primary**_</u> neurological conditions we will study are Epilepsy and Dementia. Specifically, the relationship between these two conditions, and whether they exacerbate one another.
   - Epilepsy has many known nuances, overlapping characteristics, and subcategories. However, most types, which we will study, fall into at least one (or more) of the below recognized categories:
