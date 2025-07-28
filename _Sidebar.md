@@ -1,8 +1,8 @@
 <details>
 <summary>Epilepsy</summmary>
 <br>
-Focal
+- Focal
 <br>
-Gemeralized
+- Gemeralized
 <br>
 </details>
