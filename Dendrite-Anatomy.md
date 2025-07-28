@@ -1,22 +1,22 @@
 ### [Implementation](https://github.com/BryWillow/neuwillow/tree/main/NeuWillow.Neurons/Dendrites)
 ***
 <details>
-    <summary>Dendrites</summary>
+    <summary>**Dendrites**</summary>
     &nbsp;&nbsp;&nbsp;&nbsp;A single neuron can have between a few to several thousand dendrites. 
 </details>
 
 <details>
-    <summary>Dendrite Spines</summary>
+    <summary>**Dendrite Spines**</summary>
     &nbsp;&nbsp;&nbsp;&nbsp;Depending on the type of spine, a single dendrite can have hundreds to tens of thousands of spines. The number of dendrite spines we have is dynamic. We are frequently growing new ones, while some die off. There is much research being done in this area, as this process is closely related to neuroplasticity.
 </details>
 
 <details>
-    <summary>Dendrite Spine Heads</summary>
+    <summary>**Dendrite Spine Heads**</summary>
     &nbsp;&nbsp;&nbsp;&nbsp;Dendrites have spine heads are constantly growing and shrinking in size. Possibly due to the neurotransmitters that bind to their receptors. They largely have excitatory receptors. Their measurements are in terms of microns. Again, there is much research being done in this area, as this process is closely related to neuroplasticity.
 </details>
 
 <details>
-    <summary>Dendrite Spine Necks</summary>
+    <summary>**Dendrite Spine Necks**</summary>
     &nbsp;&nbsp;&nbsp;&nbsp;Dendrites spine necks are connected to spine heads and have a narrowing, largely to prevent all of the excitability from making it to the dendrite itself.
 </details>
 
