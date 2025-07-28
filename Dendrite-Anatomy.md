@@ -1,10 +1,6 @@
 ### Basic Anatomy  
-[Codebase Location:](https://github.com/BryWillow/neuwillow/tree/main/NeuWillow.Neurons/Dendrites)
-_Assembly_: _NeuWillow.Neurons_   
-_Namespace_: _NeuWillow.Neurons.Dendrites_
+[Implementation:](https://github.com/BryWillow/neuwillow/tree/main/NeuWillow.Neurons/Dendrites)
 ***
-
-
 <details>
     <summary>Dendrites</summary>
     A single neuron can have between a few to several thousand dendrites. 
