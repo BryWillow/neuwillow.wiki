@@ -1,7 +1,9 @@
-Anatomy1
+Dendrite Anatomy
 <details>
-    <summary>Dendrites</summary>
-
-Dendrites have spines.
-
+    <summary>Dendritic Spines</summary>
+    Dendrites have spines.
+    <summary>Dendrite Spine Heads</summary>
+    Dendrites have spine heads.
+    <summary>Dendrite Spine Necks</summary>
+    Dendrites have spine necks.
 </details>
