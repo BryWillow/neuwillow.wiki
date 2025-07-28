@@ -1,4 +1,7 @@
 Anatomy1
 <details>
-    <summary>Anatomy2</summary>
+    <summary>Dendrites</summary>
+
+Dendrites have spines.
+
 </details>
