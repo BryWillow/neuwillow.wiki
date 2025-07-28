@@ -1,4 +1,4 @@
 Anatomy1
 <details>
-Anatomy2
-<details>
+    <summary>Anatomy2</summary>
+</details>
