@@ -1,3 +1,4 @@
+
 ### [Implementation](https://github.com/BryWillow/neuwillow/tree/main/NeuWillow.LimbicSystem/Diencephalon)
 ***
 The implementation is largely structured like the key parts outlined below.
@@ -12,6 +13,10 @@ The [Diencephalon](https://en.wikipedia.org/wiki/Diencephalon), a key part of th
     - [Posterior Commisure](https://en.wikipedia.org/wiki/Posterior_commissure)
 - [Subthalamus](https://en.wikipedia.org/wiki/Subthalamus)
 - [Hypothalamus](https://en.wikipedia.org/wiki/Hypothalamus)
+
+### Image
+***
+<img width="701" height="539" alt="Screenshot 2025-07-28 at 8 16 25 PM" src="https://github.com/user-attachments/assets/ca644c15-42cc-4d00-975b-913784c49faa" />
 
 ### Useful Links
 ***
