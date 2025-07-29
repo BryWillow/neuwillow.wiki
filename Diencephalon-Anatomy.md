@@ -1,5 +1,3 @@
-## [Diencephalon](https://en.wikipedia.org/wiki/Diencephalon)  / A key part of the [Limbic System.](https://en.wikipedia.org/wiki/Limbic_system)
-
 ### [Implementation](https://github.com/BryWillow/neuwillow/tree/main/NeuWillow.LimbicSystem/Diencephalon)
 ***
 
