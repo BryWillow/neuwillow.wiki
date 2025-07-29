@@ -4,7 +4,7 @@ As you can see below, there is no shortage of open-source datasets available for
   
 
 
-### EEG/MRI Datasets
+#### EEG/MRI Datasets
 ***
 It's important to remember epilepsy and seizures can originate and impact many parts of the brain. NeuWillow will be studying a subset of [Generalized Epilepsy](https://en.wikipedia.org/wiki/Generalized_epilepsy). This umbrella term includes many types of epilepsy, but NeuWillow will be focusing on the following seizure types:
 - [Absence](https://en.wikipedia.org/wiki/Absence_seizure)
