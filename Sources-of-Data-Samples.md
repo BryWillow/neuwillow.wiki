@@ -13,7 +13,6 @@ Primary methods of testing these types of seizures are the EEG and MRI. NeuWillo
 - [NIMH Data Archive](https://nda.nih.gov)
 - [ScienceDirece](https://www.sciencedirect.com/science/article/pii/S2352340922008526)
 - [Nature](https://www.nature.com/articles/s41597-019-0104-8)
-- Other studies from Stanford, and the University of Cambridge are available if necessary.
 
 ### fMRI
 ***
