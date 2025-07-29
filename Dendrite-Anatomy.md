@@ -26,4 +26,5 @@
 
 ### Further Reading
 ***
-[Dendrite - An Overview from Science Direct](https://www.sciencedirect.com/topics/neuroscience/dendrite)
+[The Dendrite - An Overview from Science Direct](https://www.sciencedirect.com/topics/neuroscience/dendrite)
+[Dendrites are dispensable for basic motoneuron function but essential for fine tuning of behavior](https://pmc.ncbi.nlm.nih.gov/articles/PMC4273390/)
