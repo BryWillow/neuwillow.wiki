@@ -5,7 +5,7 @@ The implementation of the Diencephalon is fairly straight forward. For the most 
 
 ### Overview
 ***
-The [Diencephalon](https://en.wikipedia.org/wiki/Diencephalon), a key part of the [limbic system](https://en.wikipedia.org/wiki/Limbic_system) and is a cluster of gray matter deep within the Cerebrum. Its major components are:
+The [Diencephalon](https://en.wikipedia.org/wiki/Diencephalon), a key part of the [limbic system],(https://en.wikipedia.org/wiki/Limbic_system) is a cluster of gray matter deep within the Cerebrum. Its major components are:
 - [Thalamus](https://en.wikipedia.org/wiki/Thalamus)
 - [Epithalamus](https://en.wikipedia.org/wiki/Epithalamus)
     - [Pineal Gland](https://en.wikipedia.org/wiki/Pineal_gland)
