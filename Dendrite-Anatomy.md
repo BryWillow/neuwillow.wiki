@@ -7,7 +7,7 @@
 
 <details>
     <summary>Dendrite Spines</summary>
-    &nbsp;&nbsp;&nbsp;&nbsp;[Dendrite Spines](https://en.wikipedia.org/wiki/Dendritic_spine), depending on the type, can have from hundreds to tens of thousands of spines. The number of dendrite spines we have is dynamic. We are frequently growing new ones, while some die off. There is much research being done in this area, as this process is closely related to [neuroplasticity](https://en.wikipedia.org/wiki/Neuroplasticity).
+    &nbsp;&nbsp;&nbsp;&nbsp;Dendrites, depending on the type, can have from hundreds to tens of thousands of spines. The number of dendrite spines we have is dynamic. We are frequently growing new ones, while some die off. There is much research being done in this area, as this process is closely related to neuroplasticity.
 </details>
 
 <details>
