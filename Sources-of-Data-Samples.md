@@ -1,14 +1,15 @@
 ### Overview
 ***
-As you can see below, there is no shortage of open-source datasets available for all modalities. [OpenNeuro](https://openneuro.org), and [OpenfMRI](https://openfmri.org) seem to be the industry standard. Both of these platforms are [BIDS-compliant](https://bids.neuroimaging.io/index.html), meaning all fields in datasets are properly populated, and there are parsers readily available. Also, these sources seem to contain the most datasets, so I am going to start here.  
+As you can see below, there is no shortage of open-source datasets available for all modalities. [OpenNeuro](https://openneuro.org), and [OpenfMRI](https://openfmri.org) seem to be the industry standard. They provide a large variety of datasets, and are the most complete, as they both of these platforms are [BIDS-compliant](https://bids.neuroimaging.io/index.html). Specifically, this means the data should have standardized fields, be properly formatted, and have parsers readily available. For these reasons, I am going to start here.  
   
 ### EEG/MRI Datasets and Generalized Epilepsy
 ***
 It's important to remember epilepsy and seizures can originate and impact many parts of the brain. NeuWillow will be studying a subset of [Generalized Epilepsy](https://en.wikipedia.org/wiki/Generalized_epilepsy). This umbrella term includes many types of epilepsy, but NeuWillow will be focusing on the following seizure types:
-- [Absence](https://en.wikipedia.org/wiki/Absence_seizure)
-- [Tonic-Clonic](https://en.wikipedia.org/wiki/Generalized_tonic–clonic_seizure)
+- [Absence](https://en.wikipedia.org/wiki/Absence_seizure) Seizures
+- [Tonic-Clonic](https://en.wikipedia.org/wiki/Generalized_tonic–clonic_seizure) Seizures
 
-Primary methods of testing these types of seizures are the EEG and MRI. NeuWillow will be using the below [BIDS-compliant](https://bids.neuroimaging.io/index.html) data sources:
+The primary methods of testing these and diagnosing these types of seizures are the EEG and MRI. Note that there are many sub-types and categories of each of these modalities, each of which will be described in depth at a later date.
+
 - [OpenNeuro](https://openneuro.org)
 - [NIMH Data Archive](https://nda.nih.gov)
 - [ScienceDirece](https://www.sciencedirect.com/science/article/pii/S2352340922008526)
