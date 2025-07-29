@@ -28,3 +28,4 @@
 ***
 - [The Dendrite - An Overview from Science Direct](https://www.sciencedirect.com/topics/neuroscience/dendrite)  
 - [Dendrites are dispensable for basic motoneuron function but essential for fine tuning of behavior](https://pmc.ncbi.nlm.nih.gov/articles/PMC4273390/)
+- [Electrical properties of dendrites help explain our brain’s unique computing power](https://news.mit.edu/2018/dendrites-explain-brains-computing-power-1018)
