@@ -17,7 +17,7 @@ As you can see below, there is no shortage of open-source datasets available for
 - [ScienceDirece](https://www.sciencedirect.com/science/article/pii/S2352340922008526)
 - [Nature](https://www.nature.com/articles/s41597-019-0104-8)
 
-### fMRI Datasets
+### fMRI Datasets and Comorbidities
 ***
 
 - [NIH](https://pubmed.ncbi.nlm.nih.gov/37612327/): Very comprehensive.
