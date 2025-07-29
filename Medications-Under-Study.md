@@ -1,6 +1,6 @@
 NeuWillow will be studying the following list of medications:
 
-|Class|Brand|Substance|Treats 
+|Class|Brand Name|Substance|Treats 
 |-----|-------|-----|----|
 |[Antiepileptic Drugs](https://en.wikipedia.org/wiki/Anticonvulsant)|[Lamictal](https://medlineplus.gov/druginfo/meds/a695007.html)|[Lamotrigine](https://medlineplus.gov/druginfo/meds/a695007.html)|[Epilepsy](https://www.ninds.nih.gov/health-information/disorders/epilepsy-and-seizures)
 |[Antiepileptic Drugs](https://en.wikipedia.org/wiki/Anticonvulsant)|[Zonegran](https://medlineplus.gov/druginfo/meds/a603008.html)|[Zonasimide](https://medlineplus.gov/druginfo/meds/a603008.html)|[Epilepsy](https://www.ninds.nih.gov/health-information/disorders/epilepsy-and-seizures)
