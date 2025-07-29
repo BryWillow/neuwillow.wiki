@@ -4,6 +4,7 @@ As you can see below, there is no shortage of open-source datasets available for
 
 ### EEG/MRI
 ***
+It's important to remember that epilepsy and seizures can originate and impact many parts of the brain.
 
 - [UCSD EEG Database](https://sccn.ucsd.edu/~arno/fam2data/publicly_available_EEG_data.html): UCSD Research Datasets. Links to other datasets.
 - [Frontiers in Neuroscience](https://www.frontiersin.org/journals/neuroscience/articles/10.3389/fnins.2021.755817/full): Database with 2000+ EEG datasets.
