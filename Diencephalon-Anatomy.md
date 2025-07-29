@@ -1,5 +1,6 @@
 ### [Implementation](https://github.com/BryWillow/neuwillow/tree/main/NeuWillow.LimbicSystem/Diencephalon)
 ***
+The implementation is largely structured like the key parts outlined below.
 
 ### Overview
 ***
