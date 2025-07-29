@@ -4,13 +4,16 @@ As you can see below, there is no shortage of open-source datasets available for
 
 ### EEG/MRI
 ***
-It's important to remember that epilepsy and seizures can originate and impact many parts of the brain.
+It's important to remember epilepsy and seizures can originate and impact many parts of the brain. Remember, NeuWillow will be studying a subset of [Generalized](https://en.wikipedia.org/wiki/Generalized_epilepsy. This umbrella term includes the following seizure types:
+- [Absence](https://en.wikipedia.org/wiki/Absence_seizure)
+- [Tonic-Clonic](https://en.wikipedia.org/wiki/Generalized_tonic–clonic_seizure)
 
-- [UCSD EEG Database](https://sccn.ucsd.edu/~arno/fam2data/publicly_available_EEG_data.html): UCSD Research Datasets. Links to other datasets.
-- [Frontiers in Neuroscience](https://www.frontiersin.org/journals/neuroscience/articles/10.3389/fnins.2021.755817/full): Database with 2000+ EEG datasets.
-- [Nature](https://www.nature.com/articles/s41597-024-03887-9): EEG and Emotion Recognition datasets.
-- [REVA University](https://www.researchgate.net/post/Can_Anyone_Recommend_raw_EEG_Datasets_for_Emotion_Recognition) EEG and Emotion Recognition Datasets.
-- [GitHub Datasets](https://github.com/meagmohit/EEG-Datasets): Features links to numerous EEG studies and datasets.
+Primary methods of testing these types of seizures are the EEG and MRI. NeuWillow will be using the below [BIDS-compliant](https://bids.neuroimaging.io/index.html) data sources:
+- [OpenNeuro](https://openneuro.org)
+- [NIMH Data Archive](https://nda.nih.gov)
+- [ScienceDirece](https://www.sciencedirect.com/science/article/pii/S2352340922008526)
+- [Nature](https://www.nature.com/articles/s41597-019-0104-8)
+- Other studies from Stanford, and the University of Cambridge are available if necessary.
 
 ### fMRI
 ***
