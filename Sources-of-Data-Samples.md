@@ -1,8 +1,9 @@
 ### Overview of NeuWillow and Generalized Epilepsy
 ***
 NeuWillow will be studying a subset of [Generalized Epilepsy](https://en.wikipedia.org/wiki/Generalized_epilepsy). Specifically:
-- [Absence](https://en.wikipedia.org/wiki/Absence_seizure) Seizures
-- [Tonic-Clonic](https://en.wikipedia.org/wiki/Generalized_tonic–clonic_seizure) Seizures
+- [Absence Seizures](https://en.wikipedia.org/wiki/Absence_seizure)
+- [Tonic-Clonic Seizures](https://en.wikipedia.org/wiki/Generalized_tonic–clonic_seizure)  
+
 It's important to remember that generalized epilepsy and seizures can originate and impact many parts of the brain. They frequently start on both lobes of the brain simultaneously. 
 
 The primary methods of testing and diagnosing these types of seizures are the EEG and MRI. Note that there are many sub-types and categories of each of these modalities, each of which will be described in depth at a later date.
