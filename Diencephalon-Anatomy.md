@@ -1,6 +1,6 @@
 ## [Diencephalon](https://en.wikipedia.org/wiki/Diencephalon)  / A key part of the [Limbic System.](https://en.wikipedia.org/wiki/Limbic_system)
 
-### [Implementation](https://github.com/BryWillow/neuwillow/tree/main/NeuWillow.Neurons/Dendrites)
+### [Implementation](https://github.com/BryWillow/neuwillow/tree/main/NeuWillow.LimbicSystem/Diencephalon)
 ***
 
 The Diencephalon is a cluster of gray matter deep within the Cerebrum. Its major components are listed below.
