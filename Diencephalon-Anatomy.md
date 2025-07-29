@@ -1,7 +1,7 @@
 
 ### [Implementation](https://github.com/BryWillow/neuwillow/tree/main/NeuWillow.LimbicSystem/Diencephalon)
 ***
-The implementation is largely structured like the key parts outlined below.
+The implementation of the Diencephalon is fairly straight forward. For the most part, it is structured like the key parts outlined below with some additional granularity. Note that there is currently no communication between any of the structures, which is intentional. That is a scheduled milestone as part of the project. But I'm guessing it will simply be a multicast, event-based method of communication.
 
 ### Overview
 ***
