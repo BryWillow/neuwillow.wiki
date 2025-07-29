@@ -1,4 +1,4 @@
-### [Implementation in Repository](https://github.com/BryWillow/neuwillow/tree/main/NeuWillow.Neurons/Dendrites)
+### [Implementation](https://github.com/BryWillow/neuwillow/tree/main/NeuWillow.Neurons/Dendrites)
 ***
 <details>
     <summary>Dendrites</summary>
