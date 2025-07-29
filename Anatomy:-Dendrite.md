@@ -1,7 +1,7 @@
 ### [Implementation](https://github.com/BryWillow/neuwillow/tree/main/NeuWillow.Neurons/Dendrites)
 ***
 
-### Overview
+#### Overview
 ***
 
 <details>
