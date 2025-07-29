@@ -11,7 +11,7 @@ As you can see below, there is no shortage of open-source datasets available for
 - [REVA University](https://www.researchgate.net/post/Can_Anyone_Recommend_raw_EEG_Datasets_for_Emotion_Recognition) EEG and Emotion Recognition Datasets.
 - [GitHub Datasets](https://github.com/meagmohit/EEG-Datasets): Features links to numerous EEG studies and datasets.
 
-### fMRI Datasets
+### fMRI
 ***
 
 - [NIH](https://pubmed.ncbi.nlm.nih.gov/37612327/): Very comprehensive.
