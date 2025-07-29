@@ -2,7 +2,7 @@
 ***
 As you can see below, there is no shortage of open-source datasets available for all modalities. I have not done much research on the quality of these datasets, but [OpenNeuro](https://openneuro.org), and [OpenfMRI](https://openfmri.org) seem to be the industry standard. Both of these platforms are [BIDS-compliant](https://bids.neuroimaging.io/index.html), meaning all fields in datasets are properly populated, and there are parsers readily available. Also, these sources seem to contain the most datasets, so I am going to start here. Below are some additional sources to explore in the future:
 
-## EEG/MRI
+### EEG/MRI
 ***
 
 - [UCSD EEG Database](https://sccn.ucsd.edu/~arno/fam2data/publicly_available_EEG_data.html): UCSD Research Datasets. Links to other datasets.
@@ -11,7 +11,7 @@ As you can see below, there is no shortage of open-source datasets available for
 - [REVA University](https://www.researchgate.net/post/Can_Anyone_Recommend_raw_EEG_Datasets_for_Emotion_Recognition) EEG and Emotion Recognition Datasets.
 - [GitHub Datasets](https://github.com/meagmohit/EEG-Datasets): Features links to numerous EEG studies and datasets.
 
-## fMRI Datasets
+### fMRI Datasets
 ***
 
 - [NIH](https://pubmed.ncbi.nlm.nih.gov/37612327/): Very comprehensive.
