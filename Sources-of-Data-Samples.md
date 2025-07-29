@@ -1,5 +1,4 @@
 ## Overview
-***
 As you can see below, there is no shortage of open-source datasets available for all modalities. I have not done much research on the quality of these datasets, but [OpenNeuro](https://openneuro.org), and [OpenfMRI](https://openfmri.org) seem to be the industry standard. Both of these platforms are [BIDS-compliant](https://bids.neuroimaging.io/index.html), meaning all fields in datasets are properly populated, and there are parsers readily available. Also, these sources seem to contain the most datasets, so I am going to start here. Below are some additional sources to explore in the future:
 
 ### EEG/MRI
