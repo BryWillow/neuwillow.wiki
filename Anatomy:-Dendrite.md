@@ -1,13 +1,13 @@
 ### [Implementation](https://github.com/BryWillow/neuwillow/tree/main/NeuWillow.Neurons/Dendrites)
 ***
+
+### Overview
+***
+
 <details>
     <summary>Dendrites</summary>
     &nbsp;&nbsp;&nbsp;&nbsp;A single neuron can have between a few to several thousand dendrites. 
 </details>
-
-Overview
-###
-***
 
 <details>
     <summary>Dendrite Spines</summary>
