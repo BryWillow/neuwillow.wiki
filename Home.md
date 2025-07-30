@@ -2,7 +2,7 @@
 ***
 NeuWillow is a [Computational Neuroscience](https://en.wikipedia.org/wiki/Computational_neuroscience) research project that zooms in on regions of the brain impacted by [Generalized Epilepsy](https://en.wikipedia.org/wiki/Generalized_epilepsy) and [Dementia](https://en.wikipedia.org/wiki/Dementia).
 
-As Generalized Seizures impact, well, most of the brain, this presents a challenge. Common underlying factors including dysfunctional [neuronal networks](https://en.wikipedia.org/wiki/Neural_network_(biology)), genetics, or brain trauma.[[1]](https://en.wikipedia.org/wiki/Generalized_seizure#cite_note-Devinsky_2024-2)[1]
+As Generalized Seizures impact, well, most of the brain, this presents a challenge. Common underlying factors including dysfunctional [neuronal networks](https://en.wikipedia.org/wiki/Neural_network_(biology)), genetics, or brain trauma.[[1]](https://en.wikipedia.org/wiki/Generalized_seizure#cite_note-Devinsky_2024-2)
 
 and comorbid [Mental Illnesses](https://en.wikipedia.org/wiki/Mental_disorder), including [Anxiety Disorders](https://en.wikipedia.org/wiki/Anxiety) and [Major Depressive Disorders](https://en.wikipedia.org/wiki/Major_depressive_disorder).
 
