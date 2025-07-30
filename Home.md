@@ -4,7 +4,7 @@ NeuWillow is a [Computational Neuroscience](https://en.wikipedia.org/wiki/Comput
 
 That's ***a lot***. But there are some very specific questions this project aims to understand:
 - Does seizure frequency/severity play a role in early onset dementia? The converse?
-- Do any of the generalized seizure phases have commonalities detectable on an [Electroencephalography](https://en.wikipedia.org/wiki/Electroencephalography) (EEG)? At the neuron level?
+- Do any generalized seizure phases have commonalities detectable on an [Electroencephalography](https://en.wikipedia.org/wiki/Electroencephalography) (EEG)? At the neuron level?
     - [Prodromal](https://pubmed.ncbi.nlm.nih.gov/29650466/): (If exists) Lengths in or behavioral changes?
     - [Pre-ictal](https://www.epilepsybehavior.com/article/S1525-5050(12)00073-X/abstract): (If exists) Auras, panic, behavioral changes?
     - [Ictal](https://www.sciencedirect.com/topics/neuroscience/ictal): Anything unique?
