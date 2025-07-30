@@ -14,7 +14,7 @@ Many reliable, open-source datasets are available that contain answers to some o
 
 NeuWillow aims to model the relative portions of the brain that can help find some of these answers.
 
-## Generalized Epilepsy
+### Generalized Epilepsy
 ***
 
 As Generalized Seizures impact, well, most of the brain, this presents a challenge. We know that the most common underlying factors include: dysfunctional [neuronal networks](https://en.wikipedia.org/wiki/Neural_network_(biology)), genetics, or brain trauma.[[1]](https://en.wikipedia.org/wiki/Generalized_seizure#cite_note-Devinsky_2024-2).
