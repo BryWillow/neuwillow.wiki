@@ -4,7 +4,9 @@ NeuWillow is a [neuroscience](https://en.wikipedia.org/wiki/Neuroscience)-based 
 
 The project gets its name "Neu" for [neuron](https://en.wikipedia.org/wiki/Neuron), and "Willow" for the tree-like structure of [dendrite](https://en.wikipedia.org/wiki/Dendrite) connections.
 
-NeuWillow aims to create testable models of the regions of the brain impacted by these disorders and illnesses, and untangle any relationships. 
+NeuWillow aims to create testable models of the regions of the brain impacted by these disorders and illnesses, and untangle any relationships.  
+  
+ 
 
 ### NeuWillow Project Objectivevs
 ***
