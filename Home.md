@@ -4,7 +4,7 @@ NeuWillow is a [Computational Neuroscience](https://en.wikipedia.org/wiki/Comput
 
 That's a lot. But there are some specific questions this project aims to understand:
 - Does seizure frequency/severity play a role in early onset dementia? The converse?
-- Do these patients have similar/unique brain wave activity on an [EEG](https://en.wikipedia.org/wiki/Electroencephalography)?
+- Do these patients have similar/unique brain wave activity on an [Electroencephalography](https://en.wikipedia.org/wiki/Electroencephalography) (EEG)?
 - What changes over specific time periods?
      - asdf
 
