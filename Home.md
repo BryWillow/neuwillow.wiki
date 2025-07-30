@@ -1,6 +1,6 @@
 ### NeuWillow Overview
 ***
-NeuWillow is a [neuroscience](https://en.wikipedia.org/wiki/Neuroscience)-based research project that studies regions of the brain associated with [Generalized Epilepsy](https://en.wikipedia.org/wiki/Generalized_epilepsy), [Dementia](https://en.wikipedia.org/wiki/Dementia), and comorbid [mental illnesses](https://en.wikipedia.org/wiki/Mental_disorder), including [Anxiety Disorders](https://en.wikipedia.org/wiki/Anxiety) and [Major Depressive Disorders](https://en.wikipedia.org/wiki/Major_depressive_disorder).
+NeuWillow is a [neuroscience](https://en.wikipedia.org/wiki/Neuroscience)-based research project that studies regions of the brain associated with [Generalized Epilepsy](https://en.wikipedia.org/wiki/Generalized_epilepsy), [Dementia](https://en.wikipedia.org/wiki/Dementia), and comorbid [Mental Illnesses](https://en.wikipedia.org/wiki/Mental_disorder), including [Anxiety Disorders](https://en.wikipedia.org/wiki/Anxiety) and [Major Depressive Disorders](https://en.wikipedia.org/wiki/Major_depressive_disorder).
 
 The project gets its name "Neu" for [neuron](https://en.wikipedia.org/wiki/Neuron), and "Willow" for the tree-like structure of [dendrite](https://en.wikipedia.org/wiki/Dendrite) connections.
 
