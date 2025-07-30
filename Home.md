@@ -4,7 +4,11 @@ NeuWillow is a [Computational Neuroscience](https://en.wikipedia.org/wiki/Comput
 
 That's ***a lot***. But there are some very specific questions this project aims to understand:
 - Does seizure frequency/severity play a role in early onset dementia? The converse?
-- Do these patients have similar/unique brain wave activity visible on an [Electroencephalography](https://en.wikipedia.org/wiki/Electroencephalography) (EEG)?
+- Do any of the generalized seizure phases have commonalities detectable on an [Electroencephalography](https://en.wikipedia.org/wiki/Electroencephalography) (EEG): 
+    - Similar (if exists) lengths in or behavioral changes during the [Prodromal](https://pubmed.ncbi.nlm.nih.gov/29650466/) phase?
+    - Similar (if exists) auras, thoughts or behaviors during the [Pre-ictal](https://www.epilepsybehavior.com/article/S1525-5050(12)00073-X/abstract) phase?
+    - Anything identifiable during the [Ictal](https://www.sciencedirect.com/topics/neuroscience/ictal) phase?
+    - Any [Post-ictal](https://en.wikipedia.org/wiki/Postictal_state) behaviors or similarities?
 - What can be ascertained from [Magnetic resonance imaging] (MRI)?
 - What drug regimens might alleviate symptoms (seizure-frequency/delirium) in the short-term, but cause a future increase?
 
@@ -62,3 +66,8 @@ NeuWillow will be studying
 ### Citations
 ***
 Devinsky O, Elder C, Sivathamboo S, Scheffer IE, Koepp MJ. Idiopathic Generalized Epilepsy: Misunderstandings, Challenges, and Opportunities. Neurology. 2024 Feb 13;102(3):e208076. doi: 10.1212/WNL.0000000000208076. Epub 2023 Dec 28. PMID: 38165295; PMCID: PMC11097769.
+
+Besag FMC, Vasey MJ. Prodrome in epilepsy. Epilepsy Behav. 2018 Jun;83:219-233. doi: 10.1016/j.yebeh.2018.03.019. Epub 2018 Apr 10. PMID: 29650466.
+
+Ozan Kocadagli, Ezgi Ozer, Arnaldo G. Batista, Preictal phase detection on EEG signals using hybridized machine learning classifiers with a novel feature selection procedure based GAs and ICOMP, Expert Systems with Applications, Volume 212, 2023, 118825, ISSN 0957-4174,
+(https://doi.org/10.1016/j.eswa.2022.118825).
