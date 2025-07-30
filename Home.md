@@ -7,7 +7,7 @@ NeuWillow will be studying a subset of [Generalized Epilepsy](https://en.wikiped
 - [Absence Seizures](https://en.wikipedia.org/wiki/Absence_seizure)
 - [Tonic-Clonic Seizures](https://en.wikipedia.org/wiki/Generalized_tonic–clonic_seizure)  
 
-It's important to remember that Generalized Seizures can potentially impact all parts of the brain simultaneously.
+Generalized Seizures can potentially impact all parts of the brain simultaneously.
 
 The primary modalities of testing and diagnosing these types of seizures are the [Electroencephalography](https://en.wikipedia.org/wiki/Electroencephalography) (EEG) and [Magnetic resonance imaging](https://en.wikipedia.org/wiki/Magnetic_resonance_imaging) (MRI). Note that there are many categories of each of these modalities, which will be described in depth at a later date.
 
