@@ -44,6 +44,5 @@ However, there is a major caveat: MNE-BIDS, and all other tools I have found to 
 But, I do believe there is a workaround. 
 - The BIDS file format uses the NIFti format for storing images. [Nifti.NET](https://github.com/plwp/Nifti.NET), a reliable C# library, is available to work with the NIFti file format. 
 - The remainder of the BIDS file format is written in .json for which C# has a native parsing library.  
-The work would be in identifying the what the fields in the .json mean, and parsing the .json file into C# objects.
 
-The file format is standard, and clearly outlined in the BIDS specification. And we can also make use of many of the existing Python scripts for additional clarification. So, the good news is that we should have all the tools we need to read BIDS files. The bad news is that it will likely take some time to build, and fit all of the pieces together.
+The work will be in identifying what the fields in the .json mean, and parsing the .json file into C# objects. The file format is standard, and clearly outlined in the BIDS specification. And we can also make use of many of the existing Python scripts for additional clarification. So, the good news is that we should have all the tools we need to read BIDS files. The bad news is that it will likely take some time to build, and fit all of the pieces together.
