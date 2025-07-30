@@ -1,4 +1,4 @@
-### NeuWillow Overview
+### NeuWillow Project Overview
 ***
 NeuWillow is a [neuroscience](https://en.wikipedia.org/wiki/Neuroscience)-based research project that studies regions of the brain associated with [Generalized Epilepsy](https://en.wikipedia.org/wiki/Generalized_epilepsy), [Dementia](https://en.wikipedia.org/wiki/Dementia), and comorbid [Mental Illnesses](https://en.wikipedia.org/wiki/Mental_disorder), including [Anxiety Disorders](https://en.wikipedia.org/wiki/Anxiety) and [Major Depressive Disorders](https://en.wikipedia.org/wiki/Major_depressive_disorder).
 
@@ -6,7 +6,8 @@ The project gets its name "Neu" for [neuron](https://en.wikipedia.org/wiki/Neuro
 
 NeuWillow aims to create testable models of the regions of the brain impacted by these disorders and illnesses, and untangle any relationships. 
 
-At a birds-eye view NeuWillow does the following: 
+### NeuWillow Project Objectivevs
+***
 
 - Simulate [post-synaptic](https://en.wikipedia.org/wiki/Postsynaptic_potential) activity in [dendrites](https://en.wikipedia.org/wiki/Dendrite) with different types of inhibitory and excitatory [neurotransmitters](https://en.wikipedia.org/wiki/Neurotransmitter). A few relevant neurotransmitters include [Acetylcholine](https://en.wikipedia.org/wiki/Acetylcholine) (memory and convulsions), [Dopamine](https://en.wikipedia.org/wiki/Dopamine) (mental illnesses), [GABA](https://en.wikipedia.org/wiki/GABA), and [Glutamate](https://en.wikipedia.org/wiki/Glutamate_neurotransmitter) (learning and memory).
 
