@@ -1,6 +1,10 @@
 ### NeuWillow Project Overview
 ***
-NeuWillow is a [neuroscience](https://en.wikipedia.org/wiki/Neuroscience)-based research project that studies regions of the brain associated with [Generalized Epilepsy](https://en.wikipedia.org/wiki/Generalized_epilepsy), [Dementia](https://en.wikipedia.org/wiki/Dementia), and comorbid [Mental Illnesses](https://en.wikipedia.org/wiki/Mental_disorder), including [Anxiety Disorders](https://en.wikipedia.org/wiki/Anxiety) and [Major Depressive Disorders](https://en.wikipedia.org/wiki/Major_depressive_disorder).
+NeuWillow is a [Computational Neuroscience](https://en.wikipedia.org/wiki/Computational_neuroscience) research project that zooms in on regions of the brain impacted by [Generalized Epilepsy](https://en.wikipedia.org/wiki/Generalized_epilepsy) and [Dementia](https://en.wikipedia.org/wiki/Dementia).
+
+As Generalized Seizures impact, well, most of the brain, this presents a challenge. Common underlying factors including dysfunctional [neuronal networks](https://en.wikipedia.org/wiki/Neural_network_(biology)), genetics, or brain trauma.[[1]](https://en.wikipedia.org/wiki/Generalized_seizure#cite_note-Devinsky_2024-2)[1]
+
+and comorbid [Mental Illnesses](https://en.wikipedia.org/wiki/Mental_disorder), including [Anxiety Disorders](https://en.wikipedia.org/wiki/Anxiety) and [Major Depressive Disorders](https://en.wikipedia.org/wiki/Major_depressive_disorder).
 
 The project gets its name "Neu" for [neuron](https://en.wikipedia.org/wiki/Neuron), and "Willow" for the tree-like structure of [dendrite](https://en.wikipedia.org/wiki/Dendrite) connections.
 
@@ -40,3 +44,6 @@ NeuWillow will be studying
 ***
 NeuWillow will be studying
 
+### Citations
+***
+Devinsky O, Elder C, Sivathamboo S, Scheffer IE, Koepp MJ. Idiopathic Generalized Epilepsy: Misunderstandings, Challenges, and Opportunities. Neurology. 2024 Feb 13;102(3):e208076. doi: 10.1212/WNL.0000000000208076. Epub 2023 Dec 28. PMID: 38165295; PMCID: PMC11097769.
