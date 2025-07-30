@@ -22,9 +22,9 @@ Below are some reliable sources that provide EEG and MRI datasets for Generalize
 ***
 Below are some reliable sources that provide fMRI datasets for comorbidities, often associated with Generalized Epilepsy:
 - [OpenfMRI](https://openfmri.org)
-- [NIH](https://pubmed.ncbi.nlm.nih.gov/37612327/): Very comprehensive.
-- [BrainLife.io](https://brainlife.io/datasets): Very comprehensive.
-- [Nature](https://www.nature.com/articles/s41597-023-02325-6): Somewhat limited, very specific.
+- [NIH](https://pubmed.ncbi.nlm.nih.gov/37612327/)
+- [BrainLife.io](https://brainlife.io/datasets)
+- [Nature](https://www.nature.com/articles/s41597-023-02325-6)
 
 ### Major Dataset File Format Caveats
 ***
