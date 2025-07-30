@@ -10,6 +10,14 @@ The primary modalities of testing and diagnosing these types of seizures are the
 
 [OpenNeuro](https://openneuro.org) has the largest number of datasets for a variety of modalities, including the EEG and MRI. Hence, I will be starting by using datasets from this source.
 
+### Overview of NeuWillow and Dementia
+***
+NeuWillow will be studying
+
+### Overview of NeuWillow and Comorbidities
+***
+NeuWillow will be studying
+
 ### EEG/MRI Datasets and Generalized Epilepsy
 ***
 Below are some reliable sources that provide EEG and MRI datasets for Generalized Epilepsy:  
