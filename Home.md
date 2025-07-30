@@ -2,12 +2,20 @@
 ***
 NeuWillow is a [Computational Neuroscience](https://en.wikipedia.org/wiki/Computational_neuroscience) research project that zooms in on regions of the brain impacted by [Generalized Epilepsy](https://en.wikipedia.org/wiki/Generalized_epilepsy) and [Dementia](https://en.wikipedia.org/wiki/Dementia). Furthermore, comorbid mental illnesses, including [Major Depressive Disorder](https://en.wikipedia.org/wiki/Major_depressive_disorder) and [Panic Disorder](https://en.wikipedia.org/wiki/Panic_disorder).
 
-That's ***a lot***. But there are some specific questions this project aims to understand:
+That's ***a lot***. But there are some very specific questions this project aims to understand:
 - Does seizure frequency/severity play a role in early onset dementia? The converse?
 - Do these patients have similar/unique brain wave activity visible on an [Electroencephalography](https://en.wikipedia.org/wiki/Electroencephalography) (EEG)?
-- What changes over specific time periods?
-     - asdf
+- What can be ascertained from [Magnetic resonance imaging] (MRI)?
+- What drug regimens might alleviate symptoms (seizure-frequency/delirium) in the short-term, but cause a future increase?
 
+Of course, there are many, variables, such as gender, height/weight, previous injuries, current/past illnesses, hormone levels to name a few.
+
+Many reliable, open-source datasets are available that contain answers to some of these questions.
+
+NeuWillow aims to model the relative portions of the brain that can help find some of these answers.
+
+## Generalized Epilepsy
+***
 
 As Generalized Seizures impact, well, most of the brain, this presents a challenge. We know that the most common underlying factors include: dysfunctional [neuronal networks](https://en.wikipedia.org/wiki/Neural_network_(biology)), genetics, or brain trauma.[[1]](https://en.wikipedia.org/wiki/Generalized_seizure#cite_note-Devinsky_2024-2).
 
