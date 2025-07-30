@@ -2,9 +2,9 @@
 ***
 NeuWillow is a [Computational Neuroscience](https://en.wikipedia.org/wiki/Computational_neuroscience) research project that zooms in on regions of the brain impacted by [Generalized Epilepsy](https://en.wikipedia.org/wiki/Generalized_epilepsy) and [Dementia](https://en.wikipedia.org/wiki/Dementia). Furthermore, comorbid mental illnesses, including [Major Depressive Disorder](https://en.wikipedia.org/wiki/Major_depressive_disorder) and [Panic Disorder](https://en.wikipedia.org/wiki/Panic_disorder).
 
-That's a lot. But there are some specific questions this project aims to understand:
+That's ***a lot***. But there are some specific questions this project aims to understand:
 - Does seizure frequency/severity play a role in early onset dementia? The converse?
-- Do these patients have similar/unique brain wave activity on an [Electroencephalography](https://en.wikipedia.org/wiki/Electroencephalography) (EEG)?
+- Do these patients have similar/unique brain wave activity visible on an [Electroencephalography](https://en.wikipedia.org/wiki/Electroencephalography) (EEG)?
 - What changes over specific time periods?
      - asdf
 
