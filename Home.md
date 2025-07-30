@@ -12,7 +12,7 @@ Of course, there are many, variables, such as gender, height/weight, previous in
 
 Many reliable, open-source datasets are available that contain answers to some of these questions.
 
-NeuWillow aims to model the relative portions of the brain that can help find some of these answers.
+NeuWillow aims to model the relevant portions of the brain. And apply datasets that can help find some of these answers.
 
 ### Generalized Epilepsy
 ***
