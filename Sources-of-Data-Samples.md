@@ -6,9 +6,9 @@ NeuWillow will be studying a subset of [Generalized Epilepsy](https://en.wikiped
 
 It's important to remember that generalized epilepsy and seizures can originate and impact many parts of the brain. They frequently start on both lobes of the brain simultaneously. 
 
-The primary modalities of testing and diagnosing these types of seizures are the EEG and MRI. Note that there are many sub-types and categories of each of these modalities, which will be described in depth at a later date.
+The primary modalities of testing and diagnosing these types of seizures are the [Electroencephalography](https://en.wikipedia.org/wiki/Electroencephalography) (EEG) and [Magnetic resonance imaging](https://en.wikipedia.org/wiki/Magnetic_resonance_imaging) (MRI). Note that there are many categories of each of these modalities, which will be described in depth at a later date.
 
-[OpenNeuro](https://openneuro.org) seems to have the largest number of datasets for a variety of modalities, including the EEG and MRI.
+[OpenNeuro](https://openneuro.org) has the largest number of datasets for a variety of modalities, including the EEG and MRI. Hence, I will be starting by using datasets from this source.
 
 ### EEG/MRI Datasets and Generalized Epilepsy
 ***
