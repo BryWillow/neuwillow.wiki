@@ -4,11 +4,11 @@ NeuWillow is a [Computational Neuroscience](https://en.wikipedia.org/wiki/Comput
 
 That's ***a lot***. But there are some very specific questions this project aims to understand:
 - Does seizure frequency/severity play a role in early onset dementia? The converse?
-- Do any of the generalized seizure phases have commonalities detectable on an [Electroencephalography](https://en.wikipedia.org/wiki/Electroencephalography) (EEG): 
-    - Similar (if exists) lengths in or behavioral changes during the [Prodromal](https://pubmed.ncbi.nlm.nih.gov/29650466/) phase?
-    - Similar (if exists) auras, thoughts or behaviors during the [Pre-ictal](https://www.epilepsybehavior.com/article/S1525-5050(12)00073-X/abstract) phase?
-    - Anything identifiable during the [Ictal](https://www.sciencedirect.com/topics/neuroscience/ictal) phase?
-    - Any [Post-ictal](https://en.wikipedia.org/wiki/Postictal_state) behaviors or similarities?
+- Do any of the generalized seizure phases have commonalities detectable on an [Electroencephalography](https://en.wikipedia.org/wiki/Electroencephalography) (EEG)? At the neuron level?
+    - [Prodromal](https://pubmed.ncbi.nlm.nih.gov/29650466/): (If exists) Lengths in or behavioral changes?
+    - [Pre-ictal](https://www.epilepsybehavior.com/article/S1525-5050(12)00073-X/abstract): (If exists) Auras, panic, behavioral changes?
+    - [Ictal](https://www.sciencedirect.com/topics/neuroscience/ictal): Anything unique?
+    - [Post-ictal](https://en.wikipedia.org/wiki/Postictal_state): Panic? Duration?
 - What can be ascertained from [Magnetic resonance imaging] (MRI)?
 - What drug regimens might alleviate symptoms (seizure-frequency/delirium) in the short-term, but cause a future increase?
 
