@@ -7,7 +7,7 @@ The project gets its name "Neu" for [neuron](https://en.wikipedia.org/wiki/Neuro
 NeuWillow aims to create testable models of the regions of the brain impacted by these disorders and illnesses, and untangle any relationships.  
   
  
-
+<br>
 ### NeuWillow Project Objectivevs
 ***
 
