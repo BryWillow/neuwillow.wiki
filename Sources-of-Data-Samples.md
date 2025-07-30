@@ -42,7 +42,7 @@ Specifically, this means the data should have standardized fields, be properly f
 
 However, there is a major caveat: MNE-BIDS, and all other tools I have found to read BIDS datasets, are written in Python, not C#. 
 But, I do believe there is a workaround. 
-- The BIDS file format uses the NIFti format for storing images. There is a reliable third-party library called [Nifti.NET](https://github.com/plwp/Nifti.NET) that is written in C#. 
+- The BIDS file format uses the NIFti format for storing images. [Nifti.NET](https://github.com/plwp/Nifti.NET), a reliable C# library, is available to work with the NIFti file format. 
 - The remainder of the BIDS file format is written in .json for which C# has a native parsing library.  
 The work would be in identifying the what the fields in the .json mean, and parsing the .json file into C# objects.
 
