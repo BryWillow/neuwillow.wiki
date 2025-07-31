@@ -1,4 +1,4 @@
-### <u>NeuWillow Project Overview</u>
+### <u>NeuWillow Overview</u>
 ***
 NeuWillow is a [Computational Neuroscience](https://en.wikipedia.org/wiki/Computational_neuroscience) research project. The project gets its name "Neu" for [neuron](https://en.wikipedia.org/wiki/Neuron), and "Willow" for the tree-like structure of [dendrite](https://en.wikipedia.org/wiki/Dendrite) connections.
 
@@ -12,7 +12,7 @@ That's ***a lot***. But there are some very specific questions this project aims
 - [OpenfMRI](https://openfmri.org) and [OpenNeuro](https://openneuro.org) where scientists have graciously shared their research.
 - [The NeuWillow Model](https://github.com/BryWillow/neuwillow) that stitches neuron and brain activity, and all of the above together. <br><br>
 
-### NeuWillow Project Objectivevs
+### NeuWillow Objectivevs
 ***
 Note: This is by no means an exhaustive list, and will grow/shrink as research progresses.<br>
 - A single neuron can:
