@@ -7,7 +7,7 @@ That's ***a lot***. But there are some very specific questions this project aims
 - [Electroencephalography](https://en.wikipedia.org/wiki/Electroencephalography) (EEG).
 - [Magnetic resonance imaging](https://en.wikipedia.org/wiki/Magnetic_resonance_imaging) (MRI).
 - [Neuron behavior](https://en.wikipedia.org/wiki/Neuron) (Neuron) behavior. 
-- Open-source datasets] provided by OpenfMRI(https://openfmri.org) and OpenNeuro(https://openneuro.org) where scientists have graciously shared research.
+- Open-source datasets provided by [OpenfMRI](https://openfmri.org) and [OpenNeuro](https://openneuro.org) where scientists have graciously shared research.
 - [The NeuWillow Model]() that stitches neuron and brain activity together.
 
 
