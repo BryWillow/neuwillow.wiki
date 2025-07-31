@@ -9,7 +9,7 @@ That's ***a lot***. But there are some very specific questions this project aims
 - [Neuron behavior](https://en.wikipedia.org/wiki/Neuron) (Neuron) behavior. 
 - [OpenfMRI](https://openfmri.org) and [OpenNeuro](https://openneuro.org) where scientists have graciously shared their research.
 - [The NeuWillow Model](https://github.com/BryWillow/neuwillow) that stitches neuron and brain activity together.\
-\
+
 
 ### Generalized Epilepsy: A _<u>Primary Disorder</u>_ under study
 ***
