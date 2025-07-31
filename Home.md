@@ -10,8 +10,14 @@ That's ***a lot***. But there are some very specific questions this project aims
 - [OpenfMRI](https://openfmri.org) and [OpenNeuro](https://openneuro.org) where scientists have graciously shared their research.
 - [The NeuWillow Model](https://github.com/BryWillow/neuwillow) that stitches neuron and brain activity together.
 
+### Generalized Epilepsy
+***
+As Generalized Seizures impact, well, most of the brain, studying this illness presents a challenge. We know that the most common underlying causes include: 
+- dysfunctional [neuronal networks](https://en.wikipedia.org/wiki/Neural_network_(biology))
+- genetics
+- brain trauma.[[1]](https://en.wikipedia.org/wiki/Generalized_seizure#cite_note-Devinsky_2024-2).  
 
-:
+That said, we aim to answer the questions:
 - Does seizure frequency/severity play a role in early onset dementia? The converse?
 - Do any generalized seizure phases have commonalities detectable on an [Electroencephalography](https://en.wikipedia.org/wiki/Electroencephalography) (EEG)? At the neuron level?
     - [Prodromal](https://pubmed.ncbi.nlm.nih.gov/29650466/): (If exists) Pattern in length, or mood, such as increased anxiety or depression?
@@ -23,14 +29,9 @@ That's ***a lot***. But there are some very specific questions this project aims
 
 Of course, there are many, variables, such as gender, height/weight, previous injuries, current/past illnesses, hormone levels to name a few.
 
-Many reliable, open-source datasets are available that contain answers to some of these questions.
-
-NeuWillow aims to model the relevant portions of the brain. And apply datasets that can help find some of these answers.
-
 ### Generalized Epilepsy
 ***
 
-As Generalized Seizures impact, well, most of the brain, this presents a challenge. We know that the most common underlying factors include: dysfunctional [neuronal networks](https://en.wikipedia.org/wiki/Neural_network_(biology)), genetics, or brain trauma.[[1]](https://en.wikipedia.org/wiki/Generalized_seizure#cite_note-Devinsky_2024-2).
 
 and comorbid [Mental Illnesses](https://en.wikipedia.org/wiki/Mental_disorder), including [Anxiety Disorders](https://en.wikipedia.org/wiki/Anxiety) and [Major Depressive Disorders](https://en.wikipedia.org/wiki/Major_depressive_disorder).
 
