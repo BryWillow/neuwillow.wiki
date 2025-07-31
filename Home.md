@@ -32,9 +32,20 @@ Of course, there are many, variables, such as gender, height/weight, previous in
 
 ### <u>Primary Neurological Disorder</u>: Dementia
 ***
+<br><br>
 
 
-and comorbid [Mental Illnesses](https://en.wikipedia.org/wiki/Mental_disorder), including [Anxiety Disorders](https://en.wikipedia.org/wiki/Anxiety) and [Major Depressive Disorders](https://en.wikipedia.org/wiki/Major_depressive_disorder).
+### <u>Comorbid Mental Illness</u>: Panic Disorder
+***
+As Generalized Seizures impact, well, most of the brain, studying this disorder presents a challenge. We know that the most common underlying causes include: 
+- [Genetics][[1]](https://pmc.ncbi.nlm.nih.gov/articles/PMC10572646/) (Up ro ~70%)<br><br>
+
+### <u>Comorbid Mental Illness</u>: Major Depressive Disorder
+***
+asdf
+asdf
+<br<br>
+
 
 The project gets its name "Neu" for [neuron](https://en.wikipedia.org/wiki/Neuron), and "Willow" for the tree-like structure of [dendrite](https://en.wikipedia.org/wiki/Dendrite) connections.
 
