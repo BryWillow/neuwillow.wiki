@@ -11,7 +11,7 @@ That's ***a lot***. But there are some very specific questions this project aims
 - [The NeuWillow Model](https://github.com/BryWillow/neuwillow) that stitches neuron and brain activity together. <br><br>
 
 
-### Generalized Epilepsy: _<u>Primary Disorder</u>_ under study
+### Generalized Epilepsy: _<u>Primary Neurological Disorder</u>_
 ***
 As Generalized Seizures impact, well, most of the brain, studying this disorder presents a challenge. We know that the most common underlying causes include: 
 - [Genetics][[1]](https://pmc.ncbi.nlm.nih.gov/articles/PMC10572646/) (Up ro ~70%)
@@ -28,9 +28,9 @@ That said, we aim to answer the questions:
 - What can be ascertained from [Magnetic resonance imaging] (MRI)?
 - What drug regimens might alleviate symptoms (seizure-frequency/delirium) in the short-term, but cause a future increase?
 
-Of course, there are many, variables, such as gender, height/weight, previous injuries, current/past illnesses, hormone levels to name a few.
+Of course, there are many, variables, such as gender, height/weight, previous injuries, current/past illnesses, hormone levels to name a few. <br><br>
 
-### Generalized Epilepsy
+### Dementia: _<u>Primary Neurological Disorder</u>_
 ***
 
 
