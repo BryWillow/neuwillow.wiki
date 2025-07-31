@@ -36,16 +36,12 @@ Of course, there are many, variables, such as gender, height/weight, previous in
 ***
 <br><br>
 
-
 ### <u>Comorbid Mental Illness</u>: Panic Disorder
 ***
-As Generalized Seizures impact, well, most of the brain, studying this disorder presents a challenge. We know that the most common underlying causes include: 
-- [Genetics][[1]](https://pmc.ncbi.nlm.nih.gov/articles/PMC10572646/) (Up ro ~70%)<br><br>
+<br><br>
 
 ### <u>Comorbid Mental Illness</u>: Major Depressive Disorder
 ***
-asdf
-asdf
 <br<br>
 
 
