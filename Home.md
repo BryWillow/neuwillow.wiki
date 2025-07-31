@@ -14,20 +14,22 @@ That's ***a lot***. But there are some very specific questions this project aims
 
 ### NeuWillow Objectivevs
 ***
-Note: This is by no means an exhaustive list, and will grow/shrink as research progresses.<br>
-- A single neuron can:
-    - Have a variable number of dendrites.
-    - Have a configurable resting potential, besides -70.
-- A single neuron's dendrites' can:
-    - Have a variable number of spines, each with different spine neck lengths spine head widths.
-    - Have a different number of neurotransmitter receptor sites, ***both*** on the shaft and on the spine head.
-    - ***All*** receptor sites can be excitatory, inhibitory, or both.
-    - Have a decay algorithm where old dendrites die, and new dendrites grow.
-    - Have spines with configurable neck narrowing to reduce excitability passed to the dendrite.
+This list of objectives is by no means exhaustive. We will uncover more objectives along the way during the research process.
 
-- Simulate [post-synaptic](https://en.wikipedia.org/wiki/Postsynaptic_potential) activity in [dendrites](https://en.wikipedia.org/wiki/Dendrite) with different types of inhibitory and excitatory [neurotransmitters](https://en.wikipedia.org/wiki/Neurotransmitter). A few relevant neurotransmitters include [Acetylcholine](https://en.wikipedia.org/wiki/Acetylcholine) (memory and convulsions), [Dopamine](https://en.wikipedia.org/wiki/Dopamine) (mental illnesses), [GABA](https://en.wikipedia.org/wiki/GABA), and [Glutamate](https://en.wikipedia.org/wiki/Glutamate_neurotransmitter) (learning and memory).
+- Simulate the release of [neurotransmitters](https://en.wikipedia.org/wiki/Neurotransmitter) from a presynaptic neuron. Including those that have different types of properties, including inhibitory, excitatory, and both, into the synapse. Some neurotransmitters under study are:
+    - [Acetylcholine](https://en.wikipedia.org/wiki/Acetylcholine) (memory and convulsions)
+    - [Dopamine](https://en.wikipedia.org/wiki/Dopamine) (mental illnesses)
+    - [GABA](https://en.wikipedia.org/wiki/GABA)
+    - [Glutamate](https://en.wikipedia.org/wiki/Glutamate_neurotransmitter) (learning and memory)
 
-- Activate [neurotransmitter receptors](https://en.wikipedia.org/wiki/) and open [ion channels](https://en.wikipedia.org/wiki/Ion_channel).
+- Simulate the following [neurotransmitters](https://en.wikipedia.org/wiki/Neurotransmitter) receptor binding scenarios on the post-synaptic neuron:
+    - The [dendrite spine's head](asdf).
+    - The [dendrite shaft](asdf).
+    - The [neuron](asdf) itself.
+
+- Simulate the reuptake process, and how enzymes decay neurotransmitters when a binding is unsuccessful.
+
+- Activate [neurotransmitter receptors](https://en.wikipedia.org/wiki/) and open [ion channels](https://en.wikipedia.org/wiki/Ion_channel) on a successful neurotransmitter binding.
 
 - Identify causes of [dendrite spine head and neck](https://www.sciencedirect.com/topics/immunology-and-microbiology/dendritic-spine) morphology and its relationship to [neuroplasticity](https://en.wikipedia.org/wiki/Neuroplasticity).
 
