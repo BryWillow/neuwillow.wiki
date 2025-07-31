@@ -14,6 +14,13 @@ That's ***a lot***. But there are some very specific questions this project aims
 
 ### NeuWillow Project Objectivevs
 ***
+- Create a model for a single neuron where:
+    - A neuron can act as a pre or post-synaptic neuron.
+    - The neuron can have a variable number of dendrites (if multipolar).
+    - Each dendrite can have a variable number of spines with different neck lengths spine widths.
+    - Each dendrite ***and*** spine can have a different number of neurotransmitter receptor sites.
+    - ***All*** receptor sites can accept different types of neurotransmitters (excitatory are usually on the head, inhibitory on the shaft) 
+
 
 - Simulate [post-synaptic](https://en.wikipedia.org/wiki/Postsynaptic_potential) activity in [dendrites](https://en.wikipedia.org/wiki/Dendrite) with different types of inhibitory and excitatory [neurotransmitters](https://en.wikipedia.org/wiki/Neurotransmitter). A few relevant neurotransmitters include [Acetylcholine](https://en.wikipedia.org/wiki/Acetylcholine) (memory and convulsions), [Dopamine](https://en.wikipedia.org/wiki/Dopamine) (mental illnesses), [GABA](https://en.wikipedia.org/wiki/GABA), and [Glutamate](https://en.wikipedia.org/wiki/Glutamate_neurotransmitter) (learning and memory).
 
