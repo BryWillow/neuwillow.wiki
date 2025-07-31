@@ -14,13 +14,16 @@ That's ***a lot***. But there are some very specific questions this project aims
 
 ### NeuWillow Project Objectivevs
 ***
-- Create a model for a single neuron where:
-    - A neuron can act as a pre or post-synaptic neuron.
-    - The neuron can have a variable number of dendrites (if multipolar).
-    - Each dendrite can have a variable number of spines with different neck lengths spine widths.
-    - Each dendrite ***and*** spine can have a different number of neurotransmitter receptor sites.
-    - ***All*** receptor sites can accept different types of neurotransmitters (excitatory are usually on the head, inhibitory on the shaft) 
-
+Note: This is by no means an exhaustive list, and will grow/shrink as research progresses.<br>
+- A single neuron can:
+    - Have a variable number of dendrites.
+    - Have a configurable resting potential, besides -70.
+- A single neuron's dendrite's can:
+    - Have a variable number of spines, each with different spine neck lengths spine head widths.
+    - Have a different number of neurotransmitter receptor sites, ***both*** on the shaft and on the spine head.
+    - ***All*** receptor sites can be excitatory, inhibitory, or both.
+    - Have a decay algorithm where old dendrites die, and new dendrites grow.
+    - Have spines with configurable neck narrowing to reduce excitability passed to the dendrite.
 
 - Simulate [post-synaptic](https://en.wikipedia.org/wiki/Postsynaptic_potential) activity in [dendrites](https://en.wikipedia.org/wiki/Dendrite) with different types of inhibitory and excitatory [neurotransmitters](https://en.wikipedia.org/wiki/Neurotransmitter). A few relevant neurotransmitters include [Acetylcholine](https://en.wikipedia.org/wiki/Acetylcholine) (memory and convulsions), [Dopamine](https://en.wikipedia.org/wiki/Dopamine) (mental illnesses), [GABA](https://en.wikipedia.org/wiki/GABA), and [Glutamate](https://en.wikipedia.org/wiki/Glutamate_neurotransmitter) (learning and memory).
 
@@ -50,23 +53,27 @@ That said, we aim to answer the questions:
 - What can be ascertained from [Magnetic resonance imaging] (MRI)?
 - What drug regimens might alleviate symptoms (seizure-frequency/delirium) in the short-term, but cause a future increase?
 
-Of course, there are many, variables, such as gender, height/weight, previous injuries, current/past illnesses, hormone levels to name a few. 
+Of course, there are many, variables, such as gender, height/weight, previous injuries, current/past illnesses, hormone levels to name a few.
 <br><br>
 
 ### <u>Primary Neurological Disorder</u>: Dementia
 ***
+TOOD:
 <br><br>
 
 ### <u>Comorbid Mental Illness</u>: Panic Disorder
 ***
+TODO:
 <br><br>
 
 ### <u>Comorbid Mental Illness</u>: Major Depressive Disorder
 ***
+TODO:
 <br<br>
 
 ### Citations
 ***
+TODO: Finish citations. <br><br>
 Devinsky O, Elder C, Sivathamboo S, Scheffer IE, Koepp MJ. Idiopathic Generalized Epilepsy: Misunderstandings, Challenges, and Opportunities. Neurology. 2024 Feb 13;102(3):e208076. doi: 10.1212/WNL.0000000000208076. Epub 2023 Dec 28. PMID: 38165295; PMCID: PMC11097769.
 
 Besag FMC, Vasey MJ. Prodrome in epilepsy. Epilepsy Behav. 2018 Jun;83:219-233. doi: 10.1016/j.yebeh.2018.03.019. Epub 2018 Apr 10. PMID: 29650466.
