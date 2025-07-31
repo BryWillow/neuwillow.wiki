@@ -8,10 +8,9 @@ That's ***a lot***. But there are some very specific questions this project aims
 - [Magnetic resonance imaging](https://en.wikipedia.org/wiki/Magnetic_resonance_imaging) (MRI).
 - [Neuron behavior](https://en.wikipedia.org/wiki/Neuron) (Neuron) behavior. 
 - [OpenfMRI](https://openfmri.org) and [OpenNeuro](https://openneuro.org) where scientists have graciously shared their research.
-- [The NeuWillow Model](https://github.com/BryWillow/neuwillow) that stitches neuron and brain activity together. \\
-  
-
-
+- [The NeuWillow Model](https://github.com/BryWillow/neuwillow) that stitches neuron and brain activity together.\
+\
+\  
 ### Generalized Epilepsy: A _<u>Primary Disorder</u>_ under study
 ***
 As Generalized Seizures impact, well, most of the brain, studying this disorder presents a challenge. We know that the most common underlying causes include: 
