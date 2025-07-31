@@ -2,7 +2,16 @@
 ***
 NeuWillow is a [Computational Neuroscience](https://en.wikipedia.org/wiki/Computational_neuroscience) research project that zooms in on regions of the brain impacted by [Generalized Epilepsy](https://en.wikipedia.org/wiki/Generalized_epilepsy) and [Dementia](https://en.wikipedia.org/wiki/Dementia). Furthermore, comorbid mental illnesses, including [Major Depressive Disorder](https://en.wikipedia.org/wiki/Major_depressive_disorder) and [Panic Disorder](https://en.wikipedia.org/wiki/Panic_disorder).
 
-That's ***a lot***. But there are some very specific questions this project aims to understand:
+That's ***a lot***. But there are some very specific questions this project aims to understand through the use of:
+- [Functional magnetic resonance imaging](https://en.wikipedia.org/wiki/Functional_magnetic_resonance_imaging) (fMRI).
+- [Electroencephalography](https://en.wikipedia.org/wiki/Electroencephalography) (EEG).
+- [Magnetic resonance imaging](https://en.wikipedia.org/wiki/Magnetic_resonance_imaging) (MRI).
+- [Neuron behavior](https://en.wikipedia.org/wiki/Neuron) (Neuron) behavior. 
+- Open-source datasets] provided by OpenfMRI(https://openfmri.org) and OpenNeuro(https://openneuro.org) where scientists have graciously shared research.
+- [The NeuWillow Model]() that stitches neuron and brain activity together.
+
+
+:
 - Does seizure frequency/severity play a role in early onset dementia? The converse?
 - Do any generalized seizure phases have commonalities detectable on an [Electroencephalography](https://en.wikipedia.org/wiki/Electroencephalography) (EEG)? At the neuron level?
     - [Prodromal](https://pubmed.ncbi.nlm.nih.gov/29650466/): (If exists) Pattern in length, or mood, such as increased anxiety or depression?
