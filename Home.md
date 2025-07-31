@@ -18,7 +18,7 @@ Note: This is by no means an exhaustive list, and will grow/shrink as research p
 - A single neuron can:
     - Have a variable number of dendrites.
     - Have a configurable resting potential, besides -70.
-- A single neuron's dendrite's can:
+- A single neuron's dendrites' can:
     - Have a variable number of spines, each with different spine neck lengths spine head widths.
     - Have a different number of neurotransmitter receptor sites, ***both*** on the shaft and on the spine head.
     - ***All*** receptor sites can be excitatory, inhibitory, or both.
