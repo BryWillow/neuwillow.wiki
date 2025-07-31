@@ -12,10 +12,10 @@ That's ***a lot***. But there are some very specific questions this project aims
 
 ### Generalized Epilepsy
 ***
-As Generalized Seizures impact, well, most of the brain, studying this illness presents a challenge. We know that the most common underlying causes include: 
-- dysfunctional [neuronal networks](https://en.wikipedia.org/wiki/Neural_network_(biology))
-- genetics
-- brain trauma.[[1]](https://en.wikipedia.org/wiki/Generalized_seizure#cite_note-Devinsky_2024-2).  
+As Generalized Seizures impact, well, most of the brain, studying this disorder presents a challenge. We know that the most common underlying causes include: 
+- [Genetics][[1]](https://pmc.ncbi.nlm.nih.gov/articles/PMC10572646/) (Up ro ~70%)
+- [Dysfunctional neuronal networks](https://www.sciencedirect.com/science/article/pii/S2173580822001717)
+- Brain trauma.[[1]](https://en.wikipedia.org/wiki/Generalized_seizure#cite_note-Devinsky_2024-2).  
 
 That said, we aim to answer the questions:
 - Does seizure frequency/severity play a role in early onset dementia? The converse?
