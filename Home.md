@@ -8,7 +8,7 @@ That's ***a lot***. But there are some very specific questions this project aims
 - [Functional magnetic resonance imaging](https://en.wikipedia.org/wiki/Functional_magnetic_resonance_imaging) (fMRI).
 - [Electroencephalography](https://en.wikipedia.org/wiki/Electroencephalography) (EEG).
 - [Magnetic resonance imaging](https://en.wikipedia.org/wiki/Magnetic_resonance_imaging) (MRI).
-- [Neuron behavior](https://en.wikipedia.org/wiki/Neuron) (Neuron) behavior. 
+- [Neuron](https://en.wikipedia.org/wiki/Neuron) excitability, or lack thereof. 
 - [OpenfMRI](https://openfmri.org) and [OpenNeuro](https://openneuro.org) where scientists have graciously shared their research.
 - [The NeuWillow Model](https://github.com/BryWillow/neuwillow) that stitches neuron and brain activity, and all of the above together. <br><br>
 
