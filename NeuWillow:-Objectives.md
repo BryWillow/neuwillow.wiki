@@ -1,5 +1,3 @@
-### NeuWillow Objectives
-***
 This list of objectives is by no means exhaustive. We will uncover more objectives along the way during the research process.
 
 - Read and convert [BIDS](https://bids.neuroimaging.io/index.html) data structures into C# objects. Currently, there is only a Python Library to do this.
