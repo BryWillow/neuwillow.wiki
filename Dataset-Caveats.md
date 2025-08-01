@@ -10,3 +10,7 @@ But, I do believe there is a workaround.
 - The remainder of the BIDS file format is written in .json for which C# has a native parsing library.  
 
 The work will be in identifying what the fields in the .json mean, and parsing the .json file into C# objects. The file format is standard, and clearly outlined in the BIDS specification. And we can also make use of many of the existing Python scripts for additional clarification. So, the good news is that we should have all the tools we need to read BIDS files. The bad news is that it will likely take some time to build, and to fit all of the pieces together.
+
+### <u>Citations</u>
+***
+TODO: Finish citations. <br><br>
