@@ -12,16 +12,6 @@ That's ***a lot***. But there are some very specific questions this project aims
 - [OpenfMRI](https://openfmri.org) and [OpenNeuro](https://openneuro.org) where scientists have graciously shared their research.
 - [The NeuWillow Model](https://github.com/BryWillow/neuwillow) that stitches neuron and brain activity, and all of the above together. <br><br>
 
-### <u>Comorbid Mental Illness</u>: Panic Disorder
-***
-TODO:
-<br><br>
-
-### <u>Comorbid Mental Illness</u>: Major Depressive Disorder
-***
-TODO:
-<br<br>
-
 ### Citations
 ***
 TODO: Finish citations. <br><br>
