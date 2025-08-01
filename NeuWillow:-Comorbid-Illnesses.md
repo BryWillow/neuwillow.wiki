@@ -1,11 +1,11 @@
 ### <u>Comborbid Illness</u>: Panic Disorder
 ***
-TOOD:
+TODO:
 <br><br>
 
 ### <u>Comborbid Illness</u>: Major Depression
 ***
-TOOD:
+TODO:
 <br><br>
 
 ### <u>Citations</u>
