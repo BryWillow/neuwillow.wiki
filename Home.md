@@ -21,9 +21,3 @@ Besag FMC, Vasey MJ. Prodrome in epilepsy. Epilepsy Behav. 2018 Jun;83:219-233. 
 
 Ozan Kocadagli, Ezgi Ozer, Arnaldo G. Batista, Preictal phase detection on EEG signals using hybridized machine learning classifiers with a novel feature selection procedure based GAs and ICOMP, Expert Systems with Applications, Volume 212, 2023, 118825, ISSN 0957-4174,
 (https://doi.org/10.1016/j.eswa.2022.118825).
-
-<footer
-          class="text-center text-lg-start text-white"
-          style="background-color: #3e4551"
-          height = 100>
-</footer>
