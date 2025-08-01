@@ -12,11 +12,13 @@ That's ***a lot***. But there are some very specific questions this project aims
 - [OpenfMRI](https://openfmri.org) and [OpenNeuro](https://openneuro.org) where scientists have graciously shared their research.
 - [The NeuWillow Model](https://github.com/BryWillow/neuwillow) that stitches neuron and brain activity, and all of the above together. <br><br>
 
-### NeuWillow Objectivevs
+### NeuWillow Objectives
 ***
 This list of objectives is by no means exhaustive. We will uncover more objectives along the way during the research process.
 
-- Simulate the release of [neurotransmitters](https://en.wikipedia.org/wiki/Neurotransmitter) from a presynaptic neuron. Including those that have different types of properties, including inhibitory, excitatory, and both, into the synapse. Some neurotransmitters under study are:
+- Read and convert [BIDS](https://bids.neuroimaging.io/index.html) data structures into C# objects. Currently, there is only a Python Library to do this.
+
+- Simulate the release of [neurotransmitters](https://en.wikipedia.org/wiki/Neurotransmitter) from a presynaptic neuron. Including those with inhibitory, excitatory, and both properties, into the synapse. This "kicks off" the simulation. Some neurotransmitters under study are:
     - [Acetylcholine](https://en.wikipedia.org/wiki/Acetylcholine) (memory and convulsions)
     - [Dopamine](https://en.wikipedia.org/wiki/Dopamine) (mental illnesses)
     - [GABA](https://en.wikipedia.org/wiki/GABA)
