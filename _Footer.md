@@ -1,1 +1,1 @@
-<span style="background-color: "#3e4551";">This text has a yellow background.</span>
+<span style="background-color: yellow;">This text has a yellow background.</span>
