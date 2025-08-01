@@ -1,6 +1,6 @@
 This static list of objectives is by **_no means_** exhaustive, nor complete. During the research process, it might become apparent that some of the objectives stated below are not complete, irrelevant, or that we might need to add new objectives. This list is a starting point; the questions that we want to answer as of now.
 
-- It's a show-stopper if we cannot read and process [BIDS](https://bids.neuroimaging.io/index.html) datasets. Our plan to do so is outlined [here](https://github.com/BryWillow/neuwillow/wiki/Dataset-Caveats).
+- Read and process [BIDS](https://bids.neuroimaging.io/index.html) datasets. This is a show-stopper. Our plan to do so is outlined [here](https://github.com/BryWillow/neuwillow/wiki/Dataset-Caveats).
 
 - Simulate the release of [neurotransmitters](https://en.wikipedia.org/wiki/Neurotransmitter) from a presynaptic neuron. Including those with inhibitory, excitatory, and both properties, into the synapse. This "kicks off" the simulation. Some neurotransmitters under study are:
     - [Acetylcholine](https://en.wikipedia.org/wiki/Acetylcholine) (memory and convulsions)
