@@ -2,7 +2,7 @@ This static list of objectives is by **_no means_** exhaustive, nor complete. Du
 
 - Read and process [BIDS](https://bids.neuroimaging.io/index.html) datasets. This is a show-stopper. Our plan to do so is outlined [here](https://github.com/BryWillow/neuwillow/wiki/Dataset-Caveats).
 
-- Start the simulation process with an action potential in the pre-synaptic neuron. Simulations will provide all necessary configuration to begin the process. Our plan is outlined [here](a).
+- Start the simulation process by triggering an action potential in the pre-synaptic neuron. Each simulation will provide its own configuration to begin the simulation process. Our plan is outlined [here](a).
 
 - Simulate the release of [neurotransmitters](https://en.wikipedia.org/wiki/Neurotransmitter) from a presynaptic neuron. Including those with inhibitory, excitatory, and both properties, into the synapse. This "kicks off" the simulation. Some neurotransmitters under study are:
     - [Acetylcholine](https://en.wikipedia.org/wiki/Acetylcholine) (memory and convulsions)
