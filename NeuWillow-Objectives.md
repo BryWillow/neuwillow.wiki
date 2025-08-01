@@ -1,8 +1,29 @@
-  - Model regions of the brain impacted by the above neurological disorders and mental illnesses.
-  - Create or use existing quantitative scales for measuring severity.
-  - Gather relevant open-source data from EEG, MRI, fMRI, and other relevant tests
-  - The NIH, OpenNeuro, and GitHub provide reputable, reliable datasets.
-  - Read data in the industry-standard Brain Imaging Data Structure (BIDS) format.
-  - Train the models based on data from these studies.
-  - Start introducing classes of medication to the model.
-  - Quantitatively measure impact and severity for each class of medication.
+### NeuWillow Objectives
+***
+This list of objectives is by no means exhaustive. We will uncover more objectives along the way during the research process.
+
+- Read and convert [BIDS](https://bids.neuroimaging.io/index.html) data structures into C# objects. Currently, there is only a Python Library to do this.
+
+- Simulate the release of [neurotransmitters](https://en.wikipedia.org/wiki/Neurotransmitter) from a presynaptic neuron. Including those with inhibitory, excitatory, and both properties, into the synapse. This "kicks off" the simulation. Some neurotransmitters under study are:
+    - [Acetylcholine](https://en.wikipedia.org/wiki/Acetylcholine) (memory and convulsions)
+    - [Dopamine](https://en.wikipedia.org/wiki/Dopamine) (mental illnesses)
+    - [GABA](https://en.wikipedia.org/wiki/GABA)
+    - [Glutamate](https://en.wikipedia.org/wiki/Glutamate_neurotransmitter) (learning and memory)
+
+- Simulate the following [neurotransmitters](https://en.wikipedia.org/wiki/Neurotransmitter) receptor binding scenarios on the post-synaptic neuron:
+    - The [dendrite spine's head](asdf).
+    - The [dendrite shaft](asdf).
+    - The [neuron](asdf) itself.
+
+- Simulate the reuptake process, and how enzymes decay neurotransmitters when a binding is unsuccessful.
+
+- Activate [neurotransmitter receptors](https://en.wikipedia.org/wiki/) and open [ion channels](https://en.wikipedia.org/wiki/Ion_channel) on a successful neurotransmitter binding.
+
+- Identify causes of [dendrite spine head and neck](https://www.sciencedirect.com/topics/immunology-and-microbiology/dendritic-spine) morphology and its relationship to [neuroplasticity](https://en.wikipedia.org/wiki/Neuroplasticity).
+
+- Generate [action potentials](https://en.wikipedia.org/wiki/Action_potential), track their paths down [axons](https://en.wikipedia.org/wiki/Axon) to [synaptic vesicles](https://en.wikipedia.org/wiki/Synaptic_vesicle).
+
+- Simulate what neurotransmitters pass through the [axon terminal](https://en.wikipedia.org/wiki/Axon_terminal) into the [synapse]()  between the post-synaptic neuron. What neurotransmitters are part of the [reuptake process](https://en.wikipedia.org/wiki/Reuptake), float away and degraged by [enzymes](https://en.wikipedia.org/wiki/Enzyme_inhibitor), or bind to post-synaptic receptor sites.
+<br><br>
+
+- After reading the datasets, start with finding markers in the EEG datasets, as those should be the most egregious. Depending on the findings, it would be great to move on to fMRI datasets, but it's too early to determine.
