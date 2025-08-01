@@ -27,3 +27,7 @@ This list of objectives is by no means exhaustive. We will uncover more objectiv
 <br><br>
 
 - After reading the datasets, start with finding markers in the EEG datasets, as those should be the most egregious. Depending on the findings, it would be great to move on to fMRI datasets, but it's too early to determine.
+
+### <u>Citations</u>
+***
+TODO: Finish citations. <br><br>
