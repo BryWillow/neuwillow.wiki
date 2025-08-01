@@ -1,4 +1,4 @@
-### Major Dataset File Format Caveats
+### Dataset File Format Caveats
 ***
 Conveniently they are [BIDS-compliant](https://bids.neuroimaging.io/index.html), and can be validated with a handful of open-source tools for completeness and correctness. Namely, [MNE-BIDS](https://mne.tools/mne-bids/stable/auto_examples/read_bids_datasets.html), is the most popular, and has support within the community. 
 
