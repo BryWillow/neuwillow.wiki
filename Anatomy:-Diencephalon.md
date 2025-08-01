@@ -18,6 +18,10 @@ The [Diencephalon](https://en.wikipedia.org/wiki/Diencephalon), a key part of th
 ***
 <img width="701" height="539" alt="Screenshot 2025-07-28 at 8 16 25 PM" src="https://github.com/user-attachments/assets/ca644c15-42cc-4d00-975b-913784c49faa" />
 
+### <u>Citations</u>
+***
+TODO: Finish citations. <br><br>
+
 ### Useful Links
 ***
 - [Diencephalon Anatomy](https://www.sciencedirect.com/topics/neuroscience/diencephalon)
