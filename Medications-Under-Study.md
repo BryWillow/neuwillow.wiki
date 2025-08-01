@@ -12,3 +12,6 @@ NeuWillow will be studying the following list of medications:
 |[Selective Serotonin Reuptake Inhibitors](https://en.wikipedia.org/wiki/Selective_serotonin_reuptake_inhibitor)|[Prozac](https://medlineplus.gov/druginfo/meds/a689006.html)|[Prozac](https://medlineplus.gov/druginfo/meds/a689006.html)|[Anxiety](https://medlineplus.gov/anxiety.html), [Depression](https://medlineplus.gov/depression.html)
 |[Selective Serotonin Reuptake Inhibitors](https://en.wikipedia.org/wiki/Selective_serotonin_reuptake_inhibitor)|[Paxil](https://medlineplus.gov/druginfo/meds/a698032.html)|[Paroxetine](https://medlineplus.gov/druginfo/meds/a698032.html)|[Anxiety](https://medlineplus.gov/anxiety.html), [Depression](https://medlineplus.gov/depression.html) 
 |||
+### <u>Citations</u>
+***
+TODO: Finish citations. <br><br>
