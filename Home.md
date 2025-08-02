@@ -13,6 +13,11 @@ And the following [_**two comorbid conditions**_](https://github.com/BryWillow/n
 
 That's ***a lot***. However, many root causes, prescribed [medications](https://github.com/BryWillow/neuwillow/wiki/Medications-Under-Study), and treatment plans are overlapping.
 
+### <u>NeuWillow Objectives</u>
+***
+- [Creating the NeuWillow Model](https://github.com/BryWillow/neuwillow/wiki/NeuWillow:-Model-Creation)
+- 
+
 ### <u>Research Modalities</u>
 ***
 Below are the tests we plan on using as part of the NeuWillow research project:
@@ -28,11 +33,6 @@ Below are the locations of the datasets we will be using.
 - [OpenfMRI](https://openfmri.org): Ror datasets using the fMRI modality.
 <br>
 These sites appear to be the industry standard and most comprehensive. The NIH has datasets as well, but the selection is much more limited, and the format does not appear to be standardized.
-
-### <u>NeuWillow Objectives</u>
-***
-- [Creating the NeuWillow Model](https://github.com/BryWillow/neuwillow/wiki/NeuWillow:-Model-Creation)
-- 
 
 ### Citations
 ***
