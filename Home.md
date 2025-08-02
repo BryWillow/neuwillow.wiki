@@ -2,9 +2,18 @@
 ***
 NeuWillow is a [Computational Neuroscience](https://en.wikipedia.org/wiki/Computational_neuroscience) research project. The project gets its name "Neu" for [neuron](https://en.wikipedia.org/wiki/Neuron), and "Willow" for the tree-like structure of [dendrite](https://en.wikipedia.org/wiki/Dendrite) connections.
 
-This project zooms in on regions of the brain impacted by [Generalized Epilepsy](https://en.wikipedia.org/wiki/Generalized_epilepsy) and [Dementia](https://en.wikipedia.org/wiki/Dementia). Furthermore, on comorbid mental illnesses, including [Major Depressive Disorder](https://en.wikipedia.org/wiki/Major_depressive_disorder) and [Panic Disorder](https://en.wikipedia.org/wiki/Panic_disorder).
+This project zooms in on regions of the brain impacted by the following two neurological conditions:
+- [Generalized Epilepsy](https://en.wikipedia.org/wiki/Generalized_epilepsy)
+- [Dementia](https://en.wikipedia.org/wiki/Dementia)
+And the following two comorbid conditions:
+- [Major Depressive Disorder](https://en.wikipedia.org/wiki/Major_depressive_disorder)
+- [Panic Disorder](https://en.wikipedia.org/wiki/Panic_disorder).
 
-That's ***a lot***. But there are some very specific questions this project aims to understand, through the use of:
+That's ***a lot***. However, many root causes, prescribed [medications](https://github.com/BryWillow/neuwillow/wiki/Medications-Under-Study), and treatment plans are overlapping.
+
+### <u>Research Modalities</u>
+***
+Below are the tests we plan on using as part of the NeuWillow research project:
 - [Functional magnetic resonance imaging](https://en.wikipedia.org/wiki/Functional_magnetic_resonance_imaging) (fMRI).
 - [Electroencephalography](https://en.wikipedia.org/wiki/Electroencephalography) (EEG).
 - [Magnetic resonance imaging](https://en.wikipedia.org/wiki/Magnetic_resonance_imaging) (MRI).
@@ -12,7 +21,11 @@ That's ***a lot***. But there are some very specific questions this project aims
 
 ### <u>Sources of Data</u>
 ***
-- [OpenfMRI](https://openfmri.org) and [OpenNeuro](https://openneuro.org) where scientists have graciously shared their research.
+Below are the locations of the datasets we will be using.
+- [OpenNeuro](https://openneuro.org): For datasets using the EEG and MRI modalities.
+- [OpenfMRI](https://openfmri.org): Ror datasets using the fMRI modality.
+<br>
+These sites appear to be the industry standard and most comprehensive. The NIH has datasets as well, but the selection is much more limited, and the format does not appear to be standardized.
 
 ### <u>NeuWillow Objectives</u>
 ***
