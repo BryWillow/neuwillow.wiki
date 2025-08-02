@@ -2,12 +2,12 @@
 ***
 NeuWillow is a [Computational Neuroscience](https://en.wikipedia.org/wiki/Computational_neuroscience) research project. The project gets its name "Neu" for [neuron](https://en.wikipedia.org/wiki/Neuron), and "Willow" for the tree-like structure of [dendrite](https://en.wikipedia.org/wiki/Dendrite) connections.
 
-This project zooms in on regions of the brain impacted by the following two neurological conditions:
+This project zooms in on regions of the brain impacted by the following _**primary two neurological conditions**_:
 - [Generalized Epilepsy](https://en.wikipedia.org/wiki/Generalized_epilepsy)
 - [Dementia](https://en.wikipedia.org/wiki/Dementia)  
 
 
-And the following two comorbid conditions:
+And the following _**two comorbid conditions**_:
 - [Major Depressive Disorder](https://en.wikipedia.org/wiki/Major_depressive_disorder)
 - [Panic Disorder](https://en.wikipedia.org/wiki/Panic_disorder)
 
