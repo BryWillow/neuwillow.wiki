@@ -1,6 +1,6 @@
 ### <u>Overview</u>
 ***
-NeuWillow is a [Computational Neuroscience](https://en.wikipedia.org/wiki/Computational_neuroscience) research project. The project gets its name "Neu" for [neuron](https://en.wikipedia.org/wiki/Neuron), and "Willow" for the tree-like structure of [dendrite](https://en.wikipedia.org/wiki/Dendrite) connections.
+NeuWillow is a [Computational Neuroscience](https://en.wikipedia.org/wiki/Computational_neuroscience) research project. The project gets its name "Neu" for [neurons](https://en.wikipedia.org/wiki/Neuron), and "Willow" for the tree, as its intricate branch structures resemble [dendrites](https://en.wikipedia.org/wiki/Dendrite) and their connections. The tree has a natural ability to shed and regrow, is flexible, and known to have natural [pain-relieving](https://en.wikipedia.org/wiki/Salicin) properties in its bark.  
 
 This project zooms in on regions of the brain impacted by the following [_**primary two neurological conditions**_](https://github.com/BryWillow/neuwillow/wiki/NeuWillow:-Primary-Conditions):
 - [Generalized Epilepsy](https://en.wikipedia.org/wiki/Generalized_epilepsy)
