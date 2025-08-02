@@ -1,4 +1,4 @@
-### <u>NeuWillow Overview</u>
+### <u>Overview</u>
 ***
 NeuWillow is a [Computational Neuroscience](https://en.wikipedia.org/wiki/Computational_neuroscience) research project. The project gets its name "Neu" for [neuron](https://en.wikipedia.org/wiki/Neuron), and "Willow" for the tree-like structure of [dendrite](https://en.wikipedia.org/wiki/Dendrite) connections.
 
@@ -13,7 +13,7 @@ And the following [_**two comorbid conditions**_](https://github.com/BryWillow/n
 
 That's ***a lot***. However, many root causes, prescribed [medications](https://github.com/BryWillow/neuwillow/wiki/Medications-Under-Study), and treatment plans are overlapping.
 
-### <u>NeuWillow Objectives</u>
+### <u>Objectives</u>
 ***
 - [Creating the NeuWillow Model](https://github.com/BryWillow/neuwillow/wiki/NeuWillow:-Model-Creation)
 - 
