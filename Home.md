@@ -15,6 +15,7 @@ That's ***a lot***. However, many root causes, prescribed [medications](https://
 
 ### <u>Objectives</u>
 ***
+- [Learn the Anatomy](https://github.com/BryWillow/neuwillow/wiki/NeuWillow:-Anatomy)
 - [Read Existing Data]()
 - [Creating the NeuWillow Model](https://github.com/BryWillow/neuwillow/wiki/NeuWillow:-Model-Creation)
 - 
