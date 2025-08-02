@@ -4,11 +4,12 @@ NeuWillow is a [Computational Neuroscience](https://en.wikipedia.org/wiki/Comput
 
 This project zooms in on regions of the brain impacted by the following two neurological conditions:
 - [Generalized Epilepsy](https://en.wikipedia.org/wiki/Generalized_epilepsy)
-- [Dementia](https://en.wikipedia.org/wiki/Dementia)
-<br>
+- [Dementia](https://en.wikipedia.org/wiki/Dementia)  
+
+
 And the following two comorbid conditions:
 - [Major Depressive Disorder](https://en.wikipedia.org/wiki/Major_depressive_disorder)
-- [Panic Disorder](https://en.wikipedia.org/wiki/Panic_disorder).
+- [Panic Disorder](https://en.wikipedia.org/wiki/Panic_disorder)
 
 That's ***a lot***. However, many root causes, prescribed [medications](https://github.com/BryWillow/neuwillow/wiki/Medications-Under-Study), and treatment plans are overlapping.
 
