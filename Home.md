@@ -11,10 +11,11 @@ And the following [_**two comorbid conditions**_](https://github.com/BryWillow/n
 - [Major Depressive Disorder](https://en.wikipedia.org/wiki/Major_depressive_disorder)
 - [Panic Disorder](https://en.wikipedia.org/wiki/Panic_disorder)
 
-That's ***a lot***. However, many root causes, prescribed [medications](https://github.com/BryWillow/neuwillow/wiki/Medications-Under-Study), and treatment plans are overlapping.
+That's ***a lot***. However, many root causes, prescribed [medications](https://github.com/BryWillow/neuwillow/wiki/Medications-Under-Study), and treatment plans are overlapping. And many plans don't work effectively, if at all. The goal of this project is not to find cures, but to better identify root causes, thus leading to better plans of treatment.
 
 ### <u>Objectives</u>
 ***
+- [Read Existing Data]()
 - [Creating the NeuWillow Model](https://github.com/BryWillow/neuwillow/wiki/NeuWillow:-Model-Creation)
 - 
 
