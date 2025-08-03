@@ -6,7 +6,7 @@ This project zooms in on regions of the brain impacted by the following [_**prim
 - [Generalized Epilepsy](https://en.wikipedia.org/wiki/Generalized_epilepsy)
 - [Dementia](https://en.wikipedia.org/wiki/Dementia)  
 
-Specifically, how these [two conditions are related](https://pmc.ncbi.nlm.nih.gov/articles/PMC7836659/)[1]. And whether specific treatment plans can [exacerbate this relationship](https://pmc.ncbi.nlm.nih.gov/articles/PMC10073491/)[2].
+Specifically, how these [two conditions are related](https://pmc.ncbi.nlm.nih.gov/articles/PMC7836659/)[1], and whether specific treatment plans can [exacerbate this relationship](https://pmc.ncbi.nlm.nih.gov/articles/PMC10073491/)[2].
 
 And the following [_**primary two comorbid conditions**_](https://github.com/BryWillow/neuwillow/wiki/NeuWillow:-Comorbid-Illnesses):
 - [Major Depressive Disorder](https://en.wikipedia.org/wiki/Major_depressive_disorder)
