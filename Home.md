@@ -10,8 +10,7 @@ And the following [_**primary two comorbid conditions**_](https://github.com/Bry
 - [Major Depressive Disorder](https://en.wikipedia.org/wiki/Major_depressive_disorder)
 - [Panic Disorder](https://en.wikipedia.org/wiki/Panic_disorder)
 
-That's ***a lot***. Many people, however, simply don't respond to treatment plans, including dietprescribed [medications](https://github.com/BryWillow/neuwillow/wiki/Medications-Under-Study), and treatment plans are overlapping. And many plans don't work effectively, if at all. The goal of this project is not to find cures, but to better identify root causes, thus leading to better plans of treatment.
-
+That's ***a lot***. Many people, however, simply don't respond to treatment plans[1]. [Approximately 30%](https://www.who.int/news-room/fact-sheets/detail/epilepsy). And many who do respond to treatment, including [medications](https://github.com/BryWillow/neuwillow/wiki/Medications-Under-Study), are battling side effects. I think that we can do better through education and knowledge. And that is a major goal of this project: not to find a cure, but to build a platform so that we can run smarter treatment simulations before experimenting on people. 
 ### <u>Objectives</u>
 ***
 - [Learn the Anatomy](https://github.com/BryWillow/neuwillow/wiki/NeuWillow:-Anatomy)
@@ -37,6 +36,8 @@ These sites appear to be the industry standard and most comprehensive. The NIH h
 
 ### Citations
 ***
+[1] Brodie MJ, Barry SJ, Bamagous GA, Norrie JD, Kwan P. Patterns of treatment response in newly diagnosed epilepsy. Neurology. 2012 May 15;78(20):1548-54. doi: 10.1212/WNL.0b013e3182563b19. Epub 2012 May 9. PMID: 22573629; PMCID: PMC3348850.
+
 TODO: Finish citations. <br><br>
 Devinsky O, Elder C, Sivathamboo S, Scheffer IE, Koepp MJ. Idiopathic Generalized Epilepsy: Misunderstandings, Challenges, and Opportunities. Neurology. 2024 Feb 13;102(3):e208076. doi: 10.1212/WNL.0000000000208076. Epub 2023 Dec 28. PMID: 38165295; PMCID: PMC11097769.
 
