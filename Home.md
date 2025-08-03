@@ -1,6 +1,6 @@
 ### <u>Overview</u>
 ***
-NeuWillow is a [Computational Neuroscience](https://en.wikipedia.org/wiki/Computational_neuroscience) research project. The project gets its name "Neu" for [neurons](https://en.wikipedia.org/wiki/Neuron), and "Willow" for the tree, as its intricate branch structures resemble [dendrites](https://en.wikipedia.org/wiki/Dendrite) and their connections. The tree has a natural ability to shed and regrow, is flexible, and known to have natural [pain-relieving](https://en.wikipedia.org/wiki/Salicin) properties in its bark.  
+NeuWillow is a [Computational Neuroscience](https://en.wikipedia.org/wiki/Computational_neuroscience) research project. The project gets its name from combining the words ["neuron"](https://en.wikipedia.org/wiki/Neuron), and ["willow"], as in the tree. The Willow tree has intricate branch structures that resemble [dendrites](https://en.wikipedia.org/wiki/Dendrite) and their connections. And the tree is also known for its natural ability to shed and regrow, its resilience, and known to have natural [pain-relieving](https://en.wikipedia.org/wiki/Salicin) properties in its bark. All characteristics, metaphorically speaking, of the human brain.
 
 This project zooms in on regions of the brain impacted by the following [_**primary two neurological conditions**_](https://github.com/BryWillow/neuwillow/wiki/NeuWillow:-Primary-Conditions):
 - [Generalized Epilepsy](https://en.wikipedia.org/wiki/Generalized_epilepsy)
@@ -11,7 +11,7 @@ And the following [_**two comorbid conditions**_](https://github.com/BryWillow/n
 - [Major Depressive Disorder](https://en.wikipedia.org/wiki/Major_depressive_disorder)
 - [Panic Disorder](https://en.wikipedia.org/wiki/Panic_disorder)
 
-That's ***a lot***. However, many root causes, prescribed [medications](https://github.com/BryWillow/neuwillow/wiki/Medications-Under-Study), and treatment plans are overlapping. And many plans don't work effectively, if at all. The goal of this project is not to find cures, but to better identify root causes, thus leading to better plans of treatment.
+That's ***a lot***. Many people, however, simply don't respond to treatment plans, including dietprescribed [medications](https://github.com/BryWillow/neuwillow/wiki/Medications-Under-Study), and treatment plans are overlapping. And many plans don't work effectively, if at all. The goal of this project is not to find cures, but to better identify root causes, thus leading to better plans of treatment.
 
 ### <u>Objectives</u>
 ***
