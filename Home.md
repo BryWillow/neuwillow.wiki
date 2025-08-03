@@ -14,9 +14,11 @@ That's ***a lot***. Many people, however, simply don't respond to treatment plan
 ### <u>Objectives</u>
 ***
 - [Learn the Anatomy](https://github.com/BryWillow/neuwillow/wiki/NeuWillow:-Anatomy)
-- [Process Relevant Datasets](https://github.com/BryWillow/neuwillow/wiki/Dataset-Sources)
+- [Discover Relevant Datasets](https://github.com/BryWillow/neuwillow/wiki/Dataset-Sources)
+  - Datasets come in different formats
 - [Create the NeuWillow Model](https://github.com/BryWillow/neuwillow/wiki/NeuWillow:-Model-Creation)
-- 
+- [Gather Statistics]()
+- [Prioritize Model Configuration]()
 
 ### <u>Research Modalities</u>
 ***
