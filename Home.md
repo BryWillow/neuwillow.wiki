@@ -6,11 +6,13 @@ This project zooms in on regions of the brain impacted by the following [_**prim
 - [Generalized Epilepsy](https://en.wikipedia.org/wiki/Generalized_epilepsy)
 - [Dementia](https://en.wikipedia.org/wiki/Dementia)  
 
+Specifically, how these [two conditions are related](https://pmc.ncbi.nlm.nih.gov/articles/PMC7836659/)[1]. And whether specific treatment plans can [exacerbate this relationship](https://pmc.ncbi.nlm.nih.gov/articles/PMC10073491/)[2].
+
 And the following [_**primary two comorbid conditions**_](https://github.com/BryWillow/neuwillow/wiki/NeuWillow:-Comorbid-Illnesses):
 - [Major Depressive Disorder](https://en.wikipedia.org/wiki/Major_depressive_disorder)
 - [Panic Disorder](https://en.wikipedia.org/wiki/Panic_disorder)
 
-That's ***a lot***. Many people, however, simply don't respond to treatment plans[1]. [Approximately 30%](https://www.who.int/news-room/fact-sheets/detail/epilepsy). And many who do respond to treatment, including [medications](https://github.com/BryWillow/neuwillow/wiki/Medications-Under-Study), are battling side effects. I think that we can do better through education and knowledge. And that is a major goal of this project: not to find a cure, but to build a platform so that we can run smarter treatment simulations before experimenting on people. 
+That's ***a lot***. More, specifically, howeverMany people, however, simply don't respond to treatment plans[3]. [Approximately 30%](https://www.who.int/news-room/fact-sheets/detail/epilepsy). And many who do respond to treatment, including [medications](https://github.com/BryWillow/neuwillow/wiki/Medications-Under-Study), are battling side effects. I think that we can do better through education and knowledge. And that is a major goal of this project: not to find a cure, but to build a platform so that we can run smarter treatment simulations before experimenting on people. 
 ### <u>Objectives</u>
 ***
 - [Learn the Anatomy](https://github.com/BryWillow/neuwillow/wiki/NeuWillow:-Anatomy)
@@ -38,12 +40,8 @@ These sites appear to be the industry standard and most comprehensive. The NIH h
 
 ### Citations
 ***
-[1] Brodie MJ, Barry SJ, Bamagous GA, Norrie JD, Kwan P. Patterns of treatment response in newly diagnosed epilepsy. Neurology. 2012 May 15;78(20):1548-54. doi: 10.1212/WNL.0b013e3182563b19. Epub 2012 May 9. PMID: 22573629; PMCID: PMC3348850.
+[1] Stefanidou M, Beiser AS, Himali JJ, Peng TJ, Devinsky O, Seshadri S, Friedman D. Bi-directional association between epilepsy and dementia: The Framingham Heart Study. Neurology. 2020 Dec 15;95(24):e3241-e3247. doi: 10.1212/WNL.0000000000011077. Epub 2020 Oct 23. PMID: 33097599; PMCID: PMC7836659.
 
-TODO: Finish citations. <br><br>
-Devinsky O, Elder C, Sivathamboo S, Scheffer IE, Koepp MJ. Idiopathic Generalized Epilepsy: Misunderstandings, Challenges, and Opportunities. Neurology. 2024 Feb 13;102(3):e208076. doi: 10.1212/WNL.0000000000208076. Epub 2023 Dec 28. PMID: 38165295; PMCID: PMC11097769.
+[2] Zhang L, Jiang HY, Liu WJ. Anti-seizure medication exposure and the risk of dementia: A meta-analysis of observational studies. Front Neurol. 2023 Mar 22;14:1133816. doi: 10.3389/fneur.2023.1133816. PMID: 37034066; PMCID: PMC10073491.
 
-Besag FMC, Vasey MJ. Prodrome in epilepsy. Epilepsy Behav. 2018 Jun;83:219-233. doi: 10.1016/j.yebeh.2018.03.019. Epub 2018 Apr 10. PMID: 29650466.
-
-Ozan Kocadagli, Ezgi Ozer, Arnaldo G. Batista, Preictal phase detection on EEG signals using hybridized machine learning classifiers with a novel feature selection procedure based GAs and ICOMP, Expert Systems with Applications, Volume 212, 2023, 118825, ISSN 0957-4174,
-(https://doi.org/10.1016/j.eswa.2022.118825).
+[3] Brodie MJ, Barry SJ, Bamagous GA, Norrie JD, Kwan P. Patterns of treatment response in newly diagnosed epilepsy. Neurology. 2012 May 15;78(20):1548-54. doi: 10.1212/WNL.0b013e3182563b19. Epub 2012 May 9. PMID: 22573629; PMCID: PMC3348850.
