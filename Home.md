@@ -25,7 +25,7 @@ That's ***a lot***. Moreover, many people simply either don't respond to, or can
 - [Gather Statistics]()
 - [Prioritize Model Configuration]()
 
-### <u>Research Modalities</u>
+### <u>Modalities</u>
 ***
 Below are the tests we plan on using as part of the NeuWillow research project:
 - [Functional magnetic resonance imaging](https://en.wikipedia.org/wiki/Functional_magnetic_resonance_imaging) (fMRI).
@@ -33,7 +33,7 @@ Below are the tests we plan on using as part of the NeuWillow research project:
 - [Magnetic resonance imaging](https://en.wikipedia.org/wiki/Magnetic_resonance_imaging) (MRI).
 <br><br>
 
-### <u>Sources of Data</u>
+### <u>Data Sources</u>
 ***
 Below are the locations of the datasets we will be using.
 - [OpenNeuro](https://openneuro.org): For datasets using the EEG and MRI modalities.
