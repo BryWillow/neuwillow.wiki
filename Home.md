@@ -10,11 +10,11 @@ This project zooms in on [Generalized Epilepsy](https://en.wikipedia.org/wiki/Ge
  
 and its 3 most common comorbidities:
 
-- [Dementia](https://en.wikipedia.org/wiki/Dementia). Specifically, how these [two conditions are related](https://pmc.ncbi.nlm.nih.gov/articles/PMC7836659/)[2], and whether specific treatment plans can [exacerbate this relationship](https://pmc.ncbi.nlm.nih.gov/articles/PMC10073491/)[3].
-- [Major Depressive Disorder](https://pmc.ncbi.nlm.nih.gov/articles/PMC1783479/)[4]
-- [Panic Disorder](https://en.wikipedia.org/wiki/Panic_disorder)
+- [Dementia](https://en.wikipedia.org/wiki/Dementia), and how these [two diseases are related](https://pmc.ncbi.nlm.nih.gov/articles/PMC7836659/)[2], and whether specific treatment plans can [exacerbate this relationship](https://pmc.ncbi.nlm.nih.gov/articles/PMC10073491/)[3].
+- [Major Depressive Disorder](https://en.wikipedia.org/wiki/Major_depressive_disorder) and how these [two conditions are related](https://pmc.ncbi.nlm.nih.gov/articles/PMC1783479/)[4]
+- [Panic Disorder](https://en.wikipedia.org/wiki/Panic_disorder) and how these [two conditions are related](https://pmc.ncbi.nlm.nih.gov/articles/PMC10828572/)[5].
 
-That's ***a lot***. More, specifically, howeverMany people, however, simply don't respond to treatment plans[5]. [Approximately 30%](https://www.who.int/news-room/fact-sheets/detail/epilepsy). And many who do respond to treatment, including [medications](https://github.com/BryWillow/neuwillow/wiki/Medications-Under-Study), are battling side effects. I think that we can do better through education and knowledge. And that is a major goal of this project: not to find a cure, but to build a platform so that we can run smarter treatment simulations before experimenting on people. 
+That's ***a lot***. More, specifically, howeverMany people, however, simply don't respond to treatment plans[6]. [Approximately 30%](https://www.who.int/news-room/fact-sheets/detail/epilepsy). And many who do respond to treatment, including [medications](https://github.com/BryWillow/neuwillow/wiki/Medications-Under-Study), are battling side effects. I think that we can do better through education and knowledge. And that is a major goal of this project: not to find a cure, but to build a platform so that we can run smarter treatment simulations before experimenting on people. 
 ### <u>Objectives</u>
 ***
 - [Learn the Anatomy](https://github.com/BryWillow/neuwillow/wiki/NeuWillow:-Anatomy)
@@ -50,4 +50,6 @@ These sites appear to be the industry standard and most comprehensive. The NIH h
 
 [4] Ji, GJ., Fox, M.D., Morton-Dutton, M. et al. A generalized epilepsy network derived from brain abnormalities and deep brain stimulation. Nat Commun 16, 2783 (2025). https://doi.org/10.1038/s41467-025-57392-7
 
-[5] Brodie MJ, Barry SJ, Bamagous GA, Norrie JD, Kwan P. Patterns of treatment response in newly diagnosed epilepsy. Neurology. 2012 May 15;78(20):1548-54. doi: 10.1212/WNL.0b013e3182563b19. Epub 2012 May 9. PMID: 22573629; PMCID: PMC3348850.
+[5] Redecker TM, Jeung-Maarse H, Brandt C. Panic disorder in epilepsy. Epilepsy Behav Rep. 2024 Jan 9;25:100646. doi: 10.1016/j.ebr.2024.100646. PMID: 38299123; PMCID: PMC10828572.
+
+[6] Brodie MJ, Barry SJ, Bamagous GA, Norrie JD, Kwan P. Patterns of treatment response in newly diagnosed epilepsy. Neurology. 2012 May 15;78(20):1548-54. doi: 10.1212/WNL.0b013e3182563b19. Epub 2012 May 9. PMID: 22573629; PMCID: PMC3348850.
