@@ -10,7 +10,7 @@ This project zooms in on [Generalized Epilepsy](https://en.wikipedia.org/wiki/Ge
  
 and its 3 most common comorbidities:
 
-- [Dementia](https://en.wikipedia.org/wiki/Dementia), and how these [two diseases are related](https://pmc.ncbi.nlm.nih.gov/articles/PMC7836659/)[2], and whether specific treatment plans can [exacerbate this relationship](https://pmc.ncbi.nlm.nih.gov/articles/PMC10073491/)[3].
+- [Dementia](https://en.wikipedia.org/wiki/Dementia), how these [two diseases are related](https://pmc.ncbi.nlm.nih.gov/articles/PMC7836659/)[2], and whether treatment plans can [exacerbate this relationship](https://pmc.ncbi.nlm.nih.gov/articles/PMC10073491/)[3].
 - [Major Depressive Disorder](https://en.wikipedia.org/wiki/Major_depressive_disorder) and how these [two conditions are related](https://pmc.ncbi.nlm.nih.gov/articles/PMC1783479/)[4].
 - [Panic Disorder](https://en.wikipedia.org/wiki/Panic_disorder) and how these [two conditions are related](https://pmc.ncbi.nlm.nih.gov/articles/PMC10828572/)[5].
 
