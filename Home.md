@@ -5,8 +5,8 @@ NeuWillow is a [Computational Neuroscience](https://en.wikipedia.org/wiki/Comput
 This project zooms in on [Generalized Epilepsy](https://en.wikipedia.org/wiki/Generalized_epilepsy). Much about this disease is still unknown and under research. This includes the:
 - [Anatomy and neural networks](https://www.nature.com/articles/s41467-025-57392-7)[^1]
 - [Genetics](https://practicalneurology.com/diseases-diagnoses/epilepsy-seizures/genetic-generalized-epilepsies/31943/)
-- [Brain abnormalities](https://www.nature.com/articles/s41467-025-57392-7)[2]
-- [Long-term cognitive effects](https://www.nature.com/articles/s41467-025-57392-7#citeas)[1]
+- [Brain abnormalities](https://www.nature.com/articles/s41467-025-57392-7)[^2]
+- [Long-term cognitive effects](https://www.nature.com/articles/s41467-025-57392-7#citeas)[^1]
  
 and its 3 most common comorbidities:
 
