@@ -11,7 +11,7 @@ This project zooms in on [Generalized Epilepsy](https://en.wikipedia.org/wiki/Ge
 and its 3 most common comorbidities:
 
 - [Dementia](https://en.wikipedia.org/wiki/Dementia), and how these [two diseases are related](https://pmc.ncbi.nlm.nih.gov/articles/PMC7836659/)[2], and whether specific treatment plans can [exacerbate this relationship](https://pmc.ncbi.nlm.nih.gov/articles/PMC10073491/)[3].
-- [Major Depressive Disorder](https://en.wikipedia.org/wiki/Major_depressive_disorder) and how these [two conditions are related](https://pmc.ncbi.nlm.nih.gov/articles/PMC1783479/)[4]
+- [Major Depressive Disorder](https://en.wikipedia.org/wiki/Major_depressive_disorder) and how these [two conditions are related](https://pmc.ncbi.nlm.nih.gov/articles/PMC1783479/)[4].
 - [Panic Disorder](https://en.wikipedia.org/wiki/Panic_disorder) and how these [two conditions are related](https://pmc.ncbi.nlm.nih.gov/articles/PMC10828572/)[5].
 
 That's ***a lot***. More, specifically, howeverMany people, however, simply don't respond to treatment plans[6]. [Approximately 30%](https://www.who.int/news-room/fact-sheets/detail/epilepsy). And many who do respond to treatment, including [medications](https://github.com/BryWillow/neuwillow/wiki/Medications-Under-Study), are battling side effects. I think that we can do better through education and knowledge. And that is a major goal of this project: not to find a cure, but to build a platform so that we can run smarter treatment simulations before experimenting on people. 
