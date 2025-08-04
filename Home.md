@@ -1,18 +1,20 @@
 ### <u>Overview</u>
 ***
-NeuWillow is a [Computational Neuroscience](https://en.wikipedia.org/wiki/Computational_neuroscience) research project. The project gets its name from combining the words [neuron](https://en.wikipedia.org/wiki/Neuron) and [willow](https://en.wikipedia.org/wiki/Willow), as in the tree. The willow tree has an intricate branch structure, which, to me, resembles [dendrites](https://en.wikipedia.org/wiki/Dendrite) and their connections. There is much [symbolism](https://www.betterplaceforests.com/blog/willow-tree-symbolism/) surrounding the willow tree. Specifically, [sorrow, resilience, and rebirth](https://medium.com/@heningeralexander/willow-tree-78b1c71d4275). I liken these qualities, metaphorically speaking, to the human brain.
+NeuWillow is a [Computational Neuroscience](https://en.wikipedia.org/wiki/Computational_neuroscience) research project. The project gets its name from combining the words [neuron](https://en.wikipedia.org/wiki/Neuron) and [willow](https://en.wikipedia.org/wiki/Willow), as in the tree. The willow tree has an intricate branch structure, which, to me, resembles [dendrites](https://en.wikipedia.org/wiki/Dendrite). There is much [symbolism](https://www.betterplaceforests.com/blog/willow-tree-symbolism/) surrounding the willow tree. Specifically, [sorrow, resilience, and rebirth](https://medium.com/@heningeralexander/willow-tree-78b1c71d4275). I liken these qualities, metaphorically speaking, to the human brain.
 
-This project zooms in on regions of the brain impacted by the following [_**primary two neurological conditions**_](https://github.com/BryWillow/neuwillow/wiki/NeuWillow:-Primary-Conditions):
-- [Generalized Epilepsy](https://en.wikipedia.org/wiki/Generalized_epilepsy)
-- [Dementia](https://en.wikipedia.org/wiki/Dementia)  
+This project zooms in on [Generalized Epilepsy](https://en.wikipedia.org/wiki/Generalized_epilepsy). Much about this disease is still unknown and under research. This includes the 
+- [anatomy and neural networks](https://www.nature.com/articles/s41467-025-57392-7)[1]
+- [genetics](https://practicalneurology.com/diseases-diagnoses/epilepsy-seizures/genetic-generalized-epilepsies/31943/)
+- [brain abnormalities](https://www.nature.com/articles/s41467-025-57392-7)[2]
+- [long-term cognitive effects](https://www.nature.com/articles/s41467-025-57392-7#citeas)[1]
+ 
+and its 3 most common comorbidities:
 
-Specifically, how these [two conditions are related](https://pmc.ncbi.nlm.nih.gov/articles/PMC7836659/)[1], and whether specific treatment plans can [exacerbate this relationship](https://pmc.ncbi.nlm.nih.gov/articles/PMC10073491/)[2].
-
-And the following [_**primary two comorbid conditions**_](https://github.com/BryWillow/neuwillow/wiki/NeuWillow:-Comorbid-Illnesses):
-- [Major Depressive Disorder](https://en.wikipedia.org/wiki/Major_depressive_disorder)
+- [Dementia](https://en.wikipedia.org/wiki/Dementia). Specifically, how these [two conditions are related](https://pmc.ncbi.nlm.nih.gov/articles/PMC7836659/)[2], and whether specific treatment plans can [exacerbate this relationship](https://pmc.ncbi.nlm.nih.gov/articles/PMC10073491/)[3].
+- [Major Depressive Disorder](https://pmc.ncbi.nlm.nih.gov/articles/PMC1783479/)
 - [Panic Disorder](https://en.wikipedia.org/wiki/Panic_disorder)
 
-That's ***a lot***. More, specifically, howeverMany people, however, simply don't respond to treatment plans[3]. [Approximately 30%](https://www.who.int/news-room/fact-sheets/detail/epilepsy). And many who do respond to treatment, including [medications](https://github.com/BryWillow/neuwillow/wiki/Medications-Under-Study), are battling side effects. I think that we can do better through education and knowledge. And that is a major goal of this project: not to find a cure, but to build a platform so that we can run smarter treatment simulations before experimenting on people. 
+That's ***a lot***. More, specifically, howeverMany people, however, simply don't respond to treatment plans[4]. [Approximately 30%](https://www.who.int/news-room/fact-sheets/detail/epilepsy). And many who do respond to treatment, including [medications](https://github.com/BryWillow/neuwillow/wiki/Medications-Under-Study), are battling side effects. I think that we can do better through education and knowledge. And that is a major goal of this project: not to find a cure, but to build a platform so that we can run smarter treatment simulations before experimenting on people. 
 ### <u>Objectives</u>
 ***
 - [Learn the Anatomy](https://github.com/BryWillow/neuwillow/wiki/NeuWillow:-Anatomy)
@@ -40,8 +42,10 @@ These sites appear to be the industry standard and most comprehensive. The NIH h
 
 ### Citations
 ***
-[1] Stefanidou M, Beiser AS, Himali JJ, Peng TJ, Devinsky O, Seshadri S, Friedman D. Bi-directional association between epilepsy and dementia: The Framingham Heart Study. Neurology. 2020 Dec 15;95(24):e3241-e3247. doi: 10.1212/WNL.0000000000011077. Epub 2020 Oct 23. PMID: 33097599; PMCID: PMC7836659.
+[1] https://rdcu.be/ey3lA
 
-[2] Zhang L, Jiang HY, Liu WJ. Anti-seizure medication exposure and the risk of dementia: A meta-analysis of observational studies. Front Neurol. 2023 Mar 22;14:1133816. doi: 10.3389/fneur.2023.1133816. PMID: 37034066; PMCID: PMC10073491.
+[2] Stefanidou M, Beiser AS, Himali JJ, Peng TJ, Devinsky O, Seshadri S, Friedman D. Bi-directional association between epilepsy and dementia: The Framingham Heart Study. Neurology. 2020 Dec 15;95(24):e3241-e3247. doi: 10.1212/WNL.0000000000011077. Epub 2020 Oct 23. PMID: 33097599; PMCID: PMC7836659.
 
-[3] Brodie MJ, Barry SJ, Bamagous GA, Norrie JD, Kwan P. Patterns of treatment response in newly diagnosed epilepsy. Neurology. 2012 May 15;78(20):1548-54. doi: 10.1212/WNL.0b013e3182563b19. Epub 2012 May 9. PMID: 22573629; PMCID: PMC3348850.
+[3] Zhang L, Jiang HY, Liu WJ. Anti-seizure medication exposure and the risk of dementia: A meta-analysis of observational studies. Front Neurol. 2023 Mar 22;14:1133816. doi: 10.3389/fneur.2023.1133816. PMID: 37034066; PMCID: PMC10073491.
+
+[4] Brodie MJ, Barry SJ, Bamagous GA, Norrie JD, Kwan P. Patterns of treatment response in newly diagnosed epilepsy. Neurology. 2012 May 15;78(20):1548-54. doi: 10.1212/WNL.0b013e3182563b19. Epub 2012 May 9. PMID: 22573629; PMCID: PMC3348850.
