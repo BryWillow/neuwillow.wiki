@@ -49,7 +49,7 @@ These sites appear to be the industry standard and most comprehensive. The NIH h
 
 [3] Zhang L, Jiang HY, Liu WJ. Anti-seizure medication exposure and the risk of dementia: A meta-analysis of observational studies. Front Neurol. 2023 Mar 22;14:1133816. doi: 10.3389/fneur.2023.1133816. PMID: 37034066; PMCID: PMC10073491.
 
-[4] Ji, GJ., Fox, M.D., Morton-Dutton, M. et al. A generalized epilepsy network derived from brain abnormalities and deep brain stimulation. Nat Commun 16, 2783 (2025). (https://doi.org/10.1038/s41467-025-57392-7)
+[4] Ji, GJ., Fox, M.D., Morton-Dutton, M. et al. A generalized epilepsy network derived from brain abnormalities and deep brain stimulation. Nat Commun 16, 2783 (2025). https://doi.org/10.1038/s41467-025-57392-7
 
 [5] Redecker TM, Jeung-Maarse H, Brandt C. Panic disorder in epilepsy. Epilepsy Behav Rep. 2024 Jan 9;25:100646. doi: 10.1016/j.ebr.2024.100646. PMID: 38299123; PMCID: PMC10828572.
 
