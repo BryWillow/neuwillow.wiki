@@ -5,11 +5,11 @@ NeuWillow is a [Computational Neuroscience](https://en.wikipedia.org/wiki/Comput
 This project zooms in on [Generalized Epilepsy](https://en.wikipedia.org/wiki/Generalized_epilepsy). Much about this disease is still unknown and under research. This includes what we think are the primary causes:
 - [Anatomy and neural networks](https://www.nature.com/articles/s41467-025-57392-7)[^1]
 - [Genetics](https://pmc.ncbi.nlm.nih.gov/articles/PMC3181863/)[^2]
-- [Brain abnormalities](https://www.nature.com/articles/s41467-025-57392-7)[^Cite]
+- [Brain abnormalities](https://www.nature.com/articles/s41467-025-57392-7)[^3]
  
 and its most common comorbidities:
 
-- [Dementia](https://en.wikipedia.org/wiki/Dementia), how these [two diseases are related](https://pmc.ncbi.nlm.nih.gov/articles/PMC7836659/)[^Cite], and whether treatment plans can [exacerbate this relationship](https://pmc.ncbi.nlm.nih.gov/articles/PMC10073491/)[^3].
+- [Dementia](https://en.wikipedia.org/wiki/Dementia), how these [two diseases are related](https://pmc.ncbi.nlm.nih.gov/articles/PMC7836659/)[^Cite], and whether treatment plans can [exacerbate this relationship](https://pmc.ncbi.nlm.nih.gov/articles/PMC10073491/)[^Cite].
 - [Long-term cognitive effects](https://www.nature.com/articles/s41467-025-57392-7#citeas)[^1]
 - [Major Depressive Disorder](https://en.wikipedia.org/wiki/Major_depressive_disorder), how these [two conditions are related](https://pmc.ncbi.nlm.nih.gov/articles/PMC1783479/)[^4], and potential treatment plans.
 - [Panic Disorder](https://en.wikipedia.org/wiki/Panic_disorder) how these [two conditions are related](https://pmc.ncbi.nlm.nih.gov/articles/PMC10828572/)[^5], and potential treatment plans.
@@ -60,7 +60,12 @@ These sites appear to be the industry standard and most comprehensive. The NIH h
 [2] Steinlein OK. Genetics and epilepsy. Dialogues Clin Neurosci. 2008;10(1):29-38. doi: 10.31887/DCNS.2008.10.1/oksteinlein. PMID: 18472482; PMCID: PMC3181863. 
 https://pmc.ncbi.nlm.nih.gov/articles/PMC3181863/
 
-[Cite] Stefanidou M, Beiser AS, Himali JJ, Peng TJ, Devinsky O, Seshadri S, Friedman D. Bi-directional association between epilepsy and dementia: The Framingham Heart Study. Neurology. 2020 Dec 15;95(24):e3241-e3247. doi: 10.1212/WNL.0000000000011077. Epub 2020 Oct 23. PMID: 33097599; PMCID: PMC7836659.
+[3] Whelan CD, Altmann A, Botía JA, Jahanshad N, Hibar DP, Absil J, Alhusaini S, Alvim MKM, Auvinen P, Bartolini E, Bergo FPG, Bernardes T, Blackmon K, Braga B, Caligiuri ME, Calvo A, Carr SJ, Chen J, Chen S, Cherubini A, David P, Domin M, Foley S, França W, Haaker G, Isaev D, Keller SS, Kotikalapudi R, Kowalczyk MA, Kuzniecky R, Langner S, Lenge M, Leyden KM, Liu M, Loi RQ, Martin P, Mascalchi M, Morita ME, Pariente JC, Rodríguez-Cruces R, Rummel C, Saavalainen T, Semmelroch MK, Severino M, Thomas RH, Tondelli M, Tortora D, Vaudano AE, Vivash L, von Podewils F, Wagner J, Weber B, Yao Y, Yasuda CL, Zhang G, Bargalló N, Bender B, Bernasconi N, Bernasconi A, Bernhardt BC, Blümcke I, Carlson C, Cavalleri GL, Cendes F, Concha L, Delanty N, Depondt C, Devinsky O, Doherty CP, Focke NK, Gambardella A, Guerrini R, Hamandi K, Jackson GD, Kälviäinen R, Kochunov P, Kwan P, Labate A, McDonald CR, Meletti S, O'Brien TJ, Ourselin S, Richardson MP, Striano P, Thesen T, Wiest R, Zhang J, Vezzani A, Ryten M, Thompson PM, Sisodiya SM. Structural brain abnormalities in the common epilepsies assessed in a worldwide ENIGMA study. Brain. 2018 Feb 1;141(2):391-408. doi: 10.1093/brain/awx341. PMID: 29365066; PMCID: PMC5837616. 
+https://pmc.ncbi.nlm.nih.gov/articles/PMC5837616/ 
+
+
+
+[4] Stefanidou M, Beiser AS, Himali JJ, Peng TJ, Devinsky O, Seshadri S, Friedman D. Bi-directional association between epilepsy and dementia: The Framingham Heart Study. Neurology. 2020 Dec 15;95(24):e3241-e3247. doi: 10.1212/WNL.0000000000011077. Epub 2020 Oct 23. PMID: 33097599; PMCID: PMC7836659.
 
 [3] Zhang L, Jiang HY, Liu WJ. Anti-seizure medication exposure and the risk of dementia: A meta-analysis of observational studies. Front Neurol. 2023 Mar 22;14:1133816. doi: 10.3389/fneur.2023.1133816. PMID: 37034066; PMCID: PMC10073491.
 
