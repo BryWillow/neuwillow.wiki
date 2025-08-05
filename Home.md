@@ -14,10 +14,12 @@ and its most common comorbidities:
 - [Major Depressive Disorder](https://en.wikipedia.org/wiki/Major_depressive_disorder), how these [two conditions are related](https://pmc.ncbi.nlm.nih.gov/articles/PMC1783479/)[^4], and potential treatment plans.
 - [Panic Disorder](https://en.wikipedia.org/wiki/Panic_disorder) how these [two conditions are related](https://pmc.ncbi.nlm.nih.gov/articles/PMC10828572/)[^5], and potential treatment plans.
 
-That's ***a lot***. Moreover, [approximately 30%](https://pubmed.ncbi.nlm.nih.gov/10660394/)[^6] either don't respond to any medications or treatment plans[^7]. Finding effective [medications](https://github.com/BryWillow/neuwillow/wiki/Medications-Under-Study) (often times a cocktail) involves much trial and error[^6]. And the side effects can be [devastating](https://pmc.ncbi.nlm.nih.gov/articles/PMC7343956/)[^8]: 
+That's ***a lot***. Moreover, [approximately 30%](https://pubmed.ncbi.nlm.nih.gov/10660394/)[^6] don't respond to any medications or treatment plans[^7]. Finding effective [medications](https://github.com/BryWillow/neuwillow/wiki/Medications-Under-Study) (often times a cocktail) involves much trial and error[^6]. And the side effects can be [devastating](https://pmc.ncbi.nlm.nih.gov/articles/PMC7343956/)[^8]: 
 - Suicidal thoughts and cognitive impairment
 - Blurry vision, dizziness, unusual gait
-- Sexual dysfunction and miscarriages
+- Sexual dysfunction and miscarriages 
+Consequently, many simply stop taking their medications, as the side effects are [too severe](https://pmc.ncbi.nlm.nih.gov/articles/PMC8075746/)[^9].
+
 
 I know that we can do better through continuing research, education, and knowledge. And that is a major goal of this project: not to find a cure, but to build a platform so that we can run smarter treatment simulations before experimenting on people. 
 
@@ -63,3 +65,5 @@ These sites appear to be the industry standard and most comprehensive. The NIH h
 [7] Brodie MJ, Barry SJ, Bamagous GA, Norrie JD, Kwan P. Patterns of treatment response in newly diagnosed epilepsy. Neurology. 2012 May 15;78(20):1548-54. doi: 10.1212/WNL.0b013e3182563b19. Epub 2012 May 9. PMID: 22573629; PMCID: PMC3348850.
 
 [8] Mutanana N, Tsvere M, Chiweshe MK. General side effects and challenges associated with anti-epilepsy medication: A review of related literature. Afr J Prim Health Care Fam Med. 2020 Jun 30;12(1):e1-e5. doi: 10.4102/phcfm.v12i1.2162. PMID: 32634006; PMCID: PMC7343956.
+
+[9] Laue-Gizzi H. Discontinuation of antiepileptic drugs in adults with epilepsy. Aust Prescr. 2021 Apr;44(2):53-56. doi: 10.18773/austprescr.2021.005. Epub 2021 Apr 1. PMID: 33911333; PMCID: PMC8075746.
