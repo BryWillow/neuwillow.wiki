@@ -21,7 +21,7 @@ That's ***a lot***.
 The primary treatment of generalized epilepsy is through [anti-epileptic drugs (AEDs)](https://pmc.ncbi.nlm.nih.gov/articles/PMC2730009/)[17]. Often times, one [medication](https://github.com/BryWillow/neuwillow/wiki/Medications-Under-Study) is not effective. So, we try experimenting with [add-on medications](https://www.cureepilepsy.org/news/selection-of-anti-seizure-medications-for-first-add-on-use-a-consensus-paper/), or [combination therapy](https://en.wikipedia.org/wiki/Combination_therapy)[17], We make educated guesses, titrate medications up/down, and wait for our bodies to adjust, but ultimately it's simply trial and error[18]. Meanwhile, the side effects of these medications can be [devastating](https://pmc.ncbi.nlm.nih.gov/articles/PMC7343956/). It is not uncommon to experience[19]: 
 - Suicidal thoughts and [cognitive impairment]()[20]
 - [Blurry vision, dizziness, clumsiness, and an unsteady gait]()[21]
-- [Sexual dysfunction]()[22] and even [miscarriages][23]
+- [Sexual dysfunction]()[22] and even [miscarriages]()[23]
  
 Consequently, many simply stop taking their medications, as the side effects are [too severe](https://pmc.ncbi.nlm.nih.gov/articles/PMC8075746/)[24].  
 There are still options if no medications work. Most, of which are outlined [here](https://pmc.ncbi.nlm.nih.gov/articles/PMC5068473/) [25]. As always, check [Epilepsy.com](https://www.epilepsy.com) for the most up to date information.
