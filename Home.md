@@ -14,16 +14,19 @@ and its most common comorbidities:
 - [Major Depressive Disorder](https://en.wikipedia.org/wiki/Major_depressive_disorder), how these [two conditions are related](https://pmc.ncbi.nlm.nih.gov/articles/PMC1783479/)[^4], and potential treatment plans.
 - [Panic Disorder](https://en.wikipedia.org/wiki/Panic_disorder) how these [two conditions are related](https://pmc.ncbi.nlm.nih.gov/articles/PMC10828572/)[^5], and potential treatment plans.
 
-That's ***a lot***. Moreover, [approximately 30%](https://pubmed.ncbi.nlm.nih.gov/10660394/)[^6] don't respond to any medications or treatment plans[^7]. Finding effective [medications](https://github.com/BryWillow/neuwillow/wiki/Medications-Under-Study), often involves a cocktail, or [combination therapy](https://en.wikipedia.org/wiki/Combination_therapy)[^8], involves much trial and error[^6]. And, the side effects can be [devastating](https://pmc.ncbi.nlm.nih.gov/articles/PMC7343956/). It is not uncommon to experience[^9]: 
+That's ***a lot***. 
+
+Often times, a single  [medication](https://github.com/BryWillow/neuwillow/wiki/Medications-Under-Study) is not effective. And then we begin experimenting with different cocktails, or [combination therapy](https://en.wikipedia.org/wiki/Combination_therapy)[^8], We make educated guesses, titrate medications up/down, wait, but ultimately it's simply trial and error[^6], Meanwhile, the side effects can be [devastating](https://pmc.ncbi.nlm.nih.gov/articles/PMC7343956/). It is not uncommon to experience[^9]: 
 - Suicidal thoughts and cognitive impairment
-- Blurry vision, dizziness, unusual gait
-- Sexual dysfunction and miscarriages 
+- Blurry vision, dizziness, clumsiness, and an unsteady gait
+- Sexual dysfunction and even miscarriages 
  
 Consequently, many simply stop taking their medications, as the side effects are [too severe](https://pmc.ncbi.nlm.nih.gov/articles/PMC8075746/)[^10].<br>
 There are still options if no medications work. Most, of which are outlined [here](https://pmc.ncbi.nlm.nih.gov/articles/PMC5068473/) [^11]. As always, check [Epilepsy.com](https://www.epilepsy.com) for the most up to date information.
 
+Moreover, trying all of these combinations, [approximately 30%](https://pubmed.ncbi.nlm.nih.gov/10660394/)[^6] don't respond to any medications or treatment plans[^7]. 
 
-I know that we can do better through continuing spreading awareness, education, and research. And that is a major goal of this project: not to find a cure, but to build a _**research platform**_ so that we can run _**tailored drug treatment simulations**_ before experimenting on people. 
+I know that we can do better by continuing to spread awareness, educating ourselves, and doing more research. And the latter is a major goal of this project: not to find a cure, but to build a _**research platform**_ so that we can run _**tailored drug treatment simulations**_ before experimenting on people. 
 
 ### <u>Objectives</u>
 ***
