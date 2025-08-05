@@ -23,7 +23,7 @@ Consequently, many simply stop taking their medications, as the side effects are
 There are still options if no medications work. Most, of which are outlined [here](https://pmc.ncbi.nlm.nih.gov/articles/PMC5068473/) [^11]. As always, check [Epilepsy.com](https://www.epilepsy.com) for the most up to date information.
 
 
-I know that we can do better through continuing research, education, and knowledge. And that is a major goal of this project: not to find a cure, but to build a platform so that we can run smarter treatment simulations before experimenting on people. 
+I know that we can do better through continuing spreading awareness, education, and research. And that is a major goal of this project: not to find a cure, but to build a _**research platform**_ so that we can run _**tailored drug treatment simulations**_ before experimenting on people. 
 
 ### <u>Objectives</u>
 ***
