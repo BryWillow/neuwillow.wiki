@@ -26,9 +26,9 @@ The primary treatment of generalized epilepsy is through [anti-epileptic drugs (
 Consequently, many simply stop taking their medications, as the side effects are [too severe](https://pmc.ncbi.nlm.nih.gov/articles/PMC8075746/)[24].  
 There are still options if no medications work. Most, of which are outlined [here](https://pmc.ncbi.nlm.nih.gov/articles/PMC5068473/) [25]. As always, check [Epilepsy.com](https://www.epilepsy.com) for the most up to date information.
 
-In addition, many with epilepsy have pre-existing neurological and mental health conditions. So extra care needs to be taken such that a medication doesn't exacerbate another conditions. The [relationship](https://pmc.ncbi.nlm.nih.gov/articles/PMC7836659/)[23] between epilepsy and dementia, and their treatment plans is one such example of [possible exacerbation](https://pmc.ncbi.nlm.nih.gov/articles/PMC10073491/)[24].
+In addition, many with epilepsy have pre-existing neurological and mental health conditions. So extra care needs to be taken such that a medication doesn't exacerbate another conditions. The [relationship](https://pmc.ncbi.nlm.nih.gov/articles/PMC7836659/)[26] between epilepsy and dementia, and their treatment plans is one such example of [possible exacerbation](https://pmc.ncbi.nlm.nih.gov/articles/PMC10073491/)[27].
 
-Moreover, after trying all of these combinations, [approximately 30%](https://pubmed.ncbi.nlm.nih.gov/10660394/)[25] don't respond to any medications or treatment plans[26]. This condition is called [uncontrolled epilepsy](https://pubmed.ncbi.nlm.nih.gov/14999166/)[27]. 
+Moreover, after trying all of these combinations, [approximately 30%](https://pubmed.ncbi.nlm.nih.gov/10660394/)[28] don't respond to any medications or treatment plans[29]. This condition is called [uncontrolled epilepsy](https://pubmed.ncbi.nlm.nih.gov/14999166/)[30]. 
 
 I know that we can do better by continuing to spread awareness, educating ourselves, and doing more research. And the latter is a major goal of this project: not to find a cure, but to build a _**research platform**_ so that we can run _**tailored drug treatment simulations**_ before experimenting on people. 
 
