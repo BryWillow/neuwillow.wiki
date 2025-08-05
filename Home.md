@@ -13,7 +13,7 @@ We know today the primary causes of idiopathic epilepsies to be:
 and its most common comorbidities to be:
 
 - [Anxiety Disorders](https://en.wikipedia.org/wiki/Anxiety_disorder)[6]: Including [Generalized(GAD)](https://en.wikipedia.org/wiki/Generalized_anxiety_disorder)[7], [Panic](https://en.wikipedia.org/wiki/Panic_disorder)[8], and [Social(SAD)](https://en.wikipedia.org/wiki/Social_anxiety_disorder)[9]
-- [Depressive Disorders](https://en.wikipedia.org/wiki/Depression_(mood))[10]: Including [Major Depressive](https://en.wikipedia.org/wiki/Major_depressive_disorder), [Persistent](https://www.mayoclinic.org/diseases-conditions/persistent-depressive-disorder/symptoms-causes/syc-20350929)[11], and [Bipolar I/II](https://en.wikipedia.org/wiki/Bipolar_disorder)[12] (Controversial.
+- [Depressive Disorders](https://en.wikipedia.org/wiki/Depression_(mood))[10]: Including [Major Depressive](https://en.wikipedia.org/wiki/Major_depressive_disorder), [Persistent](https://www.mayoclinic.org/diseases-conditions/persistent-depressive-disorder/symptoms-causes/syc-20350929)[11], and [Bipolar I/II](https://en.wikipedia.org/wiki/Bipolar_disorder) (Controversial)[12].
 - [Neurodegenerative Diseases](https://en.wikipedia.org/wiki/Neurodegenerative_disease), including [Dementia](https://en.wikipedia.org/wiki/Dementia) and [Alzheimer's Disease](https://en.wikipedia.org/wiki/Alzheimer%27s_disease)
 
 That's ***a lot***. 
