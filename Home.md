@@ -2,31 +2,31 @@
 ***
 NeuWillow is a [Computational Neuroscience](https://en.wikipedia.org/wiki/Computational_neuroscience) research project. The project gets its name from combining the words [neuron](https://en.wikipedia.org/wiki/Neuron) and [willow](https://en.wikipedia.org/wiki/Willow), as in the tree. The willow tree has an intricate branch structure, which, to me, resembles [dendrites](https://en.wikipedia.org/wiki/Dendrite). There is much [symbolism](https://www.betterplaceforests.com/blog/willow-tree-symbolism/) surrounding the willow tree. Specifically, [sorrow, resilience, and rebirth](https://medium.com/@heningeralexander/willow-tree-78b1c71d4275). I liken these qualities, metaphorically speaking, to the human brain.
 
-This project zooms in on [Generalized Epilepsy](https://en.wikipedia.org/wiki/Generalized_epilepsy). Much about this disease is still unknown and under research. This includes what we think are the primary causes:
-- [Genetics](https://en.wikipedia.org/wiki/Genetics)[^1]
-- [Malfunctioning Neural Networks](https://en.wikipedia.org/wiki/Large-scale_brain_network)[^2]
-- [Structural Brain Abnormalities](https://www.sciencedirect.com/topics/medicine-and-dentistry/brain-abnormalities)[^3]
-- [Traumatic Brain Injury](https://en.wikipedia.org/wiki/Traumatic_brain_injury)[^4]
+This project zooms in on [Generalized Epilepsy](https://en.wikipedia.org/wiki/Generalized_epilepsy). Most generalized epilepsies are [idiopathic](https://en.wikipedia.org/wiki/Idiopathic_disease)[1] and are always [under research](https://www.cureepilepsy.org). This includes what we think are the primary causes:
+- [Genetics](https://en.wikipedia.org/wiki/Genetics)[2]
+- [Malfunctioning Neural Networks](https://en.wikipedia.org/wiki/Large-scale_brain_network)[3]
+- [Structural Brain Abnormalities](https://www.sciencedirect.com/topics/medicine-and-dentistry/brain-abnormalities)[4]
+- [Traumatic Brain Injury](https://en.wikipedia.org/wiki/Traumatic_brain_injury)[5]
  
 and its most common comorbidities:
 
-- [Generalized Anxiety Disorder(GAD)](https://en.wikipedia.org/wiki/Generalized_anxiety_disorder), and [Panic Disorder](https://en.wikipedia.org/wiki/Panic_disorder), and [Social Anxiety Disorder(SAD)](https://en.wikipedia.org/wiki/Social_anxiety_disorder) 
+- Anxiety Disorders: Including [Generalized(GAD)](https://en.wikipedia.org/wiki/Generalized_anxiety_disorder), and [Panic](https://en.wikipedia.org/wiki/Panic_disorder), and [Social(SAD)](https://en.wikipedia.org/wiki/Social_anxiety_disorder)[6] 
 - [Depressive Disorders](https://en.wikipedia.org/wiki/Major_depressive_disorder)
 - [Neurodegenerative Diseases](https://en.wikipedia.org/wiki/Neurodegenerative_disease), including [Dementia](https://en.wikipedia.org/wiki/Dementia) and [Alzheimer's Disease](https://en.wikipedia.org/wiki/Alzheimer%27s_disease)
 
 That's ***a lot***. 
 
-The primary treatment of generalized epilepsy is through [anti-epileptic drugs (AEDs)](https://pmc.ncbi.nlm.nih.gov/articles/PMC2730009/)[^12]. Often times, one [medication](https://github.com/BryWillow/neuwillow/wiki/Medications-Under-Study) is not effective. So, we try experimenting with [add-on medications](https://www.cureepilepsy.org/news/selection-of-anti-seizure-medications-for-first-add-on-use-a-consensus-paper/), or [combination therapy](https://en.wikipedia.org/wiki/Combination_therapy)[^8], We make educated guesses, titrate medications up/down, and wait for our bodies to adjust, but ultimately it's simply trial and error[^6]. Meanwhile, the side effects of these medications can be [devastating](https://pmc.ncbi.nlm.nih.gov/articles/PMC7343956/). It is not uncommon to experience[^9]: 
+The primary treatment of generalized epilepsy is through [anti-epileptic drugs (AEDs)](https://pmc.ncbi.nlm.nih.gov/articles/PMC2730009/)[12]. Often times, one [medication](https://github.com/BryWillow/neuwillow/wiki/Medications-Under-Study) is not effective. So, we try experimenting with [add-on medications](https://www.cureepilepsy.org/news/selection-of-anti-seizure-medications-for-first-add-on-use-a-consensus-paper/), or [combination therapy](https://en.wikipedia.org/wiki/Combination_therapy)[8], We make educated guesses, titrate medications up/down, and wait for our bodies to adjust, but ultimately it's simply trial and error[6]. Meanwhile, the side effects of these medications can be [devastating](https://pmc.ncbi.nlm.nih.gov/articles/PMC7343956/). It is not uncommon to experience[9]: 
 - Suicidal thoughts and cognitive impairment
 - Blurry vision, dizziness, clumsiness, and an unsteady gait
 - Sexual dysfunction and even miscarriages 
  
-Consequently, many simply stop taking their medications, as the side effects are [too severe](https://pmc.ncbi.nlm.nih.gov/articles/PMC8075746/)[^10].  
-There are still options if no medications work. Most, of which are outlined [here](https://pmc.ncbi.nlm.nih.gov/articles/PMC5068473/) [^11]. As always, check [Epilepsy.com](https://www.epilepsy.com) for the most up to date information.
+Consequently, many simply stop taking their medications, as the side effects are [too severe](https://pmc.ncbi.nlm.nih.gov/articles/PMC8075746/)[10].  
+There are still options if no medications work. Most, of which are outlined [here](https://pmc.ncbi.nlm.nih.gov/articles/PMC5068473/) [11]. As always, check [Epilepsy.com](https://www.epilepsy.com) for the most up to date information.
 
-In addition, many with epilepsy have pre-existing neurological and mental health conditions. So extra care needs to be taken such that a medication doesn't exacerbate another conditions. The [relationship](https://pmc.ncbi.nlm.nih.gov/articles/PMC7836659/)[^5] between epilepsy and dementia, and their treatment plans is one such example of [possible exacerbation](https://pmc.ncbi.nlm.nih.gov/articles/PMC10073491/)[^6].
+In addition, many with epilepsy have pre-existing neurological and mental health conditions. So extra care needs to be taken such that a medication doesn't exacerbate another conditions. The [relationship](https://pmc.ncbi.nlm.nih.gov/articles/PMC7836659/)[5] between epilepsy and dementia, and their treatment plans is one such example of [possible exacerbation](https://pmc.ncbi.nlm.nih.gov/articles/PMC10073491/)[6].
 
-Moreover, after trying all of these combinations, [approximately 30%](https://pubmed.ncbi.nlm.nih.gov/10660394/)[^6] don't respond to any medications or treatment plans[^7]. This condition is called [uncontrolled epilepsy](https://pubmed.ncbi.nlm.nih.gov/14999166/)[^12]. 
+Moreover, after trying all of these combinations, [approximately 30%](https://pubmed.ncbi.nlm.nih.gov/10660394/)[6] don't respond to any medications or treatment plans[7]. This condition is called [uncontrolled epilepsy](https://pubmed.ncbi.nlm.nih.gov/14999166/)[12]. 
 
 I know that we can do better by continuing to spread awareness, educating ourselves, and doing more research. And the latter is a major goal of this project: not to find a cure, but to build a _**research platform**_ so that we can run _**tailored drug treatment simulations**_ before experimenting on people. 
 
@@ -57,16 +57,24 @@ These sites appear to be the industry standard and most comprehensive. The NIH h
 
 ### Citations
 ***
-[1] Steinlein OK. Genetics and epilepsy. Dialogues Clin Neurosci. 2008;10(1):29-38. doi: 10.31887/DCNS.2008.10.1/oksteinlein. PMID: 18472482; PMCID: PMC3181863. https://pmc.ncbi.nlm.nih.gov/articles/PMC3181863/
 
-[2] Generalized Epilepsy Network Derived from Brain Abnormalities and Deep Brain Stimulation.  
+[1] McWilliam M, Asuncion RMD, Al Khalili Y. Idiopathic (Genetic) Generalized Epilepsy. [Updated 2024 Feb 12]. In: StatPearls [Internet]. Treasure Island (FL): StatPearls Publishing; 2025 Jan-.  
+https://www.ncbi.nlm.nih.gov/books/NBK546611/
+
+[2] Steinlein OK. Genetics and epilepsy. Dialogues Clin Neurosci. 2008;10(1):29-38. doi: 10.31887/DCNS.2008.10.1/oksteinlein. PMID: 18472482; PMCID: PMC3181863. https://pmc.ncbi.nlm.nih.gov/articles/PMC3181863/
+
+[3] Generalized Epilepsy Network Derived from Brain Abnormalities and Deep Brain Stimulation.  
 https://rdcu.be/ey3lA
  
-[3] Whelan CD, Altmann A, Botía JA, Jahanshad N, Hibar DP, Absil J, Alhusaini S, Alvim MKM, Auvinen P, Bartolini E, Bergo FPG, Bernardes T, Blackmon K, Braga B, Caligiuri ME, Calvo A, Carr SJ, Chen J, Chen S, Cherubini A, David P, Domin M, Foley S, França W, Haaker G, Isaev D, Keller SS, Kotikalapudi R, Kowalczyk MA, Kuzniecky R, Langner S, Lenge M, Leyden KM, Liu M, Loi RQ, Martin P, Mascalchi M, Morita ME, Pariente JC, Rodríguez-Cruces R, Rummel C, Saavalainen T, Semmelroch MK, Severino M, Thomas RH, Tondelli M, Tortora D, Vaudano AE, Vivash L, von Podewils F, Wagner J, Weber B, Yao Y, Yasuda CL, Zhang G, Bargalló N, Bender B, Bernasconi N, Bernasconi A, Bernhardt BC, Blümcke I, Carlson C, Cavalleri GL, Cendes F, Concha L, Delaney N, Depondt C, Devinsky O, Doherty CP, Focke NK, Gambardella A, Guerrini R, Hamandi K, Jackson GD, Kälviäinen R, Kochunov P, Kwan P, Labate A, McDonald CR, Meletti S, O'Brien TJ, Ourselin S, Richardson MP, Striano P, Thesen T, Wiest R, Zhang J, Vezzani A, Ryten M, Thompson PM, Sisodiya SM. Structural brain abnormalities in the common epilepsies assessed in a worldwide ENIGMA study. Brain. 2018 Feb 1;141(2):391-408. doi: 10.1093/brain/awx341. PMID: 29365066; PMCID: PMC5837616.  
+[4] Whelan CD, Altmann A, Botía JA, Jahanshad N, Hibar DP, Absil J, Alhusaini S, Alvim MKM, Auvinen P, Bartolini E, Bergo FPG, Bernardes T, Blackmon K, Braga B, Caligiuri ME, Calvo A, Carr SJ, Chen J, Chen S, Cherubini A, David P, Domin M, Foley S, França W, Haaker G, Isaev D, Keller SS, Kotikalapudi R, Kowalczyk MA, Kuzniecky R, Langner S, Lenge M, Leyden KM, Liu M, Loi RQ, Martin P, Mascalchi M, Morita ME, Pariente JC, Rodríguez-Cruces R, Rummel C, Saavalainen T, Semmelroch MK, Severino M, Thomas RH, Tondelli M, Tortora D, Vaudano AE, Vivash L, von Podewils F, Wagner J, Weber B, Yao Y, Yasuda CL, Zhang G, Bargalló N, Bender B, Bernasconi N, Bernasconi A, Bernhardt BC, Blümcke I, Carlson C, Cavalleri GL, Cendes F, Concha L, Delaney N, Depondt C, Devinsky O, Doherty CP, Focke NK, Gambardella A, Guerrini R, Hamandi K, Jackson GD, Kälviäinen R, Kochunov P, Kwan P, Labate A, McDonald CR, Meletti S, O'Brien TJ, Ourselin S, Richardson MP, Striano P, Thesen T, Wiest R, Zhang J, Vezzani A, Ryten M, Thompson PM, Sisodiya SM. Structural brain abnormalities in the common epilepsies assessed in a worldwide ENIGMA study. Brain. 2018 Feb 1;141(2):391-408. doi: 10.1093/brain/awx341. PMID: 29365066; PMCID: PMC5837616.  
 https://pmc.ncbi.nlm.nih.gov/articles/PMC5837616/ 
 
-[4] Ding K, Gupta PK, Diaz-Arrastia R. Epilepsy after Traumatic Brain Injury. In: Laskowitz D, Grant G, editors. Translational Research in Traumatic Brain Injury. Boca Raton (FL): CRC Press/Taylor and Francis Group; 2016. Chapter 14.  
+[5] Ding K, Gupta PK, Diaz-Arrastia R. Epilepsy after Traumatic Brain Injury. In: Laskowitz D, Grant G, editors. Translational Research in Traumatic Brain Injury. Boca Raton (FL): CRC Press/Taylor and Francis Group; 2016. Chapter 14.  
 https://www.ncbi.nlm.nih.gov/books/NBK326716/. 
+
+[6] Hingray C, McGonigal A, Kotwas I, Micoulaud-Franchi JA. The Relationship Between Epilepsy and Anxiety Disorders. Curr Psychiatry Rep. 2019 Apr 29;21(6):40. doi: 10.1007/s11920-019-1029-9. PMID: 31037466.  
+https://pubmed.ncbi.nlm.nih.gov/31037466/
+
 
 [5] Stefanidou M, Beiser AS, Himali JJ, Peng TJ, Devinsky O, Seshadri S, Friedman D. Bi-directional association between epilepsy and dementia: The Framingham Heart Study. Neurology. 2020 Dec 15;95(24):e3241-e3247. doi: 10.1212/WNL.0000000000011077. Epub 2020 Oct 23. PMID: 33097599; PMCID: PMC7836659.
 
