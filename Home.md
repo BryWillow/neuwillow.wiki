@@ -6,7 +6,7 @@ This project zooms in on [Generalized Epilepsy](https://en.wikipedia.org/wiki/Ge
 - [Genetics](https://en.wikipedia.org/wiki/Genetics)[^1]
 - [Malfunctioning Neural Networks](https://en.wikipedia.org/wiki/Large-scale_brain_network)[^2]
 - [Structural Brain Abnormalities](https://www.sciencedirect.com/topics/medicine-and-dentistry/brain-abnormalities)[^3]
-- [Traumatic Brain Injury](https://en.wikipedia.org/wiki/Traumatic_brain_injury)
+- [Traumatic Brain Injury](https://en.wikipedia.org/wiki/Traumatic_brain_injury)[^4]
  
 and its most common comorbidities:
 
