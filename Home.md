@@ -10,7 +10,7 @@ This project zooms in on [Generalized Epilepsy](https://en.wikipedia.org/wiki/Ge
  
 and its most common comorbidities:
 
-- Anxiety Disorders: Including [Generalized(GAD)](https://en.wikipedia.org/wiki/Generalized_anxiety_disorder), and [Panic](https://en.wikipedia.org/wiki/Panic_disorder), and [Social(SAD)](https://en.wikipedia.org/wiki/Social_anxiety_disorder)[6] 
+- Anxiety Disorders: Including [Generalized(GAD)](https://en.wikipedia.org/wiki/Generalized_anxiety_disorder), [Panic](https://en.wikipedia.org/wiki/Panic_disorder), and [Social(SAD)](https://en.wikipedia.org/wiki/Social_anxiety_disorder)[6] 
 - [Depressive Disorders](https://en.wikipedia.org/wiki/Major_depressive_disorder)
 - [Neurodegenerative Diseases](https://en.wikipedia.org/wiki/Neurodegenerative_disease), including [Dementia](https://en.wikipedia.org/wiki/Dementia) and [Alzheimer's Disease](https://en.wikipedia.org/wiki/Alzheimer%27s_disease)
 
