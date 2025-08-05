@@ -55,8 +55,7 @@ These sites appear to be the industry standard and most comprehensive. The NIH h
 
 ### Citations
 ***
-[1] Generalized Epilepsy Network Derived from Brain Abnormalities and Deep Brain Stimulation: https://doi.org/10.1038/s41467-025-57392-7A. 
-https://rdcu.be/ey3lA
+[1] Generalized Epilepsy Network Derived from Brain Abnormalities and Deep Brain Stimulation. https://rdcu.be/ey3lA
  
 [2] Steinlein OK. Genetics and epilepsy. Dialogues Clin Neurosci. 2008;10(1):29-38. doi: 10.31887/DCNS.2008.10.1/oksteinlein. PMID: 18472482; PMCID: PMC3181863. https://pmc.ncbi.nlm.nih.gov/articles/PMC3181863/
 
