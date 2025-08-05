@@ -30,12 +30,12 @@ I know that we can do better by continuing to spread awareness, educating oursel
 
 ### <u>Objectives</u>
 ***
-- [Learn the Anatomy](https://github.com/BryWillow/neuwillow/wiki/NeuWillow:-Anatomy)
+- [Learn Anatomy Involved in Generalized Epilepsy](https://github.com/BryWillow/neuwillow/wiki/NeuWillow:-Anatomy)
 - [Discover Relevant Datasets](https://github.com/BryWillow/neuwillow/wiki/Dataset-Sources)
-  - Datasets come in different formats
 - [Create the NeuWillow Model](https://github.com/BryWillow/neuwillow/wiki/NeuWillow:-Model-Creation)
+- [Train the Model with Existing Datasets]
 - [Gather Statistics]()
-- [Prioritize Model Configuration]()
+- [Prioritize Model Parameter Configuration]()
 
 ### <u>Modalities</u>
 ***
