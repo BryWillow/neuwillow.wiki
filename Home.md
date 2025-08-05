@@ -55,10 +55,10 @@ These sites appear to be the industry standard and most comprehensive. The NIH h
 
 ### Citations
 ***
-[1] https://rdcu.be/ey3lA
-
-[2] Steinlein OK. Genetics and epilepsy. Dialogues Clin Neurosci. 2008;10(1):29-38. doi: 10.31887/DCNS.2008.10.1/oksteinlein. PMID: 18472482; PMCID: PMC3181863. 
-https://pmc.ncbi.nlm.nih.gov/articles/PMC3181863/
+[1] Generalized Epilepsy Network Derived from Brain Abnormalities and Deep Brain Stimulation: https://doi.org/10.1038/s41467-025-57392-7A. 
+https://rdcu.be/ey3lA
+ 
+[2] Steinlein OK. Genetics and epilepsy. Dialogues Clin Neurosci. 2008;10(1):29-38. doi: 10.31887/DCNS.2008.10.1/oksteinlein. PMID: 18472482; PMCID: PMC3181863. https://pmc.ncbi.nlm.nih.gov/articles/PMC3181863/
 
 [3] Whelan CD, Altmann A, Botía JA, Jahanshad N, Hibar DP, Absil J, Alhusaini S, Alvim MKM, Auvinen P, Bartolini E, Bergo FPG, Bernardes T, Blackmon K, Braga B, Caligiuri ME, Calvo A, Carr SJ, Chen J, Chen S, Cherubini A, David P, Domin M, Foley S, França W, Haaker G, Isaev D, Keller SS, Kotikalapudi R, Kowalczyk MA, Kuzniecky R, Langner S, Lenge M, Leyden KM, Liu M, Loi RQ, Martin P, Mascalchi M, Morita ME, Pariente JC, Rodríguez-Cruces R, Rummel C, Saavalainen T, Semmelroch MK, Severino M, Thomas RH, Tondelli M, Tortora D, Vaudano AE, Vivash L, von Podewils F, Wagner J, Weber B, Yao Y, Yasuda CL, Zhang G, Bargalló N, Bender B, Bernasconi N, Bernasconi A, Bernhardt BC, Blümcke I, Carlson C, Cavalleri GL, Cendes F, Concha L, Delanty N, Depondt C, Devinsky O, Doherty CP, Focke NK, Gambardella A, Guerrini R, Hamandi K, Jackson GD, Kälviäinen R, Kochunov P, Kwan P, Labate A, McDonald CR, Meletti S, O'Brien TJ, Ourselin S, Richardson MP, Striano P, Thesen T, Wiest R, Zhang J, Vezzani A, Ryten M, Thompson PM, Sisodiya SM. Structural brain abnormalities in the common epilepsies assessed in a worldwide ENIGMA study. Brain. 2018 Feb 1;141(2):391-408. doi: 10.1093/brain/awx341. PMID: 29365066; PMCID: PMC5837616. 
 https://pmc.ncbi.nlm.nih.gov/articles/PMC5837616/ 
