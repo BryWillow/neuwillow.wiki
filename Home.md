@@ -2,16 +2,18 @@
 ***
 NeuWillow is a [Computational Neuroscience](https://en.wikipedia.org/wiki/Computational_neuroscience) research project. The project gets its name from combining the words [neuron](https://en.wikipedia.org/wiki/Neuron) and [willow](https://en.wikipedia.org/wiki/Willow), as in the tree. The willow tree has an intricate branch structure, which, to me, resembles [dendrites](https://en.wikipedia.org/wiki/Dendrite). There is much [symbolism](https://www.betterplaceforests.com/blog/willow-tree-symbolism/) surrounding the willow tree. Specifically, [sorrow, resilience, and rebirth](https://medium.com/@heningeralexander/willow-tree-78b1c71d4275). I liken these qualities, metaphorically speaking, to the human brain.
 
-This project zooms in on [Generalized Epilepsy](https://en.wikipedia.org/wiki/Generalized_epilepsy). Most generalized epilepsies are [idiopathic](https://en.wikipedia.org/wiki/Idiopathic_disease)[1] and are always [under research](https://www.cureepilepsy.org). This includes what we think are the primary causes:
+This project zooms in on [Generalized Epilepsy](https://en.wikipedia.org/wiki/Generalized_epilepsy). Most epilepsies are[idiopathic](https://en.wikipedia.org/wiki/Idiopathic_disease)[1], and this project will place most emphasis in this category. Note that these types of epilepsies are always [under research](https://www.cureepilepsy.org).  
+
+We know today the primary causes of idiopathic epilepsies to be:
 - [Genetics](https://en.wikipedia.org/wiki/Genetics)[2]
 - [Malfunctioning Neural Networks](https://en.wikipedia.org/wiki/Large-scale_brain_network)[3]
 - [Structural Brain Abnormalities](https://www.sciencedirect.com/topics/medicine-and-dentistry/brain-abnormalities)[4]
 - [Traumatic Brain Injury](https://en.wikipedia.org/wiki/Traumatic_brain_injury)[5]
  
-and its most common comorbidities:
+and its most common comorbidities to be:
 
-- [Anxiety Disorders](https://en.wikipedia.org/wiki/Anxiety_disorder)[6]: Including [Generalized(GAD)](https://en.wikipedia.org/wiki/Generalized_anxiety_disorder), [Panic](https://en.wikipedia.org/wiki/Panic_disorder), and [Social(SAD)](https://en.wikipedia.org/wiki/Social_anxiety_disorder)
-- [Depressive Disorders](https://en.wikipedia.org/wiki/Major_depressive_disorder)
+- [Anxiety Disorders](https://en.wikipedia.org/wiki/Anxiety_disorder)[6]: Including [Generalized(GAD)](https://en.wikipedia.org/wiki/Generalized_anxiety_disorder), [Panic](https://en.wikipedia.org/wiki/Panic_disorder)[7], and [Social(SAD)](https://en.wikipedia.org/wiki/Social_anxiety_disorder)
+- [Depressive Disorders](https://en.wikipedia.org/wiki/Depression_(mood))[8]: Including [Major Depressive](https://en.wikipedia.org/wiki/Major_depressive_disorder)
 - [Neurodegenerative Diseases](https://en.wikipedia.org/wiki/Neurodegenerative_disease), including [Dementia](https://en.wikipedia.org/wiki/Dementia) and [Alzheimer's Disease](https://en.wikipedia.org/wiki/Alzheimer%27s_disease)
 
 That's ***a lot***. 
@@ -75,6 +77,11 @@ https://www.ncbi.nlm.nih.gov/books/NBK326716/.
 [6] Hingray C, McGonigal A, Kotwas I, Micoulaud-Franchi JA. The Relationship Between Epilepsy and Anxiety Disorders. Curr Psychiatry Rep. 2019 Apr 29;21(6):40. doi: 10.1007/s11920-019-1029-9. PMID: 31037466.  
 https://pubmed.ncbi.nlm.nih.gov/31037466/
 
+[7] Redecker TM, Jeung-Maarse H, Brandt C. Panic disorder in epilepsy. Epilepsy Behav Rep. 2024 Jan 9;25:100646. doi: 10.1016/j.ebr.2024.100646. PMID: 38299123; PMCID: PMC10828572.  
+https://pubmed.ncbi.nlm.nih.gov/38299123/
+
+[8] Kanner AM. Depression and epilepsy: a new perspective on two closely related disorders. Epilepsy Curr. 2006 Sep-Oct;6(5):141-6. doi: 10.1111/j.1535-7511.2006.00125.x. PMID: 17260039; PMCID: PMC1783479.  
+https://pmc.ncbi.nlm.nih.gov/articles/PMC1783479/
 
 [5] Stefanidou M, Beiser AS, Himali JJ, Peng TJ, Devinsky O, Seshadri S, Friedman D. Bi-directional association between epilepsy and dementia: The Framingham Heart Study. Neurology. 2020 Dec 15;95(24):e3241-e3247. doi: 10.1212/WNL.0000000000011077. Epub 2020 Oct 23. PMID: 33097599; PMCID: PMC7836659.
 
@@ -82,7 +89,6 @@ https://pubmed.ncbi.nlm.nih.gov/31037466/
 
 [7] Ji, GJ., Fox, M.D., Morton-Dutton, M. et al. A generalized epilepsy network derived from brain abnormalities and deep brain stimulation. Nat Commun 16, 2783 (2025). https://doi.org/10.1038/s41467-025-57392-7
 
-[8] Redecker TM, Jeung-Maarse H, Brandt C. Panic disorder in epilepsy. Epilepsy Behav Rep. 2024 Jan 9;25:100646. doi: 10.1016/j.ebr.2024.100646. PMID: 38299123; PMCID: PMC10828572.
 
 [6] Kwan P, Brodie MJ. Early identification of refractory epilepsy. N Engl J Med. 2000 Feb 3;342(5):314-9. doi: 10.1056/NEJM200002033420503. PMID: 10660394.
 
