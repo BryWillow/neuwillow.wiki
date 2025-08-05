@@ -24,7 +24,7 @@ The primary treatment of generalized epilepsy is through [anti-epileptic drugs (
 Consequently, many simply stop taking their medications, as the side effects are [too severe](https://pmc.ncbi.nlm.nih.gov/articles/PMC8075746/)[^10].<br>
 There are still options if no medications work. Most, of which are outlined [here](https://pmc.ncbi.nlm.nih.gov/articles/PMC5068473/) [^11]. As always, check [Epilepsy.com](https://www.epilepsy.com) for the most up to date information.
 
-Moreover, trying all of these combinations, [approximately 30%](https://pubmed.ncbi.nlm.nih.gov/10660394/)[^6] don't respond to any medications or treatment plans[^7]. 
+Moreover, after trying all of these combinations, [approximately 30%](https://pubmed.ncbi.nlm.nih.gov/10660394/)[^6] don't respond to any medications or treatment plans[^7]. This condition is called [uncontrolled epilepsy](https://pubmed.ncbi.nlm.nih.gov/14999166/)[^12]. 
 
 I know that we can do better by continuing to spread awareness, educating ourselves, and doing more research. And the latter is a major goal of this project: not to find a cure, but to build a _**research platform**_ so that we can run _**tailored drug treatment simulations**_ before experimenting on people. 
 
@@ -76,3 +76,5 @@ These sites appear to be the industry standard and most comprehensive. The NIH h
 [10] Laue-Gizzi H. Discontinuation of antiepileptic drugs in adults with epilepsy. Aust Prescr. 2021 Apr;44(2):53-56. doi: 10.18773/austprescr.2021.005. Epub 2021 Apr 1. PMID: 33911333; PMCID: PMC8075746.
 
 [11] Dalic L, Cook MJ. Managing drug-resistant epilepsy: challenges and solutions. Neuropsychiatr Dis Treat. 2016 Oct 12;12:2605-2616. doi: 10.2147/NDT.S84852. PMID: 27789949; PMCID: PMC5068473.
+
+[12] Sperling MR. The consequences of uncontrolled epilepsy. CNS Spectr. 2004 Feb;9(2):98-101, 106-9. doi: 10.1017/s1092852900008464. PMID: 14999166.
