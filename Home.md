@@ -20,7 +20,7 @@ That's ***a lot***. Moreover, [approximately 30%](https://pubmed.ncbi.nlm.nih.go
 - Sexual dysfunction and miscarriages 
  
 Consequently, many simply stop taking their medications, as the side effects are [too severe](https://pmc.ncbi.nlm.nih.gov/articles/PMC8075746/)[^10].<br>
-There are still options if no medications work. Most, of which are outlined [here](https://pmc.ncbi.nlm.nih.gov/articles/PMC5068473/)[^11]. As always, check [Epilepsy.com](https://www.epilepsy.com) for the most up to date information.
+There are still options if no medications work. Most, of which are outlined [here](https://pmc.ncbi.nlm.nih.gov/articles/PMC5068473/) [^11]. As always, check [Epilepsy.com](https://www.epilepsy.com) for the most up to date information.
 
 
 I know that we can do better through continuing research, education, and knowledge. And that is a major goal of this project: not to find a cure, but to build a platform so that we can run smarter treatment simulations before experimenting on people. 
