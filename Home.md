@@ -2,15 +2,15 @@
 ***
 NeuWillow is a [Computational Neuroscience](https://en.wikipedia.org/wiki/Computational_neuroscience) research project. The project gets its name from combining the words [neuron](https://en.wikipedia.org/wiki/Neuron) and [willow](https://en.wikipedia.org/wiki/Willow), as in the tree. The willow tree has an intricate branch structure, which, to me, resembles [dendrites](https://en.wikipedia.org/wiki/Dendrite). There is much [symbolism](https://www.betterplaceforests.com/blog/willow-tree-symbolism/) surrounding the willow tree. Specifically, [sorrow, resilience, and rebirth](https://medium.com/@heningeralexander/willow-tree-78b1c71d4275). I liken these qualities, metaphorically speaking, to the human brain.
 
-This project zooms in on [Generalized Epilepsy](https://en.wikipedia.org/wiki/Generalized_epilepsy). Much about this disease is still unknown and under research. This includes the:
+This project zooms in on [Generalized Epilepsy](https://en.wikipedia.org/wiki/Generalized_epilepsy). Much about this disease is still unknown and under research. This includes the primary causes:
 - [Anatomy and neural networks](https://www.nature.com/articles/s41467-025-57392-7)[^1]
 - [Genetics](https://practicalneurology.com/diseases-diagnoses/epilepsy-seizures/genetic-generalized-epilepsies/31943/)
 - [Brain abnormalities](https://www.nature.com/articles/s41467-025-57392-7)[^2]
-- [Long-term cognitive effects](https://www.nature.com/articles/s41467-025-57392-7#citeas)[^1]
  
-and its 3 most common comorbidities:
+and its most common comorbidities:
 
 - [Dementia](https://en.wikipedia.org/wiki/Dementia), how these [two diseases are related](https://pmc.ncbi.nlm.nih.gov/articles/PMC7836659/)[^2], and whether treatment plans can [exacerbate this relationship](https://pmc.ncbi.nlm.nih.gov/articles/PMC10073491/)[^3].
+- [Long-term cognitive effects](https://www.nature.com/articles/s41467-025-57392-7#citeas)[^1]
 - [Major Depressive Disorder](https://en.wikipedia.org/wiki/Major_depressive_disorder), how these [two conditions are related](https://pmc.ncbi.nlm.nih.gov/articles/PMC1783479/)[^4], and potential treatment plans.
 - [Panic Disorder](https://en.wikipedia.org/wiki/Panic_disorder) how these [two conditions are related](https://pmc.ncbi.nlm.nih.gov/articles/PMC10828572/)[^5], and potential treatment plans.
 
