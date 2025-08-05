@@ -4,12 +4,12 @@ NeuWillow is a [Computational Neuroscience](https://en.wikipedia.org/wiki/Comput
 
 This project zooms in on [Generalized Epilepsy](https://en.wikipedia.org/wiki/Generalized_epilepsy). Much about this disease is still unknown and under research. This includes what we think are the primary causes:
 - [Anatomy and neural networks](https://www.nature.com/articles/s41467-025-57392-7)[^1]
-- [Genetics](https://practicalneurology.com/diseases-diagnoses/epilepsy-seizures/genetic-generalized-epilepsies/31943/)
-- [Brain abnormalities](https://www.nature.com/articles/s41467-025-57392-7)[^2]
+- [Genetics](https://pmc.ncbi.nlm.nih.gov/articles/PMC3181863/)[^2]
+- [Brain abnormalities](https://www.nature.com/articles/s41467-025-57392-7)[^Cite]
  
 and its most common comorbidities:
 
-- [Dementia](https://en.wikipedia.org/wiki/Dementia), how these [two diseases are related](https://pmc.ncbi.nlm.nih.gov/articles/PMC7836659/)[^2], and whether treatment plans can [exacerbate this relationship](https://pmc.ncbi.nlm.nih.gov/articles/PMC10073491/)[^3].
+- [Dementia](https://en.wikipedia.org/wiki/Dementia), how these [two diseases are related](https://pmc.ncbi.nlm.nih.gov/articles/PMC7836659/)[^Cite], and whether treatment plans can [exacerbate this relationship](https://pmc.ncbi.nlm.nih.gov/articles/PMC10073491/)[^3].
 - [Long-term cognitive effects](https://www.nature.com/articles/s41467-025-57392-7#citeas)[^1]
 - [Major Depressive Disorder](https://en.wikipedia.org/wiki/Major_depressive_disorder), how these [two conditions are related](https://pmc.ncbi.nlm.nih.gov/articles/PMC1783479/)[^4], and potential treatment plans.
 - [Panic Disorder](https://en.wikipedia.org/wiki/Panic_disorder) how these [two conditions are related](https://pmc.ncbi.nlm.nih.gov/articles/PMC10828572/)[^5], and potential treatment plans.
@@ -57,7 +57,10 @@ These sites appear to be the industry standard and most comprehensive. The NIH h
 ***
 [1] https://rdcu.be/ey3lA
 
-[2] Stefanidou M, Beiser AS, Himali JJ, Peng TJ, Devinsky O, Seshadri S, Friedman D. Bi-directional association between epilepsy and dementia: The Framingham Heart Study. Neurology. 2020 Dec 15;95(24):e3241-e3247. doi: 10.1212/WNL.0000000000011077. Epub 2020 Oct 23. PMID: 33097599; PMCID: PMC7836659.
+[2] Steinlein OK. Genetics and epilepsy. Dialogues Clin Neurosci. 2008;10(1):29-38. doi: 10.31887/DCNS.2008.10.1/oksteinlein. PMID: 18472482; PMCID: PMC3181863. 
+https://pmc.ncbi.nlm.nih.gov/articles/PMC3181863/
+
+[Cite] Stefanidou M, Beiser AS, Himali JJ, Peng TJ, Devinsky O, Seshadri S, Friedman D. Bi-directional association between epilepsy and dementia: The Framingham Heart Study. Neurology. 2020 Dec 15;95(24):e3241-e3247. doi: 10.1212/WNL.0000000000011077. Epub 2020 Oct 23. PMID: 33097599; PMCID: PMC7836659.
 
 [3] Zhang L, Jiang HY, Liu WJ. Anti-seizure medication exposure and the risk of dementia: A meta-analysis of observational studies. Front Neurol. 2023 Mar 22;14:1133816. doi: 10.3389/fneur.2023.1133816. PMID: 37034066; PMCID: PMC10073491.
 
