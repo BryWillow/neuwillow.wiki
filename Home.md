@@ -18,7 +18,7 @@ That's ***a lot***. Moreover, [approximately 30%](https://pubmed.ncbi.nlm.nih.go
 - Suicidal thoughts and cognitive impairment
 - Blurry vision, dizziness, unusual gait
 - Sexual dysfunction and miscarriages 
-<br>
+ 
 Consequently, many simply stop taking their medications, as the side effects are [too severe](https://pmc.ncbi.nlm.nih.gov/articles/PMC8075746/)[^10].<br>
 There are still options if no medications work. Most, of which are outlined [here](https://pmc.ncbi.nlm.nih.gov/articles/PMC5068473/)[^11]. As always, check [Epilepsy.com](https://www.epilepsy.com) for the most up to date information.
 
