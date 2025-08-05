@@ -19,7 +19,7 @@ That's ***a lot***. Moreover, [approximately 30%](https://pubmed.ncbi.nlm.nih.go
 - Blurry vision, dizziness, unusual gait
 - Sexual dysfunction and miscarriages
 
-And many who do respond to treatment, including [medications](https://github.com/BryWillow/neuwillow/wiki/Medications-Under-Study), are battling side effects. I think that we can do better through education and knowledge. And that is a major goal of this project: not to find a cure, but to build a platform so that we can run smarter treatment simulations before experimenting on people. 
+I know that we can do better through continuing research, education, and knowledge. And that is a major goal of this project: not to find a cure, but to build a platform so that we can run smarter treatment simulations before experimenting on people. 
 
 ### <u>Objectives</u>
 ***
