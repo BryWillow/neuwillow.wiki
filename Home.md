@@ -16,7 +16,7 @@ and its most common comorbidities:
 
 That's ***a lot***. 
 
-The primary treatment of generalized epilepsy is through [anti-epileptic drugs (AEDs)](https://pmc.ncbi.nlm.nih.gov/articles/PMC2730009/)[^12]. But often times, a single [medication](https://github.com/BryWillow/neuwillow/wiki/Medications-Under-Study) is not effective. And then we begin experimenting with different cocktails, or [combination therapy](https://en.wikipedia.org/wiki/Combination_therapy)[^8], We make educated guesses, titrate medications up/down, and wait for our bodies to adjust, but ultimately it's simply trial and error[^6]. Meanwhile, the side effects of these medications can be [devastating](https://pmc.ncbi.nlm.nih.gov/articles/PMC7343956/). It is not uncommon to experience[^9]: 
+The primary treatment of generalized epilepsy is through [anti-epileptic drugs (AEDs)](https://pmc.ncbi.nlm.nih.gov/articles/PMC2730009/)[^12]. But often times, a single [medication](https://github.com/BryWillow/neuwillow/wiki/Medications-Under-Study) is not effective. So, we try experimenting with [add-on medications](https://www.cureepilepsy.org/news/selection-of-anti-seizure-medications-for-first-add-on-use-a-consensus-paper/), or [combination therapy](https://en.wikipedia.org/wiki/Combination_therapy)[^8], We make educated guesses, titrate medications up/down, and wait for our bodies to adjust, but ultimately it's simply trial and error[^6]. Meanwhile, the side effects of these medications can be [devastating](https://pmc.ncbi.nlm.nih.gov/articles/PMC7343956/). It is not uncommon to experience[^9]: 
 - Suicidal thoughts and cognitive impairment
 - Blurry vision, dizziness, clumsiness, and an unsteady gait
 - Sexual dysfunction and even miscarriages 
