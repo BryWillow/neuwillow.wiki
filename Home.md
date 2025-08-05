@@ -3,9 +3,10 @@
 NeuWillow is a [Computational Neuroscience](https://en.wikipedia.org/wiki/Computational_neuroscience) research project. The project gets its name from combining the words [neuron](https://en.wikipedia.org/wiki/Neuron) and [willow](https://en.wikipedia.org/wiki/Willow), as in the tree. The willow tree has an intricate branch structure, which, to me, resembles [dendrites](https://en.wikipedia.org/wiki/Dendrite). There is much [symbolism](https://www.betterplaceforests.com/blog/willow-tree-symbolism/) surrounding the willow tree. Specifically, [sorrow, resilience, and rebirth](https://medium.com/@heningeralexander/willow-tree-78b1c71d4275). I liken these qualities, metaphorically speaking, to the human brain.
 
 This project zooms in on [Generalized Epilepsy](https://en.wikipedia.org/wiki/Generalized_epilepsy). Much about this disease is still unknown and under research. This includes what we think are the primary causes:
-- [Anatomy and neural networks](https://www.nature.com/articles/s41467-025-57392-7)[^1]
-- [Genetics](https://pmc.ncbi.nlm.nih.gov/articles/PMC3181863/)[^2]
-- [Brain abnormalities](https://www.nature.com/articles/s41467-025-57392-7)[^3]
+- [Genetics](https://en.wikipedia.org/wiki/Genetics)[^1]
+- [Malfunctioning Neural Networks](https://en.wikipedia.org/wiki/Large-scale_brain_network)[^2]
+- [Structural Brain Abnormalities](https://www.sciencedirect.com/topics/medicine-and-dentistry/brain-abnormalities)[^3]
+- [Traumatic Brain Injury](https://en.wikipedia.org/wiki/Traumatic_brain_injury)
  
 and its most common comorbidities:
 
@@ -55,14 +56,16 @@ These sites appear to be the industry standard and most comprehensive. The NIH h
 
 ### Citations
 ***
-[1] Generalized Epilepsy Network Derived from Brain Abnormalities and Deep Brain Stimulation.  
+[1] Steinlein OK. Genetics and epilepsy. Dialogues Clin Neurosci. 2008;10(1):29-38. doi: 10.31887/DCNS.2008.10.1/oksteinlein. PMID: 18472482; PMCID: PMC3181863. https://pmc.ncbi.nlm.nih.gov/articles/PMC3181863/
+
+[2] Generalized Epilepsy Network Derived from Brain Abnormalities and Deep Brain Stimulation.  
 https://rdcu.be/ey3lA
  
-[2] Steinlein OK. Genetics and epilepsy. Dialogues Clin Neurosci. 2008;10(1):29-38. doi: 10.31887/DCNS.2008.10.1/oksteinlein. PMID: 18472482; PMCID: PMC3181863. https://pmc.ncbi.nlm.nih.gov/articles/PMC3181863/
-
 [3] Whelan CD, Altmann A, Botía JA, Jahanshad N, Hibar DP, Absil J, Alhusaini S, Alvim MKM, Auvinen P, Bartolini E, Bergo FPG, Bernardes T, Blackmon K, Braga B, Caligiuri ME, Calvo A, Carr SJ, Chen J, Chen S, Cherubini A, David P, Domin M, Foley S, França W, Haaker G, Isaev D, Keller SS, Kotikalapudi R, Kowalczyk MA, Kuzniecky R, Langner S, Lenge M, Leyden KM, Liu M, Loi RQ, Martin P, Mascalchi M, Morita ME, Pariente JC, Rodríguez-Cruces R, Rummel C, Saavalainen T, Semmelroch MK, Severino M, Thomas RH, Tondelli M, Tortora D, Vaudano AE, Vivash L, von Podewils F, Wagner J, Weber B, Yao Y, Yasuda CL, Zhang G, Bargalló N, Bender B, Bernasconi N, Bernasconi A, Bernhardt BC, Blümcke I, Carlson C, Cavalleri GL, Cendes F, Concha L, Delanty N, Depondt C, Devinsky O, Doherty CP, Focke NK, Gambardella A, Guerrini R, Hamandi K, Jackson GD, Kälviäinen R, Kochunov P, Kwan P, Labate A, McDonald CR, Meletti S, O'Brien TJ, Ourselin S, Richardson MP, Striano P, Thesen T, Wiest R, Zhang J, Vezzani A, Ryten M, Thompson PM, Sisodiya SM. Structural brain abnormalities in the common epilepsies assessed in a worldwide ENIGMA study. Brain. 2018 Feb 1;141(2):391-408. doi: 10.1093/brain/awx341. PMID: 29365066; PMCID: PMC5837616.  
 https://pmc.ncbi.nlm.nih.gov/articles/PMC5837616/ 
 
+[4] Ding K, Gupta PK, Diaz-Arrastia R. Epilepsy after Traumatic Brain Injury. In: Laskowitz D, Grant G, editors. Translational Research in Traumatic Brain Injury. Boca Raton (FL): CRC Press/Taylor and Francis Group; 2016. Chapter 14.  
+https://www.ncbi.nlm.nih.gov/books/NBK326716/. 
 
 
 [4] Stefanidou M, Beiser AS, Himali JJ, Peng TJ, Devinsky O, Seshadri S, Friedman D. Bi-directional association between epilepsy and dementia: The Framingham Heart Study. Neurology. 2020 Dec 15;95(24):e3241-e3247. doi: 10.1212/WNL.0000000000011077. Epub 2020 Oct 23. PMID: 33097599; PMCID: PMC7836659.
