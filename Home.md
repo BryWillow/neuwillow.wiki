@@ -27,7 +27,7 @@ The primary treatment of generalized epilepsy is through [anti-epileptic drugs (
 - [Ataxia](https://en.wikipedia.org/wiki/Ataxia)[19]
 - [Sexual dysfunction](https://en.wikipedia.org/wiki/Sexual_dysfunction)[20] and [complications with pregnancy](https://en.wikipedia.org/wiki/Complications_of_pregnancy)[21]
 
-#### <u>The failures and unknowns</u>
+#### <u>Where Treatment Fails</u>
 ***
 Consequently, many simply stop taking their medications, as the side effects are [too severe](https://pmc.ncbi.nlm.nih.gov/articles/PMC8075746/)[22].  
 There are still options if no medications work. Most, of which are outlined [here](https://pmc.ncbi.nlm.nih.gov/articles/PMC5068473/) [23]. As always, check [Epilepsy.com](https://www.epilepsy.com) for the most up to date information.
