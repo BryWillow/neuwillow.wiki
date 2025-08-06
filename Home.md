@@ -14,7 +14,7 @@ and its most common comorbidities to be:
 
 - [Anxiety Disorders](https://en.wikipedia.org/wiki/Anxiety_disorder)[6]: including [Generalized(GAD)](https://en.wikipedia.org/wiki/Generalized_anxiety_disorder)[7], [Panic](https://en.wikipedia.org/wiki/Panic_disorder)[8], and [Social(SAD)](https://en.wikipedia.org/wiki/Social_anxiety_disorder)[9].
 - [Depressive Disorders](https://en.wikipedia.org/wiki/Depression_(mood))[10]: including [Major Depressive](https://en.wikipedia.org/wiki/Major_depressive_disorder)[11], [Persistent](https://www.mayoclinic.org/diseases-conditions/persistent-depressive-disorder/symptoms-causes/syc-20350929)[10], and [Bipolar I/II](https://en.wikipedia.org/wiki/Bipolar_disorder) (Controversial)[12].
-- [Neurodegenerative Diseases](https://en.wikipedia.org/wiki/Neurodegenerative_disease)[14]: including [Dementia](https://en.wikipedia.org/wiki/Dementia)[15] and [Alzheimer's Disease](https://en.wikipedia.org/wiki/Alzheimer%27s_disease)[16].
+- [Neurodegenerative Diseases](https://en.wikipedia.org/wiki/Neurodegenerative_disease)[13]: including [Dementia](https://en.wikipedia.org/wiki/Dementia)[14] and [Alzheimer's Disease](https://en.wikipedia.org/wiki/Alzheimer%27s_disease)[15].
 
 That's ***a lot***. 
 
@@ -97,6 +97,26 @@ https://pubmed.ncbi.nlm.nih.gov/29753295/
 [12]
 Mazza M, Di Nicola M, Della Marca G, Janiri L, Bria P, Mazza S. Bipolar disorder and epilepsy: a bidirectional relation? Neurobiological underpinnings, current hypotheses, and future research directions. Neuroscientist. 2007 Aug;13(4):392-404. doi: 10.1177/10738584070130041101. PMID: 17644769.  
 https://pubmed.ncbi.nlm.nih.gov/17644769/
+
+[13]
+Cano A, Fonseca E, Ettcheto M, Sánchez-López E, de Rojas I, Alonso-Lana S, Morató X, Souto EB, Toledo M, Boada M, Marquié M, Ruíz A. Epilepsy in Neurodegenerative Diseases: Related Drugs and Molecular Pathways. Pharmaceuticals (Basel). 2021 Oct 18;14(10):1057. doi: 10.3390/ph14101057. PMID: 34681281; PMCID: PMC8538968.  
+https://pmc.ncbi.nlm.nih.gov/articles/PMC8538968/
+
+[14]
+Stefanidou M, Beiser AS, Himali JJ, Peng TJ, Devinsky O, Seshadri S, Friedman D. Bi-directional association between epilepsy and dementia: The Framingham Heart Study. Neurology. 2020 Dec 15;95(24):e3241-e3247. doi: 10.1212/WNL.0000000000011077. Epub 2020 Oct 23. PMID: 33097599; PMCID: PMC7836659.  
+https://pmc.ncbi.nlm.nih.gov/articles/PMC7836659/
+
+[15]
+Zhang D, Chen S, Xu S, Wu J, Zhuang Y, Cao W, Chen X, Li X. The clinical correlation between Alzheimer's disease and epilepsy. Front Neurol. 2022 Jul 22;13:922535. doi: 10.3389/fneur.2022.922535. PMID: 35937069; PMCID: PMC9352925.  
+https://pmc.ncbi.nlm.nih.gov/articles/PMC9352925/
+
+
+
+
+
+
+
+
 
 
 [5] Stefanidou M, Beiser AS, Himali JJ, Peng TJ, Devinsky O, Seshadri S, Friedman D. Bi-directional association between epilepsy and dementia: The Framingham Heart Study. Neurology. 2020 Dec 15;95(24):e3241-e3247. doi: 10.1212/WNL.0000000000011077. Epub 2020 Oct 23. PMID: 33097599; PMCID: PMC7836659.
