@@ -38,7 +38,7 @@ Moreover, after trying all of these combinations, [approximately 30%](https://pu
 
 I know that we can do better by continuing to spread awareness, educating ourselves, and doing more research. And the latter is a major goal of this project: not to find a cure, but to build a _**research platform**_ so that we can run _**tailored drug treatment simulations**_ before experimenting on people. 
 
-#### <u>Modalities</u>
+#### <u>Testing Modalities</u>
 ***
 Below are the tests we plan on using as part of the NeuWillow research project:
 - [Functional magnetic resonance imaging](https://en.wikipedia.org/wiki/Functional_magnetic_resonance_imaging) (fMRI).
@@ -46,7 +46,7 @@ Below are the tests we plan on using as part of the NeuWillow research project:
 - [Magnetic resonance imaging](https://en.wikipedia.org/wiki/Magnetic_resonance_imaging) (MRI).
 <br><br>
 
-#### <u>Data Sources</u>
+#### <u>Existing Studies</u>
 ***
 Below are the locations of the datasets we will be using.
 - [OpenNeuro](https://openneuro.org): For datasets using the EEG and MRI modalities.
