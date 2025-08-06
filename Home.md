@@ -55,7 +55,7 @@ Below are the tests we plan on using as part of the NeuWillow research project:
 - [Magnetic resonance imaging](https://en.wikipedia.org/wiki/Magnetic_resonance_imaging) (MRI).
 <br><br>
 
-### <u>Data Sources</u>
+#### <u>Data Sources</u>
 ***
 Below are the locations of the datasets we will be using.
 - [OpenNeuro](https://openneuro.org): For datasets using the EEG and MRI modalities.
