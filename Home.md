@@ -2,9 +2,11 @@
 ***
 NeuWillow is a [Computational Neuroscience](https://en.wikipedia.org/wiki/Computational_neuroscience) research project. The project gets its name from combining the words [neuron](https://en.wikipedia.org/wiki/Neuron) and [willow](https://en.wikipedia.org/wiki/Willow), as in the tree. The willow tree has an intricate branch structure, which, to me, resembles [dendrites](https://en.wikipedia.org/wiki/Dendrite). There is much [symbolism](https://www.betterplaceforests.com/blog/willow-tree-symbolism/) surrounding the willow tree. Specifically, [sorrow, resilience, and rebirth](https://medium.com/@heningeralexander/willow-tree-78b1c71d4275). I liken these qualities, metaphorically speaking, to the human brain.
 
+### The Study
+***#
 This project zooms in on [Generalized Epilepsy](https://en.wikipedia.org/wiki/Generalized_epilepsy). Most epilepsies are[idiopathic](https://en.wikipedia.org/wiki/Idiopathic_disease)[1], and this project will place most emphasis in this category. Note that these types of epilepsies are always [under research](https://www.cureepilepsy.org).  
 
-We know today the primary causes of idiopathic epilepsies to be:
+We think we know today the primary causes of idiopathic epilepsies to be:
 - [Genetics](https://en.wikipedia.org/wiki/Genetics)[2].
 - [Malfunctioning Neural Networks](https://en.wikipedia.org/wiki/Large-scale_brain_network)[3].
 - [Structural Brain Abnormalities](https://www.sciencedirect.com/topics/medicine-and-dentistry/brain-abnormalities)[4].
