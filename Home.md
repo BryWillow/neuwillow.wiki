@@ -20,14 +20,14 @@ and its most common comorbidities to be:
 
 That's ***a lot***. 
 
-#### <u>Treatment Options</u>
+#### <u>Limited Treatment Options</u>
 ***
 The primary treatment of generalized epilepsy is through [anti-epileptic drugs (AEDs)](https://pmc.ncbi.nlm.nih.gov/articles/PMC2730009/)[14]. Often times, one [medication](https://github.com/BryWillow/neuwillow/wiki/Medications-Under-Study) is not effective. So, we try experimenting with [add-on medications](https://www.cureepilepsy.org/news/selection-of-anti-seizure-medications-for-first-add-on-use-a-consensus-paper/)[15], or [combination therapy](https://en.wikipedia.org/wiki/Combination_therapy)[16], We make educated guesses, titrate medications up/down, and wait for our bodies to adjust, but ultimately it's simply trial and error[17]. Meanwhile, the side effects of these medications can be [devastating](https://pmc.ncbi.nlm.nih.gov/articles/PMC7343956/). It is not uncommon to experience: 
 - Suicidal thoughts[11] and cognitive impairment[18]
 - [Ataxia](https://en.wikipedia.org/wiki/Ataxia)[19]
 - [Sexual dysfunction](https://en.wikipedia.org/wiki/Sexual_dysfunction)[20] and [complications with pregnancy](https://en.wikipedia.org/wiki/Complications_of_pregnancy)[21]
 
-#### <u>Where Treatment Fails</u>
+#### <u>Treatment Failure</u>
 ***
 Consequently, many simply stop taking their medications, as the side effects are [too severe](https://pmc.ncbi.nlm.nih.gov/articles/PMC8075746/)[22].  
 There are still options if no medications work. Most, of which are outlined [here](https://pmc.ncbi.nlm.nih.gov/articles/PMC5068473/) [23]. As always, check [Epilepsy.com](https://www.epilepsy.com) for the most up to date information.
