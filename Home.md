@@ -23,9 +23,9 @@ That's ***a lot***.
 #### <u>Treatment Options</u>
 ***
 The primary treatment of generalized epilepsy is through [anti-epileptic drugs (AEDs)](https://pmc.ncbi.nlm.nih.gov/articles/PMC2730009/)[14]. Often times, one [medication](https://github.com/BryWillow/neuwillow/wiki/Medications-Under-Study) is not effective. So, we try experimenting with [add-on medications](https://www.cureepilepsy.org/news/selection-of-anti-seizure-medications-for-first-add-on-use-a-consensus-paper/)[15], or [combination therapy](https://en.wikipedia.org/wiki/Combination_therapy)[16], We make educated guesses, titrate medications up/down, and wait for our bodies to adjust, but ultimately it's simply trial and error[17]. Meanwhile, the side effects of these medications can be [devastating](https://pmc.ncbi.nlm.nih.gov/articles/PMC7343956/). It is not uncommon to experience: 
-- Suicidal thoughts and [cognitive impairment]()[11]
-- [Blurry vision, dizziness, clumsiness, and an unsteady gait]()[18]
-- [Sexual dysfunction]()[19] and [complications with pregnancy]()[20]
+- Suicidal thoughts[11] and cognitive impairment[18]
+- [Ataxia](https://en.wikipedia.org/wiki/Ataxia)[19]
+- [Sexual dysfunction](https://en.wikipedia.org/wiki/Sexual_dysfunction)[20] and [complications with pregnancy](https://en.wikipedia.org/wiki/Complications_of_pregnancy)[21]
 
 #### <u>The failures and unknowns</u>
 ***
@@ -126,12 +126,18 @@ Terman SW. Deep Thoughts-Predicting Initial Treatment Response in Newly Diagnose
 https://pmc.ncbi.nlm.nih.gov/articles/PMC10131576/
 
 [18]
-Clumsiness
+Novak A, Vizjak K, Rakusa M. Cognitive Impairment in People with Epilepsy. J Clin Med. 2022 Jan 5;11(1):267. doi: 10.3390/jcm11010267. PMID: 35012007; PMCID: PMC8746065.  
+https://pmc.ncbi.nlm.nih.gov/articles/PMC8746065/
 
 [19]
-Sexual Disfunction
+Marcián V, Filip P, Bareš M, Brázdil M. Cerebellar Dysfunction and Ataxia in Patients with Epilepsy: Coincidence, Consequence, or Cause? Tremor Other Hyperkinet Mov (N Y). 2016 Jun 23;6:376. doi: 10.7916/D8KH0NBT. Erratum in: Tremor Other Hyperkinet Mov (N Y). 2016 Jul 15;6:416. doi: 10.7916/D80Z73DZ. PMID: 27375960; PMCID: PMC4925921.  
+https://pmc.ncbi.nlm.nih.gov/articles/PMC4925921/
 
 [20]
+Rathore C, Henning OJ, Luef G, Radhakrishnan K. Sexual dysfunction in people with epilepsy. Epilepsy Behav. 2019 Nov;100(Pt A):106495. doi: 10.1016/j.yebeh.2019.106495. Epub 2019 Sep 29. PMID: 31577987.
+https://pubmed.ncbi.nlm.nih.gov/31577987/
+
+[21]
 Li Y, Meador KJ. Epilepsy and Pregnancy. Continuum (Minneap Minn). 2022 Feb 1;28(1):34-54. doi: 10.1212/CON.0000000000001056. PMID: 35133310; PMCID: PMC9642109.  
 https://pmc.ncbi.nlm.nih.gov/articles/PMC9642109/
 
