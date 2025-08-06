@@ -55,13 +55,19 @@ Below are the locations of the datasets we will be using.
 These sites appear to be the industry standard and most comprehensive. The NIH has datasets as well, but the selection is much more limited, and the format does not appear to be standardized.
 
 #### <u>NeuWillow's Objectives</u>
-***
-- [Learn Anatomy Involved in Generalized Epilepsy](https://github.com/BryWillow/neuwillow/wiki/NeuWillow:-Anatomy)
-- [Discover Relevant Datasets](https://github.com/BryWillow/neuwillow/wiki/Dataset-Sources)
+A prerequisite is to understand the [anatomy](https://en.wikipedia.org/wiki/Anatomy) and [physiology](https://en.wikipedia.org/wiki/Physiology), specifically those involved in idiopathic generalized epilepsy.
+
+**Disclaimer**: NeuWillow _**does not**_ study _**ambulatory care**_ or any _**emergencies**_ that occur during a _**seizure**_.
+
+Most importantly, the project strives to understand the anatomy and their functionality involved in the human brain.
+- [Find Relevant Datasets](https://github.com/BryWillow/neuwillow/wiki/Dataset-Sources)
 - [Create the NeuWillow Model](https://github.com/BryWillow/neuwillow/wiki/NeuWillow:-Model-Creation)
-- [Train the Model with Existing Datasets]()
-- [Gather Statistics]()
-- [Prioritize Model Parameter Configuration]()
+- [Train the NeuWillow Model with our found Existing Datasets]()
+- [Gather Statistics] and [Identify Patterns] from the NeuWillow Model.
+- [Add configuration parameters] to the NeuModel accordingly.
+- Discover Predictions
+- Introduce [medication] and [external stimuli] into the NeuModel.
+
 
 #### Citations
 ***
