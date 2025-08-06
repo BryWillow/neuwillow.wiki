@@ -38,7 +38,7 @@ Moreover, after trying all of these combinations, [approximately 30%](https://pu
 
 I know that we can do better by continuing to spread awareness, educating ourselves, and doing more research. And the latter is a major goal of this project: not to find a cure, but to build a _**research platform**_ so that we can run _**tailored drug treatment simulations**_ before experimenting on people. 
 
-### <u>NeuWillow's Objectives</u>
+#### <u>NeuWillow's Objectives</u>
 ***
 - [Learn Anatomy Involved in Generalized Epilepsy](https://github.com/BryWillow/neuwillow/wiki/NeuWillow:-Anatomy)
 - [Discover Relevant Datasets](https://github.com/BryWillow/neuwillow/wiki/Dataset-Sources)
@@ -47,7 +47,7 @@ I know that we can do better by continuing to spread awareness, educating oursel
 - [Gather Statistics]()
 - [Prioritize Model Parameter Configuration]()
 
-### <u>Modalities</u>
+#### <u>Modalities</u>
 ***
 Below are the tests we plan on using as part of the NeuWillow research project:
 - [Functional magnetic resonance imaging](https://en.wikipedia.org/wiki/Functional_magnetic_resonance_imaging) (fMRI).
@@ -63,7 +63,7 @@ Below are the locations of the datasets we will be using.
 <br>
 These sites appear to be the industry standard and most comprehensive. The NIH has datasets as well, but the selection is much more limited, and the format does not appear to be standardized.
 
-### Citations
+#### Citations
 ***
 
 [1] McWilliam M, Asuncion RMD, Al Khalili Y. Idiopathic (Genetic) Generalized Epilepsy. [Updated 2024 Feb 12]. In: StatPearls [Internet]. Treasure Island (FL): StatPearls Publishing; 2025 Jan-.  
