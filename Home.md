@@ -13,7 +13,7 @@ We know today the primary causes of idiopathic epilepsies to be:
 and its most common comorbidities to be:
 
 - [Anxiety Disorders](https://en.wikipedia.org/wiki/Anxiety_disorder)[6]: including [Generalized(GAD)](https://en.wikipedia.org/wiki/Generalized_anxiety_disorder)[7], [Panic](https://en.wikipedia.org/wiki/Panic_disorder)[8], and [Social(SAD)](https://en.wikipedia.org/wiki/Social_anxiety_disorder)[9].
-- [Depressive Disorders](https://en.wikipedia.org/wiki/Depression_(mood))[10]: including [Major Depressive](https://en.wikipedia.org/wiki/Major_depressive_disorder)[11], [Persistent](https://www.mayoclinic.org/diseases-conditions/persistent-depressive-disorder/symptoms-causes/syc-20350929)[12], and [Bipolar I/II](https://en.wikipedia.org/wiki/Bipolar_disorder) (Controversial)[13].
+- [Depressive Disorders](https://en.wikipedia.org/wiki/Depression_(mood))[10]: including [Major Depressive](https://en.wikipedia.org/wiki/Major_depressive_disorder)[11], [Persistent](https://www.mayoclinic.org/diseases-conditions/persistent-depressive-disorder/symptoms-causes/syc-20350929)[10], and [Bipolar I/II](https://en.wikipedia.org/wiki/Bipolar_disorder) (Controversial)[12].
 - [Neurodegenerative Diseases](https://en.wikipedia.org/wiki/Neurodegenerative_disease)[14]: including [Dementia](https://en.wikipedia.org/wiki/Dementia)[15] and [Alzheimer's Disease](https://en.wikipedia.org/wiki/Alzheimer%27s_disease)[16].
 
 That's ***a lot***. 
@@ -87,14 +87,17 @@ https://pubmed.ncbi.nlm.nih.gov/38299123/
 [9] Alkoblan FI, Alsoadan MM, Alhajri AA, Almousa MM, Alsalamah FS, Kazi A, Bashiri FA, Aljafen B. Social Anxiety, Social Support, and Quality of Life in Patients With Epilepsy at a Tertiary Care Hospital in Saudi Arabia. Cureus. 2023 Sep 18;15(9):e45447. doi: 10.7759/cureus.45447. PMID: 37859891; PMCID: PMC10583124.  
 https://pmc.ncbi.nlm.nih.gov/articles/PMC10583124/
 
-
-
-[8] Kanner AM. Depression and epilepsy: a new perspective on two closely related disorders. Epilepsy Curr. 2006 Sep-Oct;6(5):141-6. doi: 10.1111/j.1535-7511.2006.00125.x. PMID: 17260039; PMCID: PMC1783479.  
+[10] Kanner AM. Depression and epilepsy: a new perspective on two closely related disorders. Epilepsy Curr. 2006 Sep-Oct;6(5):141-6. doi: 10.1111/j.1535-7511.2006.00125.x. PMID: 17260039; PMCID: PMC1783479.  
 https://pmc.ncbi.nlm.nih.gov/articles/PMC1783479/
 
-[9]
-Heersink M, Kocovski NL, MacKenzie MB, Denomme K, Macrodimitris S. Social anxiety and its psychosocial impact on the lives of people with epilepsy. Epilepsy Behav. 2015 Oct;51:286-93. doi: 10.1016/j.yebeh.2015.08.003. Epub 2015 Aug 25. PMID: 26318791.  
-https://pubmed.ncbi.nlm.nih.gov/26318791/
+[11]
+Kim M, Kim YS, Kim DH, Yang TW, Kwon OY. Major depressive disorder in epilepsy clinics: A meta-analysis. Epilepsy Behav. 2018 Jul;84:56-69. doi: 10.1016/j.yebeh.2018.04.015. Epub 2018 May 10. PMID: 29753295.  
+https://pubmed.ncbi.nlm.nih.gov/29753295/
+
+[12]
+Mazza M, Di Nicola M, Della Marca G, Janiri L, Bria P, Mazza S. Bipolar disorder and epilepsy: a bidirectional relation? Neurobiological underpinnings, current hypotheses, and future research directions. Neuroscientist. 2007 Aug;13(4):392-404. doi: 10.1177/10738584070130041101. PMID: 17644769.  
+https://pubmed.ncbi.nlm.nih.gov/17644769/
+
 
 [5] Stefanidou M, Beiser AS, Himali JJ, Peng TJ, Devinsky O, Seshadri S, Friedman D. Bi-directional association between epilepsy and dementia: The Framingham Heart Study. Neurology. 2020 Dec 15;95(24):e3241-e3247. doi: 10.1212/WNL.0000000000011077. Epub 2020 Oct 23. PMID: 33097599; PMCID: PMC7836659.
 
