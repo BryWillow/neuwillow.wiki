@@ -38,15 +38,6 @@ Moreover, after trying all of these combinations, [approximately 30%](https://pu
 
 I know that we can do better by continuing to spread awareness, educating ourselves, and doing more research. And the latter is a major goal of this project: not to find a cure, but to build a _**research platform**_ so that we can run _**tailored drug treatment simulations**_ before experimenting on people. 
 
-#### <u>NeuWillow's Objectives</u>
-***
-- [Learn Anatomy Involved in Generalized Epilepsy](https://github.com/BryWillow/neuwillow/wiki/NeuWillow:-Anatomy)
-- [Discover Relevant Datasets](https://github.com/BryWillow/neuwillow/wiki/Dataset-Sources)
-- [Create the NeuWillow Model](https://github.com/BryWillow/neuwillow/wiki/NeuWillow:-Model-Creation)
-- [Train the Model with Existing Datasets]()
-- [Gather Statistics]()
-- [Prioritize Model Parameter Configuration]()
-
 #### <u>Modalities</u>
 ***
 Below are the tests we plan on using as part of the NeuWillow research project:
@@ -62,6 +53,15 @@ Below are the locations of the datasets we will be using.
 - [OpenfMRI](https://openfmri.org): Ror datasets using the fMRI modality.
 <br>
 These sites appear to be the industry standard and most comprehensive. The NIH has datasets as well, but the selection is much more limited, and the format does not appear to be standardized.
+
+#### <u>NeuWillow's Objectives</u>
+***
+- [Learn Anatomy Involved in Generalized Epilepsy](https://github.com/BryWillow/neuwillow/wiki/NeuWillow:-Anatomy)
+- [Discover Relevant Datasets](https://github.com/BryWillow/neuwillow/wiki/Dataset-Sources)
+- [Create the NeuWillow Model](https://github.com/BryWillow/neuwillow/wiki/NeuWillow:-Model-Creation)
+- [Train the Model with Existing Datasets]()
+- [Gather Statistics]()
+- [Prioritize Model Parameter Configuration]()
 
 #### Citations
 ***
