@@ -36,8 +36,6 @@ In addition, many with epilepsy have pre-existing neurological and mental health
 
 Moreover, after trying all of these combinations, [approximately 30%](https://pubmed.ncbi.nlm.nih.gov/10660394/)[28] don't respond to any medications or treatment plans. This condition is called [uncontrolled epilepsy](https://pubmed.ncbi.nlm.nih.gov/14999166/)[14]. 
 
-I know that we can do better by continuing to spread awareness, educating ourselves, and doing more research. And the latter is a major goal of this project: not to find a cure, but to build a _**research platform**_ so that we can run _**tailored drug treatment simulations**_ before experimenting on people. 
-
 #### <u>Testing Modalities</u>
 ***
 Below are the tests we plan on using as part of the NeuWillow research project:
@@ -57,7 +55,13 @@ These sites appear to be the industry standard and most comprehensive. The NIH h
 #### <u>NeuWillow's Objectives</u>
 A prerequisite is to understand the [anatomy](https://en.wikipedia.org/wiki/Anatomy) and [physiology](https://en.wikipedia.org/wiki/Physiology), specifically those involved in idiopathic generalized epilepsy.
 **Disclaimer**: NeuWillow _**does not**_ study _**ambulatory care**_ or any _**emergencies**_ that occur during a _**seizure**_.
-The ultimate goals are to (1) _**predict the onset**_ of seizures, and _**identify what medications**_ will be the most effective with the least amount of side effects. The loose plan to do so is:
+The ultimate goals are to 
+- _**predict the onset**_ of seizures
+- _**identify what medications**_ will be the most effective
+
+I know that we can do better by continuing to spread awareness, educating ourselves, and doing more research. And the latter is a also major goal of this project: _**not to find a cure**_, but to build a _**research platform**_ so that we can run _**tailored drug treatment simulations**_ before experimenting on people. 
+
+The loose plan to do so is:
 
 - [Find Relevant Datasets](https://github.com/BryWillow/neuwillow/wiki/Dataset-Sources)
 - [Create the NeuWillow Model](https://github.com/BryWillow/neuwillow/wiki/NeuWillow:-Model-Creation)
