@@ -84,6 +84,11 @@ https://pmc.ncbi.nlm.nih.gov/articles/PMC3117491/
 [8] Redecker TM, Jeung-Maarse H, Brandt C. Panic disorder in epilepsy. Epilepsy Behav Rep. 2024 Jan 9;25:100646. doi: 10.1016/j.ebr.2024.100646. PMID: 38299123; PMCID: PMC10828572.  
 https://pubmed.ncbi.nlm.nih.gov/38299123/
 
+[9] Alkoblan FI, Alsoadan MM, Alhajri AA, Almousa MM, Alsalamah FS, Kazi A, Bashiri FA, Aljafen B. Social Anxiety, Social Support, and Quality of Life in Patients With Epilepsy at a Tertiary Care Hospital in Saudi Arabia. Cureus. 2023 Sep 18;15(9):e45447. doi: 10.7759/cureus.45447. PMID: 37859891; PMCID: PMC10583124.  
+https://pmc.ncbi.nlm.nih.gov/articles/PMC10583124/
+
+
+
 [8] Kanner AM. Depression and epilepsy: a new perspective on two closely related disorders. Epilepsy Curr. 2006 Sep-Oct;6(5):141-6. doi: 10.1111/j.1535-7511.2006.00125.x. PMID: 17260039; PMCID: PMC1783479.  
 https://pmc.ncbi.nlm.nih.gov/articles/PMC1783479/
 
