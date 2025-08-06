@@ -29,12 +29,12 @@ The primary treatment of generalized epilepsy is through [anti-epileptic drugs (
 
 #### <u>The failures and unknowns</u>
 ***
-Consequently, many simply stop taking their medications, as the side effects are [too severe](https://pmc.ncbi.nlm.nih.gov/articles/PMC8075746/)[24].  
-There are still options if no medications work. Most, of which are outlined [here](https://pmc.ncbi.nlm.nih.gov/articles/PMC5068473/) [25]. As always, check [Epilepsy.com](https://www.epilepsy.com) for the most up to date information.
+Consequently, many simply stop taking their medications, as the side effects are [too severe](https://pmc.ncbi.nlm.nih.gov/articles/PMC8075746/)[22].  
+There are still options if no medications work. Most, of which are outlined [here](https://pmc.ncbi.nlm.nih.gov/articles/PMC5068473/) [23]. As always, check [Epilepsy.com](https://www.epilepsy.com) for the most up to date information.
 
-In addition, many with epilepsy have pre-existing neurological and mental health conditions. So extra care needs to be taken such that a medication doesn't exacerbate another conditions. The [relationship](https://pmc.ncbi.nlm.nih.gov/articles/PMC7836659/)[26] between epilepsy and dementia, and their treatment plans is one such example of [possible exacerbation](https://pmc.ncbi.nlm.nih.gov/articles/PMC10073491/)[27].
+In addition, many with epilepsy have pre-existing neurological and mental health conditions. So extra care needs to be taken such that a medication doesn't exacerbate another conditions. The [relationship](https://pmc.ncbi.nlm.nih.gov/articles/PMC7836659/)[24] between epilepsy and dementia, and their treatment plans is one such example of [possible exacerbation](https://pmc.ncbi.nlm.nih.gov/articles/PMC10073491/)[25].
 
-Moreover, after trying all of these combinations, [approximately 30%](https://pubmed.ncbi.nlm.nih.gov/10660394/)[28] don't respond to any medications or treatment plans[29]. This condition is called [uncontrolled epilepsy](https://pubmed.ncbi.nlm.nih.gov/14999166/)[30]. 
+Moreover, after trying all of these combinations, [approximately 30%](https://pubmed.ncbi.nlm.nih.gov/10660394/)[28] don't respond to any medications or treatment plans. This condition is called [uncontrolled epilepsy](https://pubmed.ncbi.nlm.nih.gov/14999166/)[14]. 
 
 I know that we can do better by continuing to spread awareness, educating ourselves, and doing more research. And the latter is a major goal of this project: not to find a cure, but to build a _**research platform**_ so that we can run _**tailored drug treatment simulations**_ before experimenting on people. 
 
@@ -141,44 +141,18 @@ https://pubmed.ncbi.nlm.nih.gov/31577987/
 Li Y, Meador KJ. Epilepsy and Pregnancy. Continuum (Minneap Minn). 2022 Feb 1;28(1):34-54. doi: 10.1212/CON.0000000000001056. PMID: 35133310; PMCID: PMC9642109.  
 https://pmc.ncbi.nlm.nih.gov/articles/PMC9642109/
 
+[22]
+Hixson JD. Stopping antiepileptic drugs: when and why? Curr Treat Options Neurol. 2010 Sep;12(5):434-42. doi: 10.1007/s11940-010-0083-8. Epub 2010 Jun 26. PMID: 20730110; PMCID: PMC2918788.  
+https://pmc.ncbi.nlm.nih.gov/articles/PMC2918788/
 
+[23]
+Dalic L, Cook MJ. Managing drug-resistant epilepsy: challenges and solutions. Neuropsychiatr Dis Treat. 2016 Oct 12;12:2605-2616. doi: 10.2147/NDT.S84852. PMID: 27789949; PMCID: PMC5068473.  
+https://pmc.ncbi.nlm.nih.gov/articles/PMC5068473/
 
-
-
-[14]
+[24]
 Stefanidou M, Beiser AS, Himali JJ, Peng TJ, Devinsky O, Seshadri S, Friedman D. Bi-directional association between epilepsy and dementia: The Framingham Heart Study. Neurology. 2020 Dec 15;95(24):e3241-e3247. doi: 10.1212/WNL.0000000000011077. Epub 2020 Oct 23. PMID: 33097599; PMCID: PMC7836659.  
 https://pmc.ncbi.nlm.nih.gov/articles/PMC7836659/
 
-[15]
+[25]
 Zhang D, Chen S, Xu S, Wu J, Zhuang Y, Cao W, Chen X, Li X. The clinical correlation between Alzheimer's disease and epilepsy. Front Neurol. 2022 Jul 22;13:922535. doi: 10.3389/fneur.2022.922535. PMID: 35937069; PMCID: PMC9352925.  
 https://pmc.ncbi.nlm.nih.gov/articles/PMC9352925/
-
-
-
-
-
-
-
-
-
-
-[5] Stefanidou M, Beiser AS, Himali JJ, Peng TJ, Devinsky O, Seshadri S, Friedman D. Bi-directional association between epilepsy and dementia: The Framingham Heart Study. Neurology. 2020 Dec 15;95(24):e3241-e3247. doi: 10.1212/WNL.0000000000011077. Epub 2020 Oct 23. PMID: 33097599; PMCID: PMC7836659.
-
-[6] Zhang L, Jiang HY, Liu WJ. Anti-seizure medication exposure and the risk of dementia: A meta-analysis of observational studies. Front Neurol. 2023 Mar 22;14:1133816. doi: 10.3389/fneur.2023.1133816. PMID: 37034066; PMCID: PMC10073491.
-
-[7] Ji, GJ., Fox, M.D., Morton-Dutton, M. et al. A generalized epilepsy network derived from brain abnormalities and deep brain stimulation. Nat Commun 16, 2783 (2025). https://doi.org/10.1038/s41467-025-57392-7
-
-
-[6] Kwan P, Brodie MJ. Early identification of refractory epilepsy. N Engl J Med. 2000 Feb 3;342(5):314-9. doi: 10.1056/NEJM200002033420503. PMID: 10660394.
-
-[7] Brodie MJ, Barry SJ, Bamagous GA, Norrie JD, Kwan P. Patterns of treatment response in newly diagnosed epilepsy. Neurology. 2012 May 15;78(20):1548-54. doi: 10.1212/WNL.0b013e3182563b19. Epub 2012 May 9. PMID: 22573629; PMCID: PMC3348850.
-
-[9] Kwan P, Brodie MJ. Combination therapy in epilepsy: when and what to use. Drugs. 2006;66(14):1817-29. doi: 10.2165/00003495-200666140-00004. PMID: 17040113.
-
-[10] Mutanana N, Tsvere M, Chiweshe MK. General side effects and challenges associated with anti-epilepsy medication: A review of related literature. Afr J Prim Health Care Fam Med. 2020 Jun 30;12(1):e1-e5. doi: 10.4102/phcfm.v12i1.2162. PMID: 32634006; PMCID: PMC7343956.
-
-[11] Laue-Gizzi H. Discontinuation of antiepileptic drugs in adults with epilepsy. Aust Prescr. 2021 Apr;44(2):53-56. doi: 10.18773/austprescr.2021.005. Epub 2021 Apr 1. PMID: 33911333; PMCID: PMC8075746.
-
-[12] Dalic L, Cook MJ. Managing drug-resistant epilepsy: challenges and solutions. Neuropsychiatr Dis Treat. 2016 Oct 12;12:2605-2616. doi: 10.2147/NDT.S84852. PMID: 27789949; PMCID: PMC5068473.
-
-[13] Sperling MR. The consequences of uncontrolled epilepsy. CNS Spectr. 2004 Feb;9(2):98-101, 106-9. doi: 10.1017/s1092852900008464. PMID: 14999166.
