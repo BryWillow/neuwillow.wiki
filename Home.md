@@ -57,7 +57,8 @@ These sites appear to be the industry standard and most comprehensive. The NIH h
 #### <u>NeuWillow's Objectives</u>
 A prerequisite is to understand the [anatomy](https://en.wikipedia.org/wiki/Anatomy) and [physiology](https://en.wikipedia.org/wiki/Physiology), specifically those involved in idiopathic generalized epilepsy.
 **Disclaimer**: NeuWillow _**does not**_ study _**ambulatory care**_ or any _**emergencies**_ that occur during a _**seizure**_.
-Most importantly, the project strives to understand the anatomy and their functionality involved in the human brain.
+The ultimate goals are to (1) _**_**predict**_ the onset**_ of seizures, and _**identify what medications**_ will be the most effective with the least amount of side effects. The loose plan to do so is:
+
 - [Find Relevant Datasets](https://github.com/BryWillow/neuwillow/wiki/Dataset-Sources)
 - [Create the NeuWillow Model](https://github.com/BryWillow/neuwillow/wiki/NeuWillow:-Model-Creation)
 - [Train the NeuWillow Model with our found Existing Datasets]()
