@@ -22,10 +22,10 @@ That's ***a lot***.
 
 #### <u>Treatment Options</u>
 ***
-The primary treatment of generalized epilepsy is through [anti-epileptic drugs (AEDs)](https://pmc.ncbi.nlm.nih.gov/articles/PMC2730009/)[17]. Often times, one [medication](https://github.com/BryWillow/neuwillow/wiki/Medications-Under-Study) is not effective. So, we try experimenting with [add-on medications](https://www.cureepilepsy.org/news/selection-of-anti-seizure-medications-for-first-add-on-use-a-consensus-paper/), or [combination therapy](https://en.wikipedia.org/wiki/Combination_therapy)[17], We make educated guesses, titrate medications up/down, and wait for our bodies to adjust, but ultimately it's simply trial and error[18]. Meanwhile, the side effects of these medications can be [devastating](https://pmc.ncbi.nlm.nih.gov/articles/PMC7343956/). It is not uncommon to experience[19]: 
-- Suicidal thoughts and [cognitive impairment]()[20]
-- [Blurry vision, dizziness, clumsiness, and an unsteady gait]()[21]
-- [Sexual dysfunction]()[22] and even [miscarriages]()[23]
+The primary treatment of generalized epilepsy is through [anti-epileptic drugs (AEDs)](https://pmc.ncbi.nlm.nih.gov/articles/PMC2730009/)[14]. Often times, one [medication](https://github.com/BryWillow/neuwillow/wiki/Medications-Under-Study) is not effective. So, we try experimenting with [add-on medications](https://www.cureepilepsy.org/news/selection-of-anti-seizure-medications-for-first-add-on-use-a-consensus-paper/)[15], or [combination therapy](https://en.wikipedia.org/wiki/Combination_therapy)[16], We make educated guesses, titrate medications up/down, and wait for our bodies to adjust, but ultimately it's simply trial and error[17]. Meanwhile, the side effects of these medications can be [devastating](https://pmc.ncbi.nlm.nih.gov/articles/PMC7343956/). It is not uncommon to experience: 
+- Suicidal thoughts and [cognitive impairment]()[11]
+- [Blurry vision, dizziness, clumsiness, and an unsteady gait]()[18]
+- [Sexual dysfunction]()[19] and complications with pregnancy()[miscarriages]()[20]
 
 #### <u>The failures and unknowns</u>
 ***
@@ -107,6 +107,37 @@ https://pubmed.ncbi.nlm.nih.gov/17644769/
 [13]
 Cano A, Fonseca E, Ettcheto M, Sánchez-López E, de Rojas I, Alonso-Lana S, Morató X, Souto EB, Toledo M, Boada M, Marquié M, Ruíz A. Epilepsy in Neurodegenerative Diseases: Related Drugs and Molecular Pathways. Pharmaceuticals (Basel). 2021 Oct 18;14(10):1057. doi: 10.3390/ph14101057. PMID: 34681281; PMCID: PMC8538968.  
 https://pmc.ncbi.nlm.nih.gov/articles/PMC8538968/
+
+[14]
+Subbarao BS, Silverman A, Eapen BC. Seizure Medications. [Updated 2023 Jul 10]. In: StatPearls [Internet]. Treasure Island (FL): StatPearls Publishing; 2025 Jan-.  
+https://www.ncbi.nlm.nih.gov/books/NBK482269/
+
+[15]
+Journal of Epilepsy Research 2019; 9(1): 14-26.
+Published online: June 30, 2019. 
+https://doi.org/10.14581/jer.19002
+
+[16]
+Kwan P, Brodie MJ. Combination therapy in epilepsy: when and what to use. Drugs. 2006;66(14):1817-29. doi: 10.2165/00003495-200666140-00004. PMID: 17040113.  
+https://pubmed.ncbi.nlm.nih.gov/17040113/  
+
+[17]
+Terman SW. Deep Thoughts-Predicting Initial Treatment Response in Newly Diagnosed Epilepsy. Epilepsy Curr. 2022 Dec 7;23(2):90-92. doi: 10.1177/15357597221139365. PMID: 37122398; PMCID: PMC10131576.  
+https://pmc.ncbi.nlm.nih.gov/articles/PMC10131576/
+
+[18]
+Clumsiness
+
+[19]
+Sexual Disfunction
+
+[20]
+Li Y, Meador KJ. Epilepsy and Pregnancy. Continuum (Minneap Minn). 2022 Feb 1;28(1):34-54. doi: 10.1212/CON.0000000000001056. PMID: 35133310; PMCID: PMC9642109.  
+https://pmc.ncbi.nlm.nih.gov/articles/PMC9642109/
+
+
+
+
 
 [14]
 Stefanidou M, Beiser AS, Himali JJ, Peng TJ, Devinsky O, Seshadri S, Friedman D. Bi-directional association between epilepsy and dementia: The Framingham Heart Study. Neurology. 2020 Dec 15;95(24):e3241-e3247. doi: 10.1212/WNL.0000000000011077. Epub 2020 Oct 23. PMID: 33097599; PMCID: PMC7836659.  
