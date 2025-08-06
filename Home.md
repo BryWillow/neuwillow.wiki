@@ -1,8 +1,8 @@
-#### <u>Overview - The Name</u>
+#### <u>The Name</u>
 ***
 NeuWillow is a [Computational Neuroscience](https://en.wikipedia.org/wiki/Computational_neuroscience) research project. The project gets its name from combining the words [neuron](https://en.wikipedia.org/wiki/Neuron) and [willow](https://en.wikipedia.org/wiki/Willow), as in the tree. The willow tree has an intricate branch structure, which, to me, resembles [dendrites](https://en.wikipedia.org/wiki/Dendrite). There is much [symbolism](https://www.betterplaceforests.com/blog/willow-tree-symbolism/) surrounding the willow tree. Specifically, [sorrow, resilience, and rebirth](https://medium.com/@heningeralexander/willow-tree-78b1c71d4275). I liken these qualities, metaphorically speaking, to the human brain.
 
-#### <u>The Study</u>
+#### <u>Causes and Comorbidities</u>
 ***
 This project zooms in on [Generalized Epilepsy](https://en.wikipedia.org/wiki/Generalized_epilepsy). Most epilepsies are[idiopathic](https://en.wikipedia.org/wiki/Idiopathic_disease)[1], and this project will place most emphasis in this category. Note that these types of epilepsies are always [under research](https://www.cureepilepsy.org).  
 
@@ -20,11 +20,15 @@ and its most common comorbidities to be:
 
 That's ***a lot***. 
 
+#### <u>Treatment Options</u>
+***
 The primary treatment of generalized epilepsy is through [anti-epileptic drugs (AEDs)](https://pmc.ncbi.nlm.nih.gov/articles/PMC2730009/)[17]. Often times, one [medication](https://github.com/BryWillow/neuwillow/wiki/Medications-Under-Study) is not effective. So, we try experimenting with [add-on medications](https://www.cureepilepsy.org/news/selection-of-anti-seizure-medications-for-first-add-on-use-a-consensus-paper/), or [combination therapy](https://en.wikipedia.org/wiki/Combination_therapy)[17], We make educated guesses, titrate medications up/down, and wait for our bodies to adjust, but ultimately it's simply trial and error[18]. Meanwhile, the side effects of these medications can be [devastating](https://pmc.ncbi.nlm.nih.gov/articles/PMC7343956/). It is not uncommon to experience[19]: 
 - Suicidal thoughts and [cognitive impairment]()[20]
 - [Blurry vision, dizziness, clumsiness, and an unsteady gait]()[21]
 - [Sexual dysfunction]()[22] and even [miscarriages]()[23]
- 
+
+#### <u>The failures and unknowns</u>
+***
 Consequently, many simply stop taking their medications, as the side effects are [too severe](https://pmc.ncbi.nlm.nih.gov/articles/PMC8075746/)[24].  
 There are still options if no medications work. Most, of which are outlined [here](https://pmc.ncbi.nlm.nih.gov/articles/PMC5068473/) [25]. As always, check [Epilepsy.com](https://www.epilepsy.com) for the most up to date information.
 
@@ -34,7 +38,7 @@ Moreover, after trying all of these combinations, [approximately 30%](https://pu
 
 I know that we can do better by continuing to spread awareness, educating ourselves, and doing more research. And the latter is a major goal of this project: not to find a cure, but to build a _**research platform**_ so that we can run _**tailored drug treatment simulations**_ before experimenting on people. 
 
-### <u>Objectives</u>
+### <u>NeuWillow's Objectives</u>
 ***
 - [Learn Anatomy Involved in Generalized Epilepsy](https://github.com/BryWillow/neuwillow/wiki/NeuWillow:-Anatomy)
 - [Discover Relevant Datasets](https://github.com/BryWillow/neuwillow/wiki/Dataset-Sources)
