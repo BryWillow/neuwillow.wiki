@@ -65,7 +65,7 @@ The loose plan to do so is:
 
 - [Find Relevant Datasets](https://github.com/BryWillow/neuwillow/wiki/Dataset-Sources)
 - [Create the NeuWillow Model](https://github.com/BryWillow/neuwillow/wiki/NeuWillow:-Model-Creation)
-- Train the NeuWillow Model with our found [Existing Datasets]((https://github.com/BryWillow/neuwillow/wiki/Dataset-Sources)
+- Train the NeuWillow Model with our found [Existing Datasets](https://github.com/BryWillow/neuwillow/wiki/Dataset-Sources)
 - Gather Statistics and Identify Patterns from the NeuWillow Model. TBD.
 - Add configuration parameters to the NeuModel accordingly. TBD.
 - Discover Predictions. TBD.
