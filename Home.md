@@ -1,8 +1,10 @@
-#### <u>The Project Name</u>
+## <u>The Project Name</u>
 ***
 NeuWillow is a [Computational Neuroscience](https://en.wikipedia.org/wiki/Computational_neuroscience) research project. The project gets its name from combining the words [neuron](https://en.wikipedia.org/wiki/Neuron) and [willow](https://en.wikipedia.org/wiki/Willow), as in the tree. The willow tree has an intricate branch structure, which, to me, resembles [dendrites](https://en.wikipedia.org/wiki/Dendrite). There is much [symbolism](https://www.betterplaceforests.com/blog/willow-tree-symbolism/) surrounding the willow tree. Specifically, [sorrow, resilience, and rebirth](https://medium.com/@heningeralexander/willow-tree-78b1c71d4275). I liken these qualities, metaphorically speaking, to the human brain.
 
-#### <u>The Project Focus</u>
+* * * * * * * * * * * * * * * * * * * *
+
+## <u>The Project Focus</u>
 ***
 This project zooms in on [Generalized Epilepsy](https://en.wikipedia.org/wiki/Generalized_epilepsy). Most epilepsies are[idiopathic](https://en.wikipedia.org/wiki/Idiopathic_disease)[1], and this project will place most emphasis in this category. Note that these types of epilepsies are always [under research](https://www.cureepilepsy.org).  
 
@@ -18,17 +20,18 @@ and its most common comorbidities to be:
 - [Depressive Disorders](https://en.wikipedia.org/wiki/Depression_(mood))[10]: including [Major Depressive](https://en.wikipedia.org/wiki/Major_depressive_disorder)[11], [Persistent](https://www.mayoclinic.org/diseases-conditions/persistent-depressive-disorder/symptoms-causes/syc-20350929)[10], and [Bipolar I/II](https://en.wikipedia.org/wiki/Bipolar_disorder) (Controversial)[12].
 - [Neurodegenerative Diseases](https://en.wikipedia.org/wiki/Neurodegenerative_disease)[13]: including [Dementia](https://en.wikipedia.org/wiki/Dementia)[14] and [Alzheimer's Disease](https://en.wikipedia.org/wiki/Alzheimer%27s_disease)[15].
 
-That's ***a lot***. 
-
+* * * * * * * * * * * * * * * * * * * *
 
 ## <u>[Limited Treatment Options: AEDs](https://github.com/BryWillow/neuwillow/wiki/Medications-Under-Study)</u>
 ***
 The primary treatment of generalized epilepsy is through [anti-epileptic drugs (AEDs)](https://pmc.ncbi.nlm.nih.gov/articles/PMC2730009/)[14]. Often times, one [medication](https://github.com/BryWillow/neuwillow/wiki/Medications-Under-Study) is not effective. So, we try experimenting with [add-on medications](https://www.cureepilepsy.org/news/selection-of-anti-seizure-medications-for-first-add-on-use-a-consensus-paper/)[15], or [combination therapy](https://en.wikipedia.org/wiki/Combination_therapy)[16], We make educated guesses, titrate medications up/down, and wait for our bodies to adjust, but ultimately it's simply trial and error[17]. Meanwhile, the side effects of these medications can be [devastating](https://pmc.ncbi.nlm.nih.gov/articles/PMC7343956/). It is not uncommon to experience: 
 - Suicidal thoughts[11] and cognitive impairment[18]
 - [Ataxia](https://en.wikipedia.org/wiki/Ataxia)[19]
-- [Sexual dysfunction](https://en.wikipedia.org/wiki/Sexual_dysfunction)[20] and [complications with pregnancy](https://en.wikipedia.org/wiki/Complications_of_pregnancy)[21]
+- [Sexual dysfunction](https://en.wikipedia.org/wiki/Sexual_dysfunction)[20] and [complications with pregnancy](https://en.wikipedia.org/wiki/Complications_of_pregnancy)[21] 
 
-#### <u>Treatment Failure</u>
+* * * * * * * * * * * * * * * * * * * *
+
+## <u>Treatment Failure</u>
 ***
 Consequently, many simply stop taking their medications, as the side effects are [too severe](https://pmc.ncbi.nlm.nih.gov/articles/PMC8075746/)[22].  
 There are still options if no medications work. Most, of which are outlined [here](https://pmc.ncbi.nlm.nih.gov/articles/PMC5068473/) [23]. As always, check [Epilepsy.com](https://www.epilepsy.com) for the most up to date information.
@@ -37,7 +40,9 @@ In addition, many with epilepsy have pre-existing neurological and mental health
 
 Moreover, after trying all of these combinations, [approximately 30%](https://pubmed.ncbi.nlm.nih.gov/10660394/)[28] don't respond to any medications or treatment plans. This condition is called [uncontrolled epilepsy](https://pubmed.ncbi.nlm.nih.gov/14999166/)[14]. 
 
-### <u>Testing Modalities</u>
+* * * * * * * * * * * * * * * * * * * *
+
+## <u>Testing Modalities</u>
 ***
 Below are the tests we plan on using as part of the NeuWillow research project:
 - [Functional magnetic resonance imaging](https://en.wikipedia.org/wiki/Functional_magnetic_resonance_imaging) (fMRI).
@@ -53,7 +58,9 @@ Below are the locations of the datasets we will be using, at least in the beginn
 <br>
 These two sites predominantly use the industry-standard [BIDS](https://bids.neuroimaging.io/index.html) format for their datasets.
 
-#### <u>NeuWillow's Objectives</u>
+* * * * * * * * * * * * * * * * * * * *
+
+## <u>NeuWillow's Objectives</u>
 A prerequisite is to understand the [anatomy](https://en.wikipedia.org/wiki/Anatomy) and [physiology](https://en.wikipedia.org/wiki/Physiology), specifically those involved in idiopathic generalized epilepsy.
 **Disclaimer**: NeuWillow _**does not**_ study _**ambulatory care**_ or any _**emergencies**_ that occur during a _**seizure**_.
 The ultimate goals are to: 
@@ -72,7 +79,9 @@ The loose plan to do so is:
 - Discover Predictions. TBD.
 - Introduce [medication] and [external stimuli] into the NeuModel. TBD.
 
-#### Citations
+* * * * * * * * * * * * * * * * * * * * 
+
+## Citations
 ***
 
 [1] McWilliam M, Asuncion RMD, Al Khalili Y. Idiopathic (Genetic) Generalized Epilepsy. [Updated 2024 Feb 12]. In: StatPearls [Internet]. Treasure Island (FL): StatPearls Publishing; 2025 Jan-.  
