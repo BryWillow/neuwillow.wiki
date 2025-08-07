@@ -20,6 +20,7 @@ and its most common comorbidities to be:
 
 That's ***a lot***. 
 
+
 ### <u>[Limited Treatment Options: AEDs](https://github.com/BryWillow/neuwillow/wiki/Medications-Under-Study)</u>
 ***
 The primary treatment of generalized epilepsy is through [anti-epileptic drugs (AEDs)](https://pmc.ncbi.nlm.nih.gov/articles/PMC2730009/)[14]. Often times, one [medication](https://github.com/BryWillow/neuwillow/wiki/Medications-Under-Study) is not effective. So, we try experimenting with [add-on medications](https://www.cureepilepsy.org/news/selection-of-anti-seizure-medications-for-first-add-on-use-a-consensus-paper/)[15], or [combination therapy](https://en.wikipedia.org/wiki/Combination_therapy)[16], We make educated guesses, titrate medications up/down, and wait for our bodies to adjust, but ultimately it's simply trial and error[17]. Meanwhile, the side effects of these medications can be [devastating](https://pmc.ncbi.nlm.nih.gov/articles/PMC7343956/). It is not uncommon to experience: 
