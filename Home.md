@@ -36,7 +36,7 @@ In addition, many with epilepsy have pre-existing neurological and mental health
 
 Moreover, after trying all of these combinations, [approximately 30%](https://pubmed.ncbi.nlm.nih.gov/10660394/)[28] don't respond to any medications or treatment plans. This condition is called [uncontrolled epilepsy](https://pubmed.ncbi.nlm.nih.gov/14999166/)[14]. 
 
-#### <u>Testing Modalities</u>
+### <u>Testing Modalities</u>
 ***
 Below are the tests we plan on using as part of the NeuWillow research project:
 - [Functional magnetic resonance imaging](https://en.wikipedia.org/wiki/Functional_magnetic_resonance_imaging) (fMRI).
@@ -44,7 +44,7 @@ Below are the tests we plan on using as part of the NeuWillow research project:
 - [Magnetic resonance imaging](https://en.wikipedia.org/wiki/Magnetic_resonance_imaging) (MRI).
 <br><br>
 
-#### <u>[Existing Studies and Datasets](https://github.com/BryWillow/neuwillow/wiki/Dataset-Sources)</u>
+### <u>[Existing Studies and Datasets](https://github.com/BryWillow/neuwillow/wiki/Dataset-Sources)</u>
 ***
 Below are the locations of the datasets we will be using, at least in the beginning.
 - [OpenNeuro](https://openneuro.org): For datasets using the EEG and MRI modalities.
