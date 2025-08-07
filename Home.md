@@ -46,11 +46,11 @@ Below are the tests we plan on using as part of the NeuWillow research project:
 
 #### <u>Existing Studies</u>
 ***
-Below are the locations of the datasets we will be using.
+Below are the locations of the datasets we will be using, at least in the beginning.
 - [OpenNeuro](https://openneuro.org): For datasets using the EEG and MRI modalities.
 - [OpenfMRI](https://openfmri.org): Ror datasets using the fMRI modality.
 <br>
-These sites appear to be the industry standard and most comprehensive. The NIH has datasets as well, but the selection is much more limited, and the format does not appear to be standardized.
+These two sites predominantly use the industry-standard [BIDS](https://bids.neuroimaging.io/index.html) format for their datasets.
 
 #### <u>NeuWillow's Objectives</u>
 A prerequisite is to understand the [anatomy](https://en.wikipedia.org/wiki/Anatomy) and [physiology](https://en.wikipedia.org/wiki/Physiology), specifically those involved in idiopathic generalized epilepsy.
