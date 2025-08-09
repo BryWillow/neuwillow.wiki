@@ -15,7 +15,9 @@
 
 <details>
     <summary>Soma</summary>
-    &nbsp;&nbsp;&nbsp;&nbsp;The neuron's <a href=https://en.wikipedia.org/wiki/Soma_(biology)>soma</a> is its nucleus (labeled so in the illustration below).
+    &nbsp;&nbsp;&nbsp;&nbsp;A neuron's <a href=https://en.wikipedia.org/wiki/Soma_(biology)>soma</a> is its nucleus (labeled so in the illustration below). The soma is responsible for: 
+(1) receiving and processing the electrochemical signals from a neuron's <a href="https://github.com/BryWillow/neuwillow/wiki/Anatomy:-Dendrite">dendrites</a>. Depending on the strength of the signals it deides whether to create an action potential.
+(2) houses the neuron's DNA.
 </details>
 
 <details>
