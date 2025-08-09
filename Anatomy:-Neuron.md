@@ -9,7 +9,7 @@
 ### Structures
 ****
 <details>
-    <summary><a>[Dendrites](https://github.com/BryWillow/neuwillow/wiki/Anatomy:-Dendrite)</a></summary>
+    <summary><a href="https://github.com/BryWillow/neuwillow/wiki/Anatomy:-Dendrite"</a>Dendrites</summary>
     &nbsp;&nbsp;&nbsp;&nbsp;The brain has approximately 86 billion dendrites, with another few million in its spinal cord. 
 </details>
 
