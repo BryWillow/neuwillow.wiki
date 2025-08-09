@@ -15,7 +15,7 @@
 
 <details>
     <summary>Soma</summary>
-    &nbsp;&nbsp;&nbsp;&nbsp;The brain has approximately 86 billion dendrites, with another few million in its spinal cord. 
+    &nbsp;&nbsp;&nbsp;&nbsp;The neuron's <a href=https://en.wikipedia.org/wiki/Soma_(biology)>soma</a> is its nucleus (labeled so in the illustration below).
 </details>
 
 <details>
