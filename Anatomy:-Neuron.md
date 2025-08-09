@@ -3,14 +3,14 @@
 
 <details>
     <summary>Neurons</summary>
-    &nbsp;&nbsp;&nbsp;&nbsp;The brain has approximately 86 billion dendrites, with another few million in its spinal cord. 
+    &nbsp;&nbsp;&nbsp;&nbsp;The brain has approximately 86 billion neurons, with another few million located in the spinal cord. 
 </details>
 
 ### Structures
 ****
 <details>
     <summary><a href="https://github.com/BryWillow/neuwillow/wiki/Anatomy:-Dendrite"</a>Dendrites</summary>
-    &nbsp;&nbsp;&nbsp;&nbsp;The brain has approximately 86 billion dendrites, with another few million in its spinal cord. 
+    &nbsp;&nbsp;&nbsp;&nbsp;Dendrites are the _primary source_ of input to the neuron. A dendrite's input comes in the form of electrochemical from other neurons. The dendrite is covered in synapses, which are specialized binding sites for neurotransmitters from other neurons. Dendrites are covered in specialized connections called synapses, where neurotransmitters from other neurons bind to receptors and initiate electrical signals that travel to the cell body. The <a href="https://github.com/BryWillow/neuwillow/wiki/Anatomy:-Dendrite" text="Dendrite Wiki Page"</a> describes this process in much greater detail.
 </details>
 
 <details>
