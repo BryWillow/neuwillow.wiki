@@ -32,8 +32,8 @@
 ****
 <img width="1634" height="1188" alt="image" src="https://github.com/user-attachments/assets/fca05ca2-c880-4505-841a-77f38781848b" />
 
-### Implementation
-****
+### [Implementation](https://github.com/BryWillow/neuwillow/tree/main/NeuWillow.Neurons)
+***
 
 ### Citations
 ****
