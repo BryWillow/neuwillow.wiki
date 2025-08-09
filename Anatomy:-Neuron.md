@@ -8,9 +8,9 @@
 
 ### Structures
 ****
-    <details>
-        <summary>Dendrites</summary>
-    </details>
+<details>
+<summary>Dendrites1</summary>
+</details>
 
 <details>
     <summary><a href="https://github.com/BryWillow/neuwillow/wiki/Anatomy:-Dendrite"</a>Dendrites</summary>
