@@ -8,8 +8,6 @@
 
 ### Structures
 ****
-    ### Dendrites
-    ****
     <details>
         <summary>Dendrites</summary>
     <details>
