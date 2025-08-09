@@ -15,11 +15,12 @@
 
 <details>
     <summary>Soma</summary>
-    &nbsp;&nbsp;&nbsp;&nbsp;A neuron's <a href=https://en.wikipedia.org/wiki/Soma_(biology)>soma</a> is its nucleus (labeled so in the illustration below). The soma is responsible for:<ul>  
-<li> receiving and processing the electrochemical signals from a neuron's <a href="https://github.com/BryWillow/neuwillow/wiki/Anatomy:-Dendrite">dendrites</a>.</li>
-<li> Depending on the strength of the signals it deides whether to create an action potential.</li>
-<li> houses the neuron's DNA.</li>
-</ul>
+    &nbsp;&nbsp;&nbsp;&nbsp;A neuron's <a href=https://en.wikipedia.org/wiki/Soma_(biology)>soma</a> is its nucleus (labeled so in the illustration below). The soma is responsible for:
+    <ul>  
+    <li> Receiving and processing the electrochemical signals from a neuron's <a href="https://github.com/BryWillow/neuwillow/wiki/Anatomy:-Dendrite">dendrites</a>.</li>
+    <li> Decides whether to create an https://en.wikipedia.org/wiki/Action_potential>action potential</a> based on the strength of the signals it receives.</li>
+    <li> Houses the neuron's <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC2932632/#:~:text=These%20data%20indicated%20that%2C%20on,DNA%20than%20non%2Dneuronal%20cells.">DNA</a>[1].</li>
+    </ul>
 </details>
 
 <details>
@@ -41,6 +42,7 @@
 
 ### Citations
 ****
+[1] Westra JW, Rivera RR, Bushman DM, Yung YC, Peterson SE, Barral S, Chun J. Neuronal DNA content variation (DCV) with regional and individual differences in the human brain. J Comp Neurol. 2010 Oct 1;518(19):3981-4000. doi: 10.1002/cne.22436. PMID: 20737596; PMCID: PMC2932632.
 
 ### Further Reading
 ****
