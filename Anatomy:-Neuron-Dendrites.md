@@ -10,7 +10,7 @@
 ****
 
 <details>
-    <summary>Ligand Gated Ion Channels</summary>
+    <summary><a href="https://en.wikipedia.org/wiki/Ligand-gated_ion_channel">Ligand Gated Ion Channels</a></summary>
     &nbsp;&nbsp;&nbsp;&nbsp;Dendrites have spine heads are constantly growing and shrinking in size. Possibly due to the neurotransmitters that bind to their receptors. They largely have excitatory receptors. Their measurements are in terms of microns. Again, there is much research being done in this area, as this process is closely related to neuroplasticity.<a href="https://en.wikipedia.org/wiki/Ligand-gated_ion_channel">Overview</a>
 </details>
 
