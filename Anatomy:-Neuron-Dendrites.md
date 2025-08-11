@@ -10,6 +10,11 @@
 ****
 
 <details>
+    <summary>Ligand Gated Ion Channels</summary>
+    &nbsp;&nbsp;&nbsp;&nbsp;Dendrites have spine heads are constantly growing and shrinking in size. Possibly due to the neurotransmitters that bind to their receptors. They largely have excitatory receptors. Their measurements are in terms of microns. Again, there is much research being done in this area, as this process is closely related to neuroplasticity.<a href="https://en.wikipedia.org/wiki/Ligand-gated_ion_channel">Overview</a>
+</details>
+
+<details>
     <summary>Dendrite Spines</summary>
     &nbsp;&nbsp;&nbsp;&nbsp;Dendrites, depending on the type, can have from hundreds to tens of thousands of spines. The number of dendrite spines we have is dynamic. We are frequently growing new ones, while some die off. There is much research being done in this area, as this process is closely related to neuroplasticity.
 </details>
