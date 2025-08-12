@@ -29,7 +29,7 @@
     &nbsp;&nbsp;&nbsp;&nbsp;Dendrites spine necks are connected to spine heads and have a narrowing, largely to prevent all of the excitability from making it to the dendrite itself.
 </details>
 
-### Illustration
+### Illustration: Dendritic Spine, Neck, and Head
 ***
 <img width="554" height="539" alt="Screenshot 2025-07-28 at 3 34 11 PM" src="https://github.com/user-attachments/assets/b74b2037-292c-4540-b28b-384a688028ef" />
 
